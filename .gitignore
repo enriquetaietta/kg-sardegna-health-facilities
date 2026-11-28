@@ -1,0 +1,21 @@
+# Raw data: never committed (licenses, personal data). Keep only the manifest.
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/MANIFEST.md
+
+# Anything holding personal data (e.g. scraped practitioner records)
+data/private/
+
+# Derived binary stores: rebuilt from scripts
+*.duckdb
+*.duckdb.wal
+*.db
+infra/graphdb-data/
+infra/graphdb-home/
+
+# Local environment and secrets
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
