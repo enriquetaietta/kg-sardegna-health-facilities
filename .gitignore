@@ -19,3 +19,7 @@ infra/graphdb-home/
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+
+# appunti di processo (design e piani), solo locali
+docs/superpowers/
+.superpowers/
