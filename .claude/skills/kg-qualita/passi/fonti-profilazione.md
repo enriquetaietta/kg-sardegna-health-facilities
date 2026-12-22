@@ -3,7 +3,8 @@
 Quando: acquisizione e profilazione di un dataset (Fase D).
 
 - [ ] [check] Grezzo immutabile, checksum, data di download, scheda metadati; anche i dataset prodotti da noi, con input, script e versione — [[KG - Fase dati e territori]] «Verifica standard per ogni dataset»
-- [ ] Licenza e uso verificati: dizionario presente, colonne reali, modalità di accesso, dati personali esclusi — [[KG - Fase dati e territori]] «Verifica standard per ogni dataset»
+- [ ] [check] Dati personali dei professionisti mai in git, nemmeno nel grezzo: file non versionato o estratto senza quelle colonne — [[KG - Fase dati e territori]] «Regola dati personali»
+- [ ] Licenza registrata, o «non dichiarata dalla fonte»; dizionario, colonne reali e modalità di accesso verificati — [[KG - Fase dati e territori]] «Verifica standard per ogni dataset»
 - [ ] Aggancio al territorio: filtro Sardegna, chiave comune ISTAT, anno dei codici, coordinate, anno dei dati — [[KG - Fase dati e territori]] «Verifica standard per ogni dataset»
 - [ ] salute.gov.it blocca gli accessi automatici: download a mano dal browser, senza aggirare il 403 — [[KG - Fase dati e territori]] «C3b. Banche dati www.salute.gov.it»
 - [ ] Documentare contesto, metodi, semantica, provenance e limiti di ogni dataset — [[KG-L1 Data Reuse]] «What Data Documentation should Provide?»; [[KG - Checklist qualità progetto]] «Ogni dataset ha contesto, metodi, semantica, provenance e limiti documentati»
