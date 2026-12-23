@@ -1,0 +1,12 @@
+{
+  "file": "pfun-61.reg20.json",
+  "url": "https://situas-servizi.istat.it/publish/reportspooljson?pfun=61&pdata=01/01/2026",
+  "retrieved_at": "2026-11-29T16:15:56+00:00",
+  "sha256": "fd5e6c49f3b4ebbcf1e4fde08b2fe4121c459f4b4286a2227c800365d7d777ce",
+  "size_bytes": 166794,
+  "n_records": 377,
+  "pdata": "01/01/2026",
+  "expected_count": 7896,
+  "filter": "COD_REG == 20",
+  "n_records_before_filter": 7896
+}

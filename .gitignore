@@ -1,7 +1,24 @@
 # Raw data: never committed (licenses, personal data). Keep only the manifest.
-data/raw/*
+# dati grezzi completi esclusi; versionati solo gli estratti regionali (*.reg<cod>.*) e i metadati
+data/raw/**
+!data/raw/**/
 !data/raw/.gitkeep
 !data/raw/MANIFEST.md
+!data/raw/**/*.reg*.json
+!data/raw/**/*.reg*.json.provenance.json
+!data/raw/**/*.reg*.csv
+!data/raw/**/*.reg*.csv.provenance.json
+!data/raw/**/*.columns.json
+!data/raw/**/*.columns.json.provenance.json
+# fonti regionali sarde piccole e già a perimetro Sardegna: versionate per intero
+!data/raw/sardegnasalute/**
+# ISTAT (ASTER/Esploradati, già filtrati sui comuni sardi) e MUR
+!data/raw/istat/aster/**
+!data/raw/istat/esploradati/**
+!data/raw/mur/**
+# documentazione PDF (dizionari dei dati) del Ministero della Salute
+!data/raw/ministero-salute/**/*.pdf
+!data/raw/ministero-salute/**/*.pdf.provenance.json
 
 # Anything holding personal data (e.g. scraped practitioner records)
 data/private/

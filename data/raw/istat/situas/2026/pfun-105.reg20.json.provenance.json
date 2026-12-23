@@ -1,0 +1,12 @@
+{
+  "file": "pfun-105.reg20.json",
+  "url": "https://situas-servizi.istat.it/publish/reportspooljson?pfun=105&pdatada=17/03/1861&pdataa=29/11/2026",
+  "retrieved_at": "2026-11-29T16:31:42+00:00",
+  "sha256": "2d0ed93bd279a092cbe5832e2a77be24efedf09c79cb37f0200bb20e662b5697",
+  "size_bytes": 282426,
+  "n_records": 932,
+  "pdatada": "17/03/1861",
+  "pdataa": "29/11/2026",
+  "filter": "sigla in ['CA', 'CI', 'MD', 'NU', 'OG', 'OR', 'OT', 'SS', 'SU', 'VS'] (lato evento o _REL)",
+  "n_records_before_filter": 4761
+}
