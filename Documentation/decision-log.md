@@ -6,7 +6,7 @@ Progetto "Territory and Health Facilities", focus Sardegna. Fonte di appunti per
 
 ## 1. Diario delle decisioni
 
-Una voce per decisione, in ordine cronologico. Campi: decisione, perché, alternative scartate, fonte/verifica. Ogni voce aggiunta va datata. Stato: `presa` | `aperta` | `superata (da D-xx)`.
+Una voce per decisione, in ordine cronologico. Campi: decisione, perché, alternative scartate, fonte/verifica. Ogni voce aggiunta va datata. Il tag `#riportare-nel-report` segna le decisioni da riprendere nel testo del report. Stato: `presa` | `aperta` | `superata (da D-xx)`.
 
 ### D-01 · 2026-11-28 · Perimetro: Sardegna
 - **Decisione:** focus sulla Sardegna, con dataset regionali e dataset nazionali filtrati sulla regione e incrociati.
@@ -18,7 +18,7 @@ Una voce per decisione, in ordine cronologico. Campi: decisione, perché, altern
 ### D-02 · 2026-11-28 · Territorio: solo anno 2026, riconciliazione dei dati di altre date
 - **Decisione:** struttura territoriale della Sardegna gestita con dataset dedicati, solo anno 2026. I dataset con altre date si riconciliano ai comuni 2026.
 - **Perché:** un unico riferimento territoriale per tutto il progetto.
-- **Stato:** presa. Raffinata da D-10, D-11.
+- **Stato:** presa. Raffinata da D-10, D-11, D-28.
 
 ### D-03 · 2026-11-28 · Repository nuovo e privato, non fork
 - **Decisione:** repository `kg-sardegna-health-facilities` nuovo, privato, con la struttura del template del corso copiata (cartelle `Documentation`, `Evaluation`, `Metadata`, `Phase 1-4`, licenza Apache-2.0). Pubblico solo dopo una revisione.
@@ -78,7 +78,7 @@ Una voce per decisione, in ordine cronologico. Campi: decisione, perché, altern
 - **Decisione:** la tabella di corrispondenza copre solo 2020-2026, parametro unico `ANNO_MIN`; snapshot 2010-2019 eliminati. Tabella per anno (snapshot al 1° gennaio) e non per periodi di validità.
 - **Perché:** i dataset considerati sono nel range; la catena dal 2020 usa solo eventi successivi al 1° gennaio 2020.
 - **Effetto:** il dataset #17 (2010-2019) esce o richiede un range più ampio; #16 (2010-2022) solo 2020-2022.
-- **Stato:** aperta (si chiude con la verifica dei dataset, vedi sezione Domande aperte).
+- **Stato:** superata (da D-28).
 
 ### D-14 · 2026-11-29 · Ordine di lavoro: piano per gli script 1-2, poi verifica dei dataset
 - **Decisione:** prima il piano con superpowers (`docs/superpowers/plans/2026-11-29-tabella-corrispondenza-comuni.md`) per tabella e resolver (file locale, non versionato, D-27), poi la verifica dei dataset da usare davvero.
@@ -165,12 +165,34 @@ Una voce per decisione, in ordine cronologico. Campi: decisione, perché, altern
 - **Perché:** la checklist in Logseq raccoglie i punti per pagina, utile a fine progetto ma non durante il lavoro; design e piani sono appunti di processo.
 - **Stato:** presa.
 
+### D-28 · 2026-12-23 · Il KG è una fotografia al 2026, non una serie storica #riportare-nel-report
+- **Decisione:** il KG rappresenta il territorio alla data del 2026 (snapshot): comuni 2026, nessuna serie storica dei comuni nel grafo. Le annate precedenti e le variazioni servono solo a ricondurre i codici al 2026. È una decisione a livello di KG.
+- **Perché:** serve un unico riferimento territoriale; i dataset usano codici di annate diverse.
+- **File:** si tengono le annate SITUAS `pfun-61` 2010-2026 già scaricate (supera D-13, che le dava come ridotte al 2020-2026).
+- **Verifica (2026-12-23, controllo ad hoc da formalizzare nei test):** per i comuni sardi le annate 2010-2026 contengono tre soli insiemi di codici (2010-2016, 2017-2025, 2026). Il dataset 129 con l'anagrafica 2026 risolve i 561 codici distinti dei CSV del Ministero, di AGENAS e di ISTAT. L'anno del dato non indica l'annata dei codici: 135 dei 374 codici delle farmacie attive non sono nelle annate 2017-2026.
+- **Aperto:** come trattare i dati non territoriali fermi prima del 2026 (es. consultori 2019, ISTAT 2023). Proposta dell'LLM, non ancora approvata: ultimo anno disponibile, con anno di riferimento dichiarato.
+- **Stato:** presa.
+
+### D-29 · 2026-12-23 · SITUAS pfun-73 e pfun-74 esclusi dai passi successivi #riportare-nel-report
+- **Decisione:** facendo una raccolta «massimalista» di cosa poteva essere interessante dal portale SITUAS, si era scelto inizialmente di recuperare pfun-73 e pfun-74, ma a seguito della stesura e conferma della prima versione della purpose e delle CQ per il momento è stato deciso di scartarli per i passi successivi.
+- **Perché:** nessuna CQ usa le loro colonne (73: caratteristiche del territorio; 74: popolazione e superficie).
+- **File:** gli estratti Sardegna restano nel repository come traccia della raccolta; non entrano in profilazione, modello e grafo.
+- **Riapribile se:** una CQ richiede popolazione, superficie o caratteristiche del territorio.
+- **Stato:** presa, riapribile.
+
+### D-30 · 2026-12-23 · Script di download autonomi per default
+- **Decisione:** senza argomenti ogni script di download scarica ciò che serve al progetto, così da girare in una pipeline senza input umano (o ridotto al minimo). Gli altri dataset restano scaricabili a richiesta.
+- **Applicata a:** SITUAS (`pfun-61` 2010-2026 e `pfun-129`, Sardegna, variazioni fino alla data di lancio se non si passa `--alla-data`; conteggio diverso dall'atteso = errore). Gli altri script si rivedono uno per volta nella verifica per dataset.
+- **Stato:** presa.
+
 ### Domande aperte
 - Ai docenti: perimetro regionale accettabile; numero minimo di dataset; come si consegna il repository e se la struttura aggiuntiva è accettata; formato della scheda metadati in `Metadata/`.
-- Quali dataset entrano davvero (decidono D-13 e le CQ scritte dall'autore, D-18).
+- Quali dataset entrano davvero (decidono le CQ scritte dall'autore, D-18).
 - Cosa significa "capacità" nelle CQ di riferimento di Trento (12 CQ includono la "pianificazione della capacità", L12 p.19): posti letto/apparecchiature (#17, #14) o volumi di attività? Da chiarire quando si scrivono le CQ; incide su D-17.
 - Legame comune → ASL: fonte trovata (D-24); resta il confronto con le tassonomie dei siti ASL per le altre 7 ASL.
 - Conferma della licenza SITUAS sul portale ISTAT.
+- TODO (2026-12-23) Tre requisiti per CQ: tabella `cq_id | hierarchy | reference_year | spatial` (none/containment/distance) in `1.2-competency-questions/`; `traceability.csv` invariata. Da decidere: campi vuoti o valori proposti.
+- TODO (2026-12-23) «Near» (CQ 2.1): distanza calcolata fuori dal KG (proposta) o `bordersWith` (solo con una CQ; isole senza confinanti, es. Carloforte). Confini ISTAT non ancora scaricati.
 
 ---
 
@@ -196,5 +218,7 @@ Base: L0 p.19 (uso ammesso se riconosciuto e documentato) e L0 p.26 (dichiarazio
 | 2026-12-22 | Aggiornamento di questo diario (D-27, registro) e di una nota in `KG-L6 KG Tools Part 2` | `Documentation/decision-log.md`, `~/logseq-unitn` | Da verificare dall'autore |
 | 2026-12-22 | Personas e scenari: schema vuoto, note di revisione, riferimenti di metodo; poi, su indicazione dell'autore, riscrittura in prima persona, ridistribuzione tra persona e scenario e traduzione in inglese; `purpose.md` tradotto dalla bozza dell'autore con l'aggiunta degli utenti professionali | `Phase 1 - Purpose Definition/` | Contenuto e scelte (luoghi, nomi, esigenze) dell'autore; testi inglesi da verificare dall'autore |
 | 2026-12-23 | CQ scritte dall'autore: correzione ortografica e grammaticale (portata invariata), un file per CQ; controllo di qualità di personas, scenari e CQ; ricerca di termini per «guardia medica» (OntoPiA, Schema.org) | `Phase 1 - Purpose Definition/1.2-competency-questions/` | Poi, con l'ok dell'autore: modificate CQ 1.1, 2.1, 4.1, 5.1; aggiunte 2.4 (proposta LLM) e 1.4, 2.5, 2.6, 4.2 (contenuto dell'autore, resa in inglese); refusi nelle personas. Generato `Documentation/traceability.csv` dai file delle CQ. Testi da verificare dall'autore |
+| 2026-12-23 | Fase dati: verifica di copertura CQ per CQ su colonne e join, controllo di dati personali e checksum, verifica della riconduzione dei codici comune al 2026; stesura di D-28 | `Documentation/decision-log.md` (nessuna modifica ai dati) | Script di controllo ad hoc eseguiti dall'LLM; decisione dell'autore; testo di D-28 da verificare dall'autore |
+| 2026-12-23 | Script SITUAS: selezione di default, limite delle variazioni (data di lancio o `--alla-data`), test senza rete; aggiornamento del manifest | `src/scripts/istat/situas/download.py`, `tests/`, `data/raw/MANIFEST.md` | test senza rete eseguiti (prima falliti, poi passati); esecuzione di default senza modifiche ai grezzi; da rivedere dall'autore |
 
 **Da fare a fine progetto:** completare la tabella con ogni compito svolto con l'LLM (incluso SPARQL, mapping, ontologia, se usato) e la verifica umana indipendente, poi redigere la dichiarazione di p.26 sulla base di questa tabella.
