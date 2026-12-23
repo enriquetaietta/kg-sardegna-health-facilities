@@ -12,7 +12,7 @@ Personal information:
 - Age: 40
 - Sex: M
 - Occupation: medical representative
-- Driving licence / transport: has a car
-- Education: 
+- Driving licence / transport: Car driving licence
+- Education: Master's degree 
 
 Evidence / assumptions: 

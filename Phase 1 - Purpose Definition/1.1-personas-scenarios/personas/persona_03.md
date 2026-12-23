@@ -12,7 +12,7 @@ Personal information:
 - Age: 49
 - Sex: F
 - Occupation: unemployed
-- Driving licence / transport: has a car
+- Driving licence / transport: Car driving licence
 - Education: no university degree
 
 Evidence / assumptions: 

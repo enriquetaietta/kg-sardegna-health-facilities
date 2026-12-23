@@ -4,7 +4,7 @@ Description: Giada works as a lawyer in a law firm and is going through her firs
 
 Reference scenarios: S02
 
-Needs/Purposes: choose the hospital that will take care of her for the final stages of pregnancy and for childbirth. 
+Needs/Purposes: Choose the hospital that will take care of her for the final stages of pregnancy and for childbirth. 
 
 Technological resources: PC and smartphone
 
@@ -12,7 +12,7 @@ Personal information:
 - Age: 35
 - Sex: F
 - Occupation: lawyer
-- Driving licence / transport: has a car
-- Education: 
+- Driving licence / transport: Car driving licence
+- Education: Master's degree 
 
 Evidence / assumptions: 
