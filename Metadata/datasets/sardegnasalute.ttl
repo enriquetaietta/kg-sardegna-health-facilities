@@ -1,0 +1,134 @@
+# generato da src.scripts.sardegnasalute.describe: non modificare a mano
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix spdx: <http://spdx.org/rdf/terms#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:kg-sardegna:dataset:sardegnasalute-strutture-private-accreditate> a dcat:Dataset ;
+  dct:title "Strutture sanitarie e socio-sanitarie private accreditate"@it ;
+  dct:description "Solo strutture private: le pubbliche non ci sono. Più righe per lo stesso NR. REGISTRO REGIONALE: una riga non è una struttura. ASL va da 1 a 8: non sono i codici azienda usati negli open data. Comune solo per nome: va ricondotto al codice ISTAT."@it ;
+  dct:publisher <https://www.sardegnasalute.it/> ;
+  dcat:landingPage <https://www.sardegnasalute.it/sistema-sanitario-regionale/le-strutture-sanitarie-e-socio-sanitarie> ;
+  dct:rights "Licenza non trovata: nessun riferimento diretto al file."@it ;
+  dct:spatial "Sardegna"@it ;
+  dcat:keyword "sanità"@it, "Sardegna"@it ;
+  dcat:distribution
+    [ a dcat:Distribution ;
+      dct:title "9_463_20260923171504.xlsx" ;
+      dcat:accessURL <https://www.regione.sardegna.it/documenti/9_463_20260923171504.xlsx> ;
+      dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
+      prov:generatedAtTime "2026-12-28T17:22:58+00:00"^^xsd:dateTime ;
+      spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "0e7c1cc18a754a66c8d4fabd7ad34eafafca4617783bc8a9a52fec5666394217" ] ] .
+
+<urn:kg-sardegna:dataset:sardegnasalute-dati-anagrafici-delle-strutture-sanitarie> a dcat:Dataset ;
+  dct:title "Anagrafica delle strutture sanitarie (STS11)"@it ;
+  dct:description "Senza comune, indirizzo e tipo di struttura. CODICE STS11 si ripete tra aziende: la chiave è CODICE AZIENDA + CODICE STS11 (D-35). In osservazione, non usato come anagrafica (D-35)."@it ;
+  dct:publisher <https://www.sardegnasalute.it/> ;
+  dcat:landingPage <https://www.sardegnasalute.it/sistema-sanitario-regionale/open-data> ;
+  dct:rights "Licenza: Creative commons 4.0 (come dichiarato sulla pagina; variante non specificata)"@it ;
+  dct:spatial "Sardegna"@it ;
+  dcat:keyword "sanità"@it, "Sardegna"@it ;
+  dcat:distribution
+    [ a dcat:Distribution ;
+      dct:title "01_1_STS11_Anagrafica_Strutture_Sanitarie_nota_metodologica.pdf" ;
+      dcat:accessURL <https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-1/01_1_STS11_Anagrafica_Strutture_Sanitarie_nota_metodologica.pdf> ;
+      dcat:mediaType <https://www.iana.org/assignments/media-types/application/pdf> ;
+      prov:generatedAtTime "2026-12-28T17:25:04+00:00"^^xsd:dateTime ;
+      spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "26c70ffa4bdac39f05e5d5c118468aa09df11f86bd01768dbed6f17648fe4f11" ] ],
+    [ a dcat:Distribution ;
+      dct:title "STS11_Anagrafica_Strutture_Sanitarie.csv" ;
+      dcat:accessURL <https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-1/STS11_Anagrafica_Strutture_Sanitarie.csv> ;
+      dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+      prov:generatedAtTime "2026-12-28T17:25:03+00:00"^^xsd:dateTime ;
+      spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "83d58de24f77e6f2b30d6ec9fc498584d831d65253d2093bed80a35e48ec426f" ] ],
+    [ a dcat:Distribution ;
+      dct:title "STS11_Anagrafica_Strutture_Sanitarie_descrizione.csv" ;
+      dcat:accessURL <https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-1/STS11_Anagrafica_Strutture_Sanitarie_descrizione.csv> ;
+      dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+      prov:generatedAtTime "2026-12-28T17:25:04+00:00"^^xsd:dateTime ;
+      spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "9695f190ac2091e263f81e013b9a8ea5cbb0b9ad3a0f3179ecd698f26d46212a" ] ] .
+
+<urn:kg-sardegna:dataset:sardegnasalute-dati-anagrafici-delle-strutture-di-ricovero> a dcat:Dataset ;
+  dct:title "Anagrafica delle strutture di ricovero (HSP11)"@it ;
+  dct:description "Senza comune e indirizzo. Il flag PUNTO NASCITA non descrive l'attività effettiva (D-37). In osservazione, non usato come anagrafica (D-35)."@it ;
+  dct:publisher <https://www.sardegnasalute.it/> ;
+  dcat:landingPage <https://www.sardegnasalute.it/sistema-sanitario-regionale/open-data> ;
+  dct:rights "Licenza: Creative commons 4.0 (come dichiarato sulla pagina; variante non specificata)"@it ;
+  dct:spatial "Sardegna"@it ;
+  dcat:keyword "sanità"@it, "Sardegna"@it ;
+  dcat:distribution
+    [ a dcat:Distribution ;
+      dct:title "01_2_HSP11_Anagrafica_Strutture_Ricovero_nota_metodologica.pdf" ;
+      dcat:accessURL <https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-1.2/01_2_HSP11_Anagrafica_Strutture_Ricovero_nota_metodologica.pdf> ;
+      dcat:mediaType <https://www.iana.org/assignments/media-types/application/pdf> ;
+      prov:generatedAtTime "2026-12-28T17:25:05+00:00"^^xsd:dateTime ;
+      spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "6dcec2c99d430e69ff80d42d39d5cca7387c488e422336290f02575a73f3f623" ] ],
+    [ a dcat:Distribution ;
+      dct:title "HSP11_Anagrafica_Strutture_Ricovero.csv" ;
+      dcat:accessURL <https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-1.2/HSP11_Anagrafica_Strutture_Ricovero.csv> ;
+      dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+      prov:generatedAtTime "2026-12-28T17:25:04+00:00"^^xsd:dateTime ;
+      spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "2e802bb61a494586a7d6db117963014c7f41e34ed7d8d2b579b8d91936468fba" ] ],
+    [ a dcat:Distribution ;
+      dct:title "HSP11_Anagrafica_Strutture_Ricovero_descrizione.csv" ;
+      dcat:accessURL <https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-1.2/HSP11_Anagrafica_Strutture_Ricovero_descrizione.csv> ;
+      dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+      prov:generatedAtTime "2026-12-28T17:25:05+00:00"^^xsd:dateTime ;
+      spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "4f270f41c82040d74e14b65961bca27bc3fd55bc7f6cfd491040a1351dfcd88a" ] ] .
+
+<urn:kg-sardegna:dataset:sardegnasalute-volume-di-parti-per-punto-nascita> a dcat:Dataset ;
+  dct:title "Volume di parti per punto nascita (CEDAP)"@it ;
+  dct:description "Dati mensili; l'anno in corso è parziale (D-36). Il punto nascita è identificato solo dal nome, senza codice struttura né comune."@it ;
+  dct:publisher <https://www.sardegnasalute.it/> ;
+  dcat:landingPage <https://www.sardegnasalute.it/sistema-sanitario-regionale/open-data> ;
+  dct:rights "Licenza: Creative commons 4.0 (come dichiarato sulla pagina; variante non specificata)"@it ;
+  dct:spatial "Sardegna"@it ;
+  dcat:keyword "sanità"@it, "Sardegna"@it ;
+  dcat:distribution
+    [ a dcat:Distribution ;
+      dct:title "34_CEDAP_Volume_Parti_Per_Punto_Nascita_nota_metodologica.pdf" ;
+      dcat:accessURL <https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-17/34_CEDAP_Volume_Parti_Per_Punto_Nascita_nota_metodologica.pdf> ;
+      dcat:mediaType <https://www.iana.org/assignments/media-types/application/pdf> ;
+      prov:generatedAtTime "2026-12-28T17:22:59+00:00"^^xsd:dateTime ;
+      spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "10bfd5f2f88504a73caf0108864fec1b0d7f0e017e0a257600e9e5501605bbf2" ] ],
+    [ a dcat:Distribution ;
+      dct:title "CEDAP_Volume_Parti_Per_Punto_Nascita.csv" ;
+      dcat:accessURL <https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-17/CEDAP_Volume_Parti_Per_Punto_Nascita.csv> ;
+      dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+      prov:generatedAtTime "2026-12-28T17:22:58+00:00"^^xsd:dateTime ;
+      spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "2d39c316a8fa4be875a83bed93bba1cd45a3ddad381ccca27d4df37a6479a4ab" ] ],
+    [ a dcat:Distribution ;
+      dct:title "CEDAP_Volume_Parti_Per_Punto_Nascita_descrizione.csv" ;
+      dcat:accessURL <https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-17/CEDAP_Volume_Parti_Per_Punto_Nascita_descrizione.csv> ;
+      dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+      prov:generatedAtTime "2026-12-28T17:22:58+00:00"^^xsd:dateTime ;
+      spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "548fd848764624498901b94662107eb66c0da83d62f344432ca2943af6731617" ] ] .
+
+<urn:kg-sardegna:dataset:sardegnasalute-volume-di-parti-per-modalita-e-per-punto-nascita> a dcat:Dataset ;
+  dct:title "Volume di parti per modalità e punto nascita (CEDAP)"@it ;
+  dct:description "Dati mensili per modalità; i totali coincidono con il volume di parti per punto nascita. La descrizione della fonte parla di parto spontaneo o indotto; i valori di TIPOLOGIA PARTO sono le modalità in tabella."@it ;
+  dct:publisher <https://www.sardegnasalute.it/> ;
+  dcat:landingPage <https://www.sardegnasalute.it/sistema-sanitario-regionale/open-data> ;
+  dct:rights "Licenza: Creative commons 4.0 (come dichiarato sulla pagina; variante non specificata)"@it ;
+  dct:spatial "Sardegna"@it ;
+  dcat:keyword "sanità"@it, "Sardegna"@it ;
+  dcat:distribution
+    [ a dcat:Distribution ;
+      dct:title "35_CEDAP_Volume_Parti_Per_Punto_Nascita_E_Modalita_nota_metodologica.pdf" ;
+      dcat:accessURL <https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-18/35_CEDAP_Volume_Parti_Per_Punto_Nascita_E_Modalita_nota_metodologica.pdf> ;
+      dcat:mediaType <https://www.iana.org/assignments/media-types/application/pdf> ;
+      prov:generatedAtTime "2026-12-28T17:23:00+00:00"^^xsd:dateTime ;
+      spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "2eaec6e59b170fea1347cd9e78be1ec04021882ca7db9d1e6df023fcd8754445" ] ],
+    [ a dcat:Distribution ;
+      dct:title "CEDAP_Volume_Parti_Per_Punto_Nascita_E_Modalita.csv" ;
+      dcat:accessURL <https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-18/CEDAP_Volume_Parti_Per_Punto_Nascita_E_Modalita.csv> ;
+      dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+      prov:generatedAtTime "2026-12-28T17:22:59+00:00"^^xsd:dateTime ;
+      spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "0b6716e18b8262f4a4f12a98a6f531cb841a8eac80e4bac718f2b9f0edfa1c19" ] ],
+    [ a dcat:Distribution ;
+      dct:title "CEDAP_Volume_Parti_Per_Punto_Nascita_E_Modalita_descrizione.csv" ;
+      dcat:accessURL <https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-18/CEDAP_Volume_Parti_Per_Punto_Nascita_E_Modalita_descrizione.csv> ;
+      dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+      prov:generatedAtTime "2026-12-28T17:22:59+00:00"^^xsd:dateTime ;
+      spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "9fa6280fc69ce1932f12d1936afc3f55b10d2fa3be3d3ac568ecf155504e6342" ] ] .

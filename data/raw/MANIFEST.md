@@ -43,6 +43,7 @@ Verifica: il codice catastale dei 377 comuni è identico in tutti gli anni; ness
 ## sardegnasalute (nuovo portale, senza cartella dell'anno)
 
 Fonte: Sardegna Salute, https://www.sardegnasalute.it/sistema-sanitario-regionale. Sostituisce la vecchia pagina `opendata.html` (D-32).
+Profilo: `data/profile/sardegnasalute.md`; DCAT: `Metadata/datasets/sardegnasalute.ttl` (rigenerabili con `python -m src.scripts.sardegnasalute.describe`).
 Percorso: `sardegnasalute/<sezione>/<dataset>/`. Comando: `python -m src.scripts.sardegnasalute.download` (tutti) oppure `--dataset <nome> --force`.
 
 | Dataset | File | Record | Licenza | Versionato |
@@ -53,6 +54,5 @@ Percorso: `sardegnasalute/<sezione>/<dataset>/`. Comando: `python -m src.scripts
 | `volume-di-parti-per-punto-nascita` | CSV, descrizione, nota metodologica (PDF) | 651 | Creative commons 4.0 (dichiarata; variante non specificata) | sì |
 | `volume-di-parti-per-modalita-e-per-punto-nascita` | CSV, descrizione, nota metodologica (PDF) | 1934 | come sopra | sì |
 
-Dati mensili 2021-2026 (al momento dello scarico il 2026 arriva ad agosto), aggiornamento 2026-11-15.
 Parti: dati mensili 2021-2026 (al momento dello scarico il 2026 arriva ad agosto). Aggiornamento dei dataset open data: 2026-11-15 (STS11 e HSP11 riscaricati il 2026-12-28: rispetto alla copia del 2026-11-29, aggiornata al 2026-10-15, cambia solo `DATA AGGIORNAMENTO`).
 
