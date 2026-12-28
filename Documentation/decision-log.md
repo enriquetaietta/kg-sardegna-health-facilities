@@ -242,6 +242,17 @@ Una voce per decisione, in ordine cronologico. Campi: decisione, perché, altern
 - TODO (2026-12-23) Tre requisiti per CQ: tabella `cq_id | hierarchy | reference_year | spatial` (none/containment/distance) in `1.2-competency-questions/`; `traceability.csv` invariata. Da decidere: campi vuoti o valori proposti.
 - TODO (2026-12-23) «Near» (CQ 2.1): distanza calcolata fuori dal KG (proposta) o `bordersWith` (solo con una CQ; isole senza confinanti, es. Carloforte). Confini ISTAT non ancora scaricati.
 
+### D-38 · 2026-12-29 · Chiavi di collegamento tra i dataset #riportare-nel-report
+- **Comune:** `PRO_COM_T` 2026. Aggancio per nome, senza differenze di maiuscole, spazi e apostrofi, più due alias: `Cortoghiana` → Carbonia (frazione), `Quatucciu` → Quartucciu (refuso).
+- **ASL:** codice attuale 301–308; il valore n della colonna `ASL` dell'anagrafica privata corrisponde a 30n. Si conserva il valore della fonte, non lo si ricava dal comune. I codici 101–108 (solo 2021) non servono per il 2026. Le aziende ospedaliere 904–906 sono entità a parte.
+- **Punto nascita:** identificativo nostro in una tabella curata a mano (nome CEDAP → comune, codice `HSP11` come riferimento incrociato). Comuni di Brotzu e SS. Trinità: Cagliari; Policlinico di Monserrato: Monserrato (conferma dell'autore); per gli altri 8 il comune si legge nel nome.
+- **Sede privata:** `NR. REGISTRO REGIONALE` + comune + indirizzo (414 sedi). Nessuna fusione per solo indirizzo. Il codice fiscale non entra negli IRI.
+- **Perché:** i dataset committati non hanno un codice comune; CEDAP non ha codice struttura né comune.
+- **Verifica (LLM, sui dati committati):** comuni dell'XLSX 873 righe su 880 con la regola, 880 con gli alias; `ASL` n coerente con la geografia in 879 righe su 880 (eccezione: cure domiciliari HIV, ASL 8, Sassari); 0 numeri di registro con titolari diversi, 6 con più indirizzi; 9 coppie comune + indirizzo con più titolari. Alias e comuni degli ospedali proposti dall'LLM e confermati dall'autore.
+- **Dove:** tabelle in `mapping/` (CSV), aggancio in `src/scripts/keys/resolve.py`. Il passaggio a un database con migrazioni yoyo è rimandato (issue #1, proposta dell'autore).
+- **Aperto:** stabilità di `NR. REGISTRO` tra determinazioni; schema degli IRI (fase Knowledge).
+- **Stato:** presa.
+
 ---
 
 ## 2. Registro d'uso dell'LLM
@@ -274,3 +285,5 @@ Base: L0 p.19 (uso ammesso se riconosciuto e documentato) e L0 p.26 (dichiarazio
 | 2026-12-28 | Sardegna Salute: verifica del cambio di portale, lettura delle pagine con browser headless, riscrittura dello script e dei test, manifest e D-32 | `src/scripts/sardegnasalute/`, `tests/`, `.gitignore`, `Documentation/` | Test senza rete (prima falliti, poi passati); file scaricati e controllati dall'LLM; fonti e perimetro indicati dall'autore; da rivedere dall'autore |
 | 2026-12-28 | Vista d'insieme di colonne e chiavi di collegamento tra dataset (generatore e test; diagramma Mermaid tolto su richiesta dell'autore) | `src/scripts/overview/`, `data/profile/overview.md` (locali, non versionati) | Test senza rete (prima falliti); esempi ricontrollati dall'LLM per dati personali; collegamenti dedotti dai nomi delle colonne, non verificati sui valori; da rivedere dall'autore |
 | 2026-12-28 | Sardegna Salute: generatore di profilo e DCAT, note sui limiti dei dataset, `source_columns` per le CQ 1.1, 1.3, 2.1, 2.2, 2.4, 2.5, 2.6, 3.1 | `src/scripts/sardegnasalute/describe.py`, `tests/`, `data/profile/`, `Metadata/`, `Documentation/`, `data/raw/MANIFEST.md` | Test senza rete (prima falliti); Turtle letto con `rdflib`; coerenza tra i due file sui parti verificata; scelta delle colonne e note da rivedere dall'autore |
+| 2026-12-29 | Chiavi di collegamento: misure sui join, proposta e testo di D-38 | `Documentation/decision-log.md` | Script di controllo ad hoc; alias, comuni degli ospedali e chiavi approvati dall'autore |
+| 2026-12-29 | Tabelle di corrispondenza, funzione di aggancio con test, testo della issue #1 | `mapping/`, `src/scripts/keys/`, `tests/test_keys.py`, GitHub | Test sui grezzi versionati (prima falliti); corrispondenze approvate dall'autore; codice da rivedere dall'autore |
