@@ -5,7 +5,7 @@ Raw files are not committed; run the download scripts in `src/` to rebuild them.
 
 ## istat / situas (anno 2026, `pdata` = 01/01/2026)
 
-Fonte: ISTAT, SITUAS (API pubbliche `situas-servizi.istat.it/publish`). Licenza: CC 4.0 secondo il catalogo dati del progetto; da confermare sul portale (la licenza è un metadato da dichiarare, non un vincolo d'uso).
+Fonte: ISTAT, SITUAS (API pubbliche `situas-servizi.istat.it/publish`). Licenza: **non trovata** (nessun riferimento diretto a SITUAS o alla sua API). Profilo: `data/profile/istat/situas.md`; DCAT: `Metadata/datasets/istat-situas.ttl` (rigenerabili con `python -m src.scripts.istat.situas.describe`).
 
 **Selezione del progetto**: `python -m src.scripts.istat.situas.download`, senza argomenti, scarica per la Sardegna `pfun-61` 2010-2026 e `pfun-129` fino alla data di lancio (`--alla-data gg/mm/aaaa` per fissarla; quelli versionati sono del 29/11/2026). I file presenti non vengono riscaricati.
 

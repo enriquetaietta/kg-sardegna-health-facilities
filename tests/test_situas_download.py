@@ -85,6 +85,12 @@ class DownloadTest(unittest.TestCase):
         self.run_script("--pfun", "61", "--nazionale")
         self.assertEqual(self.written(), ["2026/pfun-61.json"])
 
+    def test_sidecar_records_the_licence(self):
+        self.run_script()
+        for name in ("2026/pfun-61.reg20.json", "2026/pfun-129.reg20.json"):
+            prov = json.loads((self.root / "istat/situas" / (name + ".provenance.json")).read_text())
+            self.assertEqual(prov["license"], "non trovata")
+
     def test_record_count_mismatch_fails_the_run(self):
         client.get_count.return_value = 99
         with self.assertRaises(SystemExit) as ctx:

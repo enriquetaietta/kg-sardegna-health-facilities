@@ -40,6 +40,7 @@ ANNI_ANAGRAFICA = range(2010, ANNO_KG + 1)
 PFUN_ANAGRAFICA = [61]                  # pfun-73 e pfun-74 solo a richiesta (D-29)
 PFUN_VARIAZIONI = [129]                 # gli altri dataset di variazioni solo a richiesta
 REGIONE_KG = 20                         # Sardegna
+LICENSE = "non trovata"                 # nessun riferimento diretto a SITUAS o alla sua API (D-31)
 
 
 def _dump(obj) -> bytes:
@@ -76,11 +77,11 @@ def download_variazione(pfun: int, force: bool = False, regione: int | None = RE
         return
     if dict(VARIAZIONI)[pfun] == "DATA":
         records, url = client.get_records(pfun, data_a), client.data_url(pfun, data_a)
-        extra = {"pdata": data_a}
+        extra = {"pdata": data_a, "license": LICENSE}
     else:
         records = client.get_period_records(pfun, HISTORY_START, data_a)
         url = client.period_url(pfun, HISTORY_START, data_a)
-        extra = {"pdatada": HISTORY_START, "pdataa": data_a}
+        extra = {"pdatada": HISTORY_START, "pdataa": data_a, "license": LICENSE}
     if regione is not None:
         extra.update(filter=f"sigla in {sorted(SIGLE_PER_REGIONE[regione])} (lato evento o _REL)",
                      n_records_before_filter=len(records))
@@ -102,7 +103,7 @@ def download_pfun(pfun: int, anno: int, force: bool = False, regione: int | None
     records = client.get_records(pfun, pdata)
     if len(records) != expected:
         sys.exit(f"ERRORE pfun={pfun} anno={anno}: scaricati {len(records)} record, attesi {expected}")
-    extra = {"pdata": pdata, "expected_count": expected}
+    extra = {"pdata": pdata, "expected_count": expected, "license": LICENSE}
     if regione is not None:
         if records and "COD_REG" not in records[0]:
             sys.exit(f"pfun={pfun}: il dataset non ha la colonna COD_REG, filtro non applicabile")

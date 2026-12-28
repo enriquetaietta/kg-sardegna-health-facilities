@@ -185,12 +185,18 @@ Una voce per decisione, in ordine cronologico. Campi: decisione, perché, altern
 - **Applicata a:** SITUAS (`pfun-61` 2010-2026 e `pfun-129`, Sardegna, variazioni fino alla data di lancio se non si passa `--alla-data`; conteggio diverso dall'atteso = errore). Gli altri script si rivedono uno per volta nella verifica per dataset.
 - **Stato:** presa.
 
+### D-31 · 2026-12-23 · SITUAS: licenza, profilo e metadati
+- **Licenza:** **non trovata**. Regola: senza un riferimento diretto alla fonte la licenza si registra come sconosciuta o non trovata, non si deduce. Cercato il 2026-12-23: il portale SITUAS non restituisce testo alla lettura automatica; le note legali generali di istat.it non nominano SITUAS né l'API. Il «CC 4.0» annotato in precedenza (catalogo dati del progetto) non ha un riferimento diretto e non si usa.
+- **Profilo e metadati:** generati da `src/scripts/istat/situas/describe.py` per i soli dataset della selezione (`pfun-61`, `pfun-129`): `data/profile/istat/situas.md` e `Metadata/datasets/istat-situas.ttl` (DCAT). I sidecar scaricati prima di oggi non hanno il campo licenza e non sono stati modificati.
+- **Aperto:** IRI provvisori `urn:kg-sardegna:...` fino allo schema degli IRI; formato richiesto dai docenti; profilo DCAT-AP_IT non validato.
+- **Stato:** presa.
+
 ### Domande aperte
 - Ai docenti: perimetro regionale accettabile; numero minimo di dataset; come si consegna il repository e se la struttura aggiuntiva è accettata; formato della scheda metadati in `Metadata/`.
 - Quali dataset entrano davvero (decidono le CQ scritte dall'autore, D-18).
 - Cosa significa "capacità" nelle CQ di riferimento di Trento (12 CQ includono la "pianificazione della capacità", L12 p.19): posti letto/apparecchiature (#17, #14) o volumi di attività? Da chiarire quando si scrivono le CQ; incide su D-17.
 - Legame comune → ASL: fonte trovata (D-24); resta il confronto con le tassonomie dei siti ASL per le altre 7 ASL.
-- Conferma della licenza SITUAS sul portale ISTAT.
+- Licenza SITUAS non trovata (D-31): da cercare sul portale dal browser o chiedere a ISTAT.
 - TODO (2026-12-23) Tre requisiti per CQ: tabella `cq_id | hierarchy | reference_year | spatial` (none/containment/distance) in `1.2-competency-questions/`; `traceability.csv` invariata. Da decidere: campi vuoti o valori proposti.
 - TODO (2026-12-23) «Near» (CQ 2.1): distanza calcolata fuori dal KG (proposta) o `bordersWith` (solo con una CQ; isole senza confinanti, es. Carloforte). Confini ISTAT non ancora scaricati.
 
@@ -220,5 +226,6 @@ Base: L0 p.19 (uso ammesso se riconosciuto e documentato) e L0 p.26 (dichiarazio
 | 2026-12-23 | CQ scritte dall'autore: correzione ortografica e grammaticale (portata invariata), un file per CQ; controllo di qualità di personas, scenari e CQ; ricerca di termini per «guardia medica» (OntoPiA, Schema.org) | `Phase 1 - Purpose Definition/1.2-competency-questions/` | Poi, con l'ok dell'autore: modificate CQ 1.1, 2.1, 4.1, 5.1; aggiunte 2.4 (proposta LLM) e 1.4, 2.5, 2.6, 4.2 (contenuto dell'autore, resa in inglese); refusi nelle personas. Generato `Documentation/traceability.csv` dai file delle CQ. Testi da verificare dall'autore |
 | 2026-12-23 | Fase dati: verifica di copertura CQ per CQ su colonne e join, controllo di dati personali e checksum, verifica della riconduzione dei codici comune al 2026; stesura di D-28 | `Documentation/decision-log.md` (nessuna modifica ai dati) | Script di controllo ad hoc eseguiti dall'LLM; decisione dell'autore; testo di D-28 da verificare dall'autore |
 | 2026-12-23 | Script SITUAS: selezione di default, limite delle variazioni (data di lancio o `--alla-data`), test senza rete; aggiornamento del manifest | `src/scripts/istat/situas/download.py`, `tests/`, `data/raw/MANIFEST.md` | test senza rete eseguiti (prima falliti, poi passati); esecuzione di default senza modifiche ai grezzi; da rivedere dall'autore |
+| 2026-12-23 | SITUAS: ricerca della licenza, generatore di profilo e DCAT, `source_columns` in `traceability.csv` | `src/scripts/istat/situas/`, `data/profile/`, `Metadata/`, `Documentation/` | Test senza rete; Turtle letto con `rdflib`; licenza non trovata (la proposta dell'LLM di dedurla da istat.it è stata respinta dall'autore); testi e scelta delle colonne da rivedere dall'autore |
 
 **Da fare a fine progetto:** completare la tabella con ogni compito svolto con l'LLM (incluso SPARQL, mapping, ontologia, se usato) e la verifica umana indipendente, poi redigere la dichiarazione di p.26 sulla base di questa tabella.
