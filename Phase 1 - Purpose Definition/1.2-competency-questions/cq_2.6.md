@@ -1,6 +1,6 @@
 CQ: CQ2.6
 
-Question: How many facilities with a maternity unit have more than 500 births per year?
+Question: How many facilities with a maternity unit have recorded more than 500 births so far in 2026?
 
 Scenario: S02
 

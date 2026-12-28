@@ -16,8 +16,8 @@ Fonte: ISTAT, SITUAS (API pubbliche `situas-servizi.istat.it/publish`). Licenza:
 | `pfun-73.json` | Comuni – caratteristiche del territorio | 7896 | no | `--pfun 73 --nazionale` |
 | `pfun-74.json` | Comuni – dimensione | 7896 | no | `--pfun 74 --nazionale` |
 | `pfun-61.reg20.json` | come sopra, solo Sardegna (`COD_REG == 20`) | 377 | sì | nessun argomento |
-| `pfun-73.reg20.json` | idem | 377 | sì | `--pfun 73` (a richiesta, D-29) |
-| `pfun-74.reg20.json` | idem | 377 | sì | `--pfun 74` (a richiesta, D-29) |
+| `pfun-73.reg20.json` | idem | 377 | sì | `--pfun 73` (a richiesta, D-34) |
+| `pfun-74.reg20.json` | idem | 377 | sì | `--pfun 74` (a richiesta, D-34) |
 
 Percorso: `istat/situas/2026/`. Ogni file ha il sidecar `*.provenance.json` (URL, data scarico, sha256, n. record, filtro applicato). Per i pfun c'è anche `pfun-N.columns.json` (metadati di colonna dall'API, versionato).
 

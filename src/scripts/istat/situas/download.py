@@ -37,7 +37,7 @@ FONTE, PORTALE = "istat", "situas"
 # Selezione del progetto: è ciò che lo script scarica senza argomenti.
 ANNO_KG = 2026                          # il KG è una fotografia al 2026 (D-28)
 ANNI_ANAGRAFICA = range(2010, ANNO_KG + 1)
-PFUN_ANAGRAFICA = [61]                  # pfun-73 e pfun-74 solo a richiesta (D-29)
+PFUN_ANAGRAFICA = [61]                  # pfun-73 e pfun-74 solo a richiesta (D-34)
 PFUN_VARIAZIONI = [129]                 # gli altri dataset di variazioni solo a richiesta
 REGIONE_KG = 20                         # Sardegna
 LICENSE = "non trovata"                 # nessun riferimento diretto a SITUAS o alla sua API (D-31)

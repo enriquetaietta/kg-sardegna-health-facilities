@@ -178,7 +178,7 @@ Una voce per decisione, in ordine cronologico. Campi: decisione, perché, altern
 - **Perché:** nessuna CQ usa le loro colonne (73: caratteristiche del territorio; 74: popolazione e superficie).
 - **File:** gli estratti Sardegna restano nel repository come traccia della raccolta; non entrano in profilazione, modello e grafo.
 - **Riapribile se:** una CQ richiede popolazione, superficie o caratteristiche del territorio.
-- **Stato:** presa, riapribile.
+- **Stato:** superata da D-34.
 
 ### D-30 · 2026-12-23 · Script di download autonomi per default
 - **Decisione:** senza argomenti ogni script di download scarica ciò che serve al progetto, così da girare in una pipeline senza input umano (o ridotto al minimo). Gli altri dataset restano scaricabili a richiesta.
@@ -204,6 +204,33 @@ Una voce per decisione, in ordine cronologico. Campi: decisione, perché, altern
 - **Perché:** sono dataset pubblicati dalla Regione e scaricati dai suoi link, non raccolti con scraping.
 - **Conseguenza:** contengono dati personali (titolari, un codice fiscale di persona fisica rilevato nell'XLSX, nomi e titoli professionali nei testi) che restano nella storia git. Da rivedere prima di rendere pubblico o consegnare il repository. D-06 resta valida per le altre fonti e per il grafo.
 - **Licenza:** invariata (XLSX: non trovata, D-31).
+- **Stato:** presa.
+
+### D-34 · 2026-12-28 · SITUAS pfun-73 e pfun-74 tenuti a disposizione (supera D-29) #riportare-nel-report
+- **Uso:** CQ 5.1. Nello scenario S05 (gita in barca lungo le coste) i comuni dell'itinerario sono implicitamente quelli bagnati dal mare.
+- **Decisione (autore):** pfun-73 può servire a CQ legate al mare, perché identifica i comuni litoranei (`COM_LIT`); l'utilità di pfun-74 è incerta, ma si tiene a portata di mano per un eventuale uso successivo.
+- **Cosa cambia:** tornano nella vista d'insieme. Il download resta a richiesta. Entrano nel modello e nel grafo solo quando una CQ usa le loro colonne.
+- **Stato:** presa.
+
+### D-35 · 2026-12-28 · HSP11 e STS11 in osservazione; primo giro completo sulle strutture private accreditate #riportare-nel-report
+- **Decisione (autore):** HSP11 e STS11 non si scartano e non si usano per ora: si valuta se altre anagrafiche li rendono superflui. Il primo giro completo (dizionario, modello, pulizia, RDF) usa come anagrafica `strutture-private-accreditate`.
+- **Verifica sui codici (LLM, confronto esatto con i file del Ministero in locale, filtrati sulla Sardegna):** i codici non sono solo interni al portale. `CODICE HSP11` = `Codice struttura`: 45 su 45 in «posti letto per struttura ospedaliera» (denominazioni concordanti nel campione letto); 15 su 43 in «apparecchiature» (tutti i codici che iniziano per 200; gli altri seguono schemi diversi). `CODICE STS11` = `Codice struttura` dei consultori: 72 su 72, ma il codice STS11 da solo si ripete tra aziende: la chiave è `CODICE AZIENDA` + `CODICE STS11` (dal lato Ministero `Codice ASL territoriale`, coerente nel campione letto).
+- **Limite:** l'anagrafica privata non contiene gli ospedali pubblici, quindi non gli 11 punti nascita dei dati CEDAP.
+- **Stato:** presa, da rivedere dopo il primo giro.
+
+### D-36 · 2026-12-28 · Parti: totale annuo, solo 2026, parzialità dichiarata come limite #riportare-nel-report
+- **Decisione (autore):** i dati dei parti si sommano in un totale per anno e si considera solo il 2026 (coerente con D-28). Il dato parziale è un limite da dichiarare nelle note e nel report.
+- **Limite rilevato (CSV «volume di parti per punto nascita»):** il 2026 arriva al più a 8 mesi e la copertura non è uniforme: 8 punti nascita (2.327 parti), Sassari Cliniche con 2 mesi soli (216), San Gavino con 7. Policlinico di Monserrato (1.054 parti nel 2025) e Ospedale Civile di Alghero non hanno righe 2026. Nel 2025 i punti erano 10 (6.282 parti).
+- **Effetto sulla CQ 2.6 (oltre 500 parti):** 1 punto nascita con i dati 2026 contro 5 con il 2025. La risposta va data con mesi coperti e punti mancanti.
+- **CQ riformulate (approvate dall'autore):** 2.2, 2.4 e 2.6 chiedono quanto registrato «so far in 2026».
+- **Stato:** presa.
+
+### D-37 · 2026-12-28 · CQ 2.5: «punto nascita» = struttura con parti registrati nel 2026 #riportare-nel-report
+- **Decisione (autore):** per la CQ 2.5 una struttura ha un punto nascita se ha parti registrati nel 2026 (dati CEDAP), coerente con D-36. Con i dati attuali sono 8. Il Policlinico di Monserrato (1.054 parti nel 2025, nessuna riga 2026) è dichiarato come mancante.
+- **Perché:** il flag `PUNTO NASCITA` di HSP11 (17 strutture attive) non descrive l'attività: 7 non compaiono mai nei parti 2021-2026, Lanusei e Alghero hanno cessato o quasi, il CTO di Iglesias ha parti ma flag `NO`.
+- **Verifica (LLM):** aggancio tra nomi CEDAP e codici HSP11 fatto a mano. I file del Ministero in locale non confermano i punti nascita (posti letto fino al 2019 senza reparto; rete di emergenza 2025 senza parti).
+- **Iglesias (conferma dell'autore):** il CTO (200030) è un punto nascita; conta per i suoi parti 2026, nonostante il flag `NO` in HSP11.
+- **Aperto:** conferma da fonte regionale per Monserrato e Lanusei.
 - **Stato:** presa.
 
 ### Domande aperte
