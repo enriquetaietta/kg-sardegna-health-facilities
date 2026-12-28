@@ -1,0 +1,13 @@
+{
+  "file": "CEDAP_Volume_Parti_Per_Punto_Nascita_E_Modalita.csv",
+  "url": "https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-18/CEDAP_Volume_Parti_Per_Punto_Nascita_E_Modalita.csv",
+  "retrieved_at": "2026-12-28T17:22:59+00:00",
+  "sha256": "0b6716e18b8262f4a4f12a98a6f531cb841a8eac80e4bac718f2b9f0edfa1c19",
+  "size_bytes": 208101,
+  "n_records": 1934,
+  "dataset": "volume-di-parti-per-modalita-e-per-punto-nascita",
+  "ruolo": "dataset",
+  "source_page": "https://www.sardegnasalute.it/sistema-sanitario-regionale/open-data",
+  "license": "Creative commons 4.0 (come dichiarato sulla pagina; variante non specificata)",
+  "content_type": "application/octet-stream"
+}

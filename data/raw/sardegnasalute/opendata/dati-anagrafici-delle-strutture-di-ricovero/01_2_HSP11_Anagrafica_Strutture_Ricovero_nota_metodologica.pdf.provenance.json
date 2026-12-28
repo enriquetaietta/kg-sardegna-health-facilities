@@ -1,0 +1,13 @@
+{
+  "file": "01_2_HSP11_Anagrafica_Strutture_Ricovero_nota_metodologica.pdf",
+  "url": "https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-1.2/01_2_HSP11_Anagrafica_Strutture_Ricovero_nota_metodologica.pdf",
+  "retrieved_at": "2026-12-28T17:25:05+00:00",
+  "sha256": "6dcec2c99d430e69ff80d42d39d5cca7387c488e422336290f02575a73f3f623",
+  "size_bytes": 79772,
+  "n_records": null,
+  "dataset": "dati-anagrafici-delle-strutture-di-ricovero",
+  "ruolo": "nota_metodologica",
+  "source_page": "https://www.sardegnasalute.it/sistema-sanitario-regionale/open-data",
+  "license": "Creative commons 4.0 (come dichiarato sulla pagina; variante non specificata)",
+  "content_type": "application/pdf"
+}

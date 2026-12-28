@@ -1,0 +1,13 @@
+{
+  "file": "01_1_STS11_Anagrafica_Strutture_Sanitarie_nota_metodologica.pdf",
+  "url": "https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-1/01_1_STS11_Anagrafica_Strutture_Sanitarie_nota_metodologica.pdf",
+  "retrieved_at": "2026-12-28T17:25:04+00:00",
+  "sha256": "26c70ffa4bdac39f05e5d5c118468aa09df11f86bd01768dbed6f17648fe4f11",
+  "size_bytes": 79716,
+  "n_records": null,
+  "dataset": "dati-anagrafici-delle-strutture-sanitarie",
+  "ruolo": "nota_metodologica",
+  "source_page": "https://www.sardegnasalute.it/sistema-sanitario-regionale/open-data",
+  "license": "Creative commons 4.0 (come dichiarato sulla pagina; variante non specificata)",
+  "content_type": "application/pdf"
+}

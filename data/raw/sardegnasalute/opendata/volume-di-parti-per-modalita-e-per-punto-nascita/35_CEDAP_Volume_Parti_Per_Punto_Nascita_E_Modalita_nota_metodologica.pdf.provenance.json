@@ -1,0 +1,13 @@
+{
+  "file": "35_CEDAP_Volume_Parti_Per_Punto_Nascita_E_Modalita_nota_metodologica.pdf",
+  "url": "https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-18/35_CEDAP_Volume_Parti_Per_Punto_Nascita_E_Modalita_nota_metodologica.pdf",
+  "retrieved_at": "2026-12-28T17:23:00+00:00",
+  "sha256": "2eaec6e59b170fea1347cd9e78be1ec04021882ca7db9d1e6df023fcd8754445",
+  "size_bytes": 193160,
+  "n_records": null,
+  "dataset": "volume-di-parti-per-modalita-e-per-punto-nascita",
+  "ruolo": "nota_metodologica",
+  "source_page": "https://www.sardegnasalute.it/sistema-sanitario-regionale/open-data",
+  "license": "Creative commons 4.0 (come dichiarato sulla pagina; variante non specificata)",
+  "content_type": "application/pdf"
+}

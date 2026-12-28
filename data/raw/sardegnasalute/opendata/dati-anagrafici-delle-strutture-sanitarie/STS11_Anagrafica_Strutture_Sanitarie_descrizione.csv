@@ -1,0 +1,7 @@
+"campo";"descrizione"
+"CODICE AZIENDA";"Il codice dell'azienda sanitaria di riferimento"
+"CODICE STS11";"Il codice STS11 si riferisce alle anagrafiche delle strutture di assistenza territoriale; ed e' univoco"
+"DENOMINAZIONE STRUTTURA";"Descrizione della struttura erogatrice"
+"DATA INIZIO VALIDITA'";"Data inizio validita' del record"
+"DATA FINE VALIDITA'";"Data fine validita' del record"
+"DATA AGGIORNAMENTO";"Rappresenta la data di aggiornamento del dataset"

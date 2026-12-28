@@ -39,3 +39,20 @@ Sono compresi nella selezione di default.
 
 Verifica: il codice catastale dei 377 comuni è identico in tutti gli anni; nessun `PRO_COM_T` 2025 coincide con il 2026 (rinumerazione per la riforma delle province), ma tutti i 377 si risolvono al 2026 seguendo la catena AP/RN del dataset 129.
 
+
+## sardegnasalute (nuovo portale, senza cartella dell'anno)
+
+Fonte: Sardegna Salute, https://www.sardegnasalute.it/sistema-sanitario-regionale. Sostituisce la vecchia pagina `opendata.html` (D-32).
+Percorso: `sardegnasalute/<sezione>/<dataset>/`. Comando: `python -m src.scripts.sardegnasalute.download` (tutti) oppure `--dataset <nome> --force`.
+
+| Dataset | File | Record | Licenza | Versionato |
+|---|---|---|---|---|
+| `strutture-private-accreditate` (det. n. 1176 del 23/09/2026) | `9_463_20260923171504.xlsx` | 883 righe non vuote, intestazioni comprese | non trovata | sì, deroga a D-06 (D-33): contiene titolari e codici fiscali |
+| `dati-anagrafici-delle-strutture-sanitarie` (STS11) | CSV, descrizione, nota metodologica (PDF) | 2305 | Creative commons 4.0 (dichiarata; variante non specificata) | sì; il CSV per deroga a D-06 (D-33) |
+| `dati-anagrafici-delle-strutture-di-ricovero` (HSP11) | CSV, descrizione, nota metodologica (PDF) | 92 | come sopra | sì |
+| `volume-di-parti-per-punto-nascita` | CSV, descrizione, nota metodologica (PDF) | 651 | Creative commons 4.0 (dichiarata; variante non specificata) | sì |
+| `volume-di-parti-per-modalita-e-per-punto-nascita` | CSV, descrizione, nota metodologica (PDF) | 1934 | come sopra | sì |
+
+Dati mensili 2021-2026 (al momento dello scarico il 2026 arriva ad agosto), aggiornamento 2026-11-15.
+Parti: dati mensili 2021-2026 (al momento dello scarico il 2026 arriva ad agosto). Aggiornamento dei dataset open data: 2026-11-15 (STS11 e HSP11 riscaricati il 2026-12-28: rispetto alla copia del 2026-11-29, aggiornata al 2026-10-15, cambia solo `DATA AGGIORNAMENTO`).
+

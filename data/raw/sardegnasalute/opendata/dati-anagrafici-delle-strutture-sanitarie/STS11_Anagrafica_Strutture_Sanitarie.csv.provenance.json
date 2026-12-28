@@ -1,0 +1,13 @@
+{
+  "file": "STS11_Anagrafica_Strutture_Sanitarie.csv",
+  "url": "https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-1/STS11_Anagrafica_Strutture_Sanitarie.csv",
+  "retrieved_at": "2026-12-28T17:25:03+00:00",
+  "sha256": "83d58de24f77e6f2b30d6ec9fc498584d831d65253d2093bed80a35e48ec426f",
+  "size_bytes": 228869,
+  "n_records": 2305,
+  "dataset": "dati-anagrafici-delle-strutture-sanitarie",
+  "ruolo": "dataset",
+  "source_page": "https://www.sardegnasalute.it/sistema-sanitario-regionale/open-data",
+  "license": "Creative commons 4.0 (come dichiarato sulla pagina; variante non specificata)",
+  "content_type": "application/octet-stream"
+}

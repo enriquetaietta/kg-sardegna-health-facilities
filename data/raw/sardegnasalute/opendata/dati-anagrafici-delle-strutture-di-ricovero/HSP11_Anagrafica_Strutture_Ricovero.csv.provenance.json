@@ -1,0 +1,13 @@
+{
+  "file": "HSP11_Anagrafica_Strutture_Ricovero.csv",
+  "url": "https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-1.2/HSP11_Anagrafica_Strutture_Ricovero.csv",
+  "retrieved_at": "2026-12-28T17:25:04+00:00",
+  "sha256": "2e802bb61a494586a7d6db117963014c7f41e34ed7d8d2b579b8d91936468fba",
+  "size_bytes": 12347,
+  "n_records": 92,
+  "dataset": "dati-anagrafici-delle-strutture-di-ricovero",
+  "ruolo": "dataset",
+  "source_page": "https://www.sardegnasalute.it/sistema-sanitario-regionale/open-data",
+  "license": "Creative commons 4.0 (come dichiarato sulla pagina; variante non specificata)",
+  "content_type": "application/octet-stream"
+}

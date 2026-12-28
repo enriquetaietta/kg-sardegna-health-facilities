@@ -191,6 +191,21 @@ Una voce per decisione, in ordine cronologico. Campi: decisione, perché, altern
 - **Aperto:** IRI provvisori `urn:kg-sardegna:...` fino allo schema degli IRI; formato richiesto dai docenti; profilo DCAT-AP_IT non validato.
 - **Stato:** presa.
 
+### D-32 · 2026-12-28 · Sardegna Salute: si passa al nuovo portale #riportare-nel-report
+- **Fatto:** il portale è stato rifatto dopo il download del 2026-11-29: `opendata.html` restituisce solo il guscio dell'applicazione JavaScript. La pagina open data esiste ora in `/sistema-sanitario-regionale/open-data`, con i file sullo stesso bucket e licenza «Creative commons 4.0» dichiarata per dataset.
+- **Decisione (autore):** il riferimento è il nuovo portale. Lo script è riscritto (`src/scripts/sardegnasalute/download.py`) e scarica di default: XLSX delle strutture private accreditate (anagrafica), volume di parti per punto nascita, volume di parti per modalità e per punto nascita, STS11 e HSP11. Sostituisce D-16; riapre D-17 per i soli due dataset sui parti. La pagina delle aziende sanitarie è il riferimento per le ASL (script da valutare).
+- **URL:** scritti nello script, perché la pagina è composta in JavaScript. Il secret del CMS presente nel codice pubblico del sito non si usa. L'URL dell'XLSX cambia a ogni nuova determinazione.
+- **Dati personali:** l'XLSX ha titolari, P.IVA/codici fiscali e titoli professionali nei testi, il CSV di STS11 ha nomi di professionisti nelle denominazioni: versionati per deroga a D-06 (D-33).
+- **Licenza XLSX:** non trovata (D-31).
+- **Stato:** presa.
+
+### D-33 · 2026-12-28 · Deroga a D-06 per XLSX delle strutture private e CSV STS11 #riportare-nel-report
+- **Decisione (autore):** i due grezzi si versionano per intero.
+- **Perché:** sono dataset pubblicati dalla Regione e scaricati dai suoi link, non raccolti con scraping.
+- **Conseguenza:** contengono dati personali (titolari, un codice fiscale di persona fisica rilevato nell'XLSX, nomi e titoli professionali nei testi) che restano nella storia git. Da rivedere prima di rendere pubblico o consegnare il repository. D-06 resta valida per le altre fonti e per il grafo.
+- **Licenza:** invariata (XLSX: non trovata, D-31).
+- **Stato:** presa.
+
 ### Domande aperte
 - Ai docenti: perimetro regionale accettabile; numero minimo di dataset; come si consegna il repository e se la struttura aggiuntiva è accettata; formato della scheda metadati in `Metadata/`.
 - Quali dataset entrano davvero (decidono le CQ scritte dall'autore, D-18).
@@ -229,3 +244,4 @@ Base: L0 p.19 (uso ammesso se riconosciuto e documentato) e L0 p.26 (dichiarazio
 | 2026-12-23 | SITUAS: ricerca della licenza, generatore di profilo e DCAT, `source_columns` in `traceability.csv` | `src/scripts/istat/situas/`, `data/profile/`, `Metadata/`, `Documentation/` | Test senza rete; Turtle letto con `rdflib`; licenza non trovata (la proposta dell'LLM di dedurla da istat.it è stata respinta dall'autore); testi e scelta delle colonne da rivedere dall'autore |
 
 **Da fare a fine progetto:** completare la tabella con ogni compito svolto con l'LLM (incluso SPARQL, mapping, ontologia, se usato) e la verifica umana indipendente, poi redigere la dichiarazione di p.26 sulla base di questa tabella.
+| 2026-12-28 | Sardegna Salute: verifica del cambio di portale, lettura delle pagine con browser headless, riscrittura dello script e dei test, manifest e D-32 | `src/scripts/sardegnasalute/`, `tests/`, `.gitignore`, `Documentation/` | Test senza rete (prima falliti, poi passati); file scaricati e controllati dall'LLM; fonti e perimetro indicati dall'autore; da rivedere dall'autore |

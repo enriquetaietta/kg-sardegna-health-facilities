@@ -1,0 +1,8 @@
+"campo";"descrizione"
+"CODICE AZIENDA SANITARIA";"Codice che identifica univocamente l'Azienda sanitaria di riferimento"
+"AZIENDA SANITARIA";"Denominazione dell'Azienda sanitaria di riferimento"
+"ANNO";"Anno di riferimento a cui si riferisce il dato"
+"MESE";"Mese di riferimento a cui si riferisce il dato"
+"PUNTO DI NASCITA";"Descrizione del punto nascita"
+"VOLUME DEI PARTI";"Numero di parti per punto nascita"
+"DATA AGGIORNAMENTO";"Rappresenta la data di aggiornamento del dataset"
