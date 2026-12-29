@@ -5,22 +5,6 @@
 @prefix spdx: <http://spdx.org/rdf/terms#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<urn:kg-sardegna:dataset:sardegnasalute-strutture-private-accreditate> a dcat:Dataset ;
-  dct:title "Strutture sanitarie e socio-sanitarie private accreditate"@it ;
-  dct:description "Solo strutture private: le pubbliche non ci sono. Più righe per lo stesso NR. REGISTRO REGIONALE: una riga non è una struttura. ASL va da 1 a 8: non sono i codici azienda usati negli open data. Comune solo per nome: va ricondotto al codice ISTAT."@it ;
-  dct:publisher <https://www.sardegnasalute.it/> ;
-  dcat:landingPage <https://www.sardegnasalute.it/sistema-sanitario-regionale/le-strutture-sanitarie-e-socio-sanitarie> ;
-  dct:rights "Licenza non trovata: nessun riferimento diretto al file."@it ;
-  dct:spatial "Sardegna"@it ;
-  dcat:keyword "sanità"@it, "Sardegna"@it ;
-  dcat:distribution
-    [ a dcat:Distribution ;
-      dct:title "9_463_20260923171504.xlsx" ;
-      dcat:accessURL <https://www.regione.sardegna.it/documenti/9_463_20260923171504.xlsx> ;
-      dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
-      prov:generatedAtTime "2026-12-28T17:22:58+00:00"^^xsd:dateTime ;
-      spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "0e7c1cc18a754a66c8d4fabd7ad34eafafca4617783bc8a9a52fec5666394217" ] ] .
-
 <urn:kg-sardegna:dataset:sardegnasalute-dati-anagrafici-delle-strutture-sanitarie> a dcat:Dataset ;
   dct:title "Anagrafica delle strutture sanitarie (STS11)"@it ;
   dct:description "Senza comune, indirizzo e tipo di struttura. CODICE STS11 si ripete tra aziende: la chiave è CODICE AZIENDA + CODICE STS11 (D-35). In osservazione, non usato come anagrafica (D-35)."@it ;

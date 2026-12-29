@@ -1,6 +1,5 @@
 """Scarica dal portale Sardegna Salute (https://www.sardegnasalute.it/sistema-sanitario-regionale):
 
-    strutture-private-accreditate                    anagrafica (XLSX)
     dati-anagrafici-delle-strutture-sanitarie        STS11: dataset, descrizione, nota metodologica
     dati-anagrafici-delle-strutture-di-ricovero      HSP11: dataset, descrizione, nota metodologica
     volume-di-parti-per-punto-nascita                dataset, descrizione, nota metodologica
@@ -8,11 +7,11 @@
 
 Output: data/raw/sardegnasalute/<sezione>/<dataset>/<file>  (+ <file>.provenance.json)
 
-L'XLSX (titolari e codici fiscali) e il CSV di STS11 (nomi nelle denominazioni) contengono
-dati personali: sono versionati per deroga a D-06 (diario, D-33).
+Il CSV di STS11 (nomi nelle denominazioni) contiene dati personali: è versionato per deroga
+a D-06 (diario, D-33). L'anagrafica delle strutture private (XLSX) è stata scartata (D-39).
 
 Gli URL sono scritti qui: il portale compone le pagine in JavaScript e i link non si leggono
-dall'HTML. L'XLSX ha la data nel nome: a ogni nuova determinazione l'URL cambia e va aggiornato.
+dall'HTML.
 
 Uso (dalla root del repo):
     python -m src.scripts.sardegnasalute.download
@@ -32,7 +31,7 @@ _PAGES = "https://www.sardegnasalute.it/sistema-sanitario-regionale"
 _BUCKET = "https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com"
 _TIMEOUT = 120
 # inizio del file atteso per estensione: il portale risponde 200 con HTML anche se la risorsa non c'è
-_MAGIC = {"xlsx": b"PK\x03\x04", "pdf": b"%PDF"}
+_MAGIC = {"pdf": b"%PDF"}
 
 
 def _opendata_files(folder: str, stem: str, number: str) -> list[tuple[str, str]]:
@@ -51,12 +50,6 @@ _OPENDATA = {
 }
 
 DATASETS: dict[str, dict] = {
-    "strutture-private-accreditate": {
-        "sezione": "strutture",
-        "source_page": f"{_PAGES}/le-strutture-sanitarie-e-socio-sanitarie",
-        "license": "non trovata",
-        "files": [("dataset", "https://www.regione.sardegna.it/documenti/9_463_20260923171504.xlsx")],
-    },
     "dati-anagrafici-delle-strutture-sanitarie": {
         **_OPENDATA,
         "files": _opendata_files("SISAR-opendata-1", "STS11_Anagrafica_Strutture_Sanitarie", "01_1"),

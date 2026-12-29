@@ -6,7 +6,7 @@ Output (rigenerabili, senza data di esecuzione):
     data/profile/sardegnasalute.md           colonne, completezza, valori, limiti
     Metadata/datasets/sardegnasalute.ttl     un dcat:Dataset per dataset, una dcat:Distribution per file
 
-Due grezzi contengono dati personali (D-33): negli output i valori compaiono solo per le
+Il CSV di STS11 contiene dati personali (D-33): negli output i valori compaiono solo per le
 colonne elencate in SAFE_COLUMNS.
 """
 
@@ -15,13 +15,10 @@ import io
 import json
 from pathlib import Path
 
-import openpyxl
-
 from src.scripts.common.raw_writer import REPO_ROOT
 from src.scripts.sardegnasalute.download import DATASETS
 
 SAFE_COLUMNS = {
-    "ASL", "COMUNE", "ATTIVITA'", "PARAMETRO PROGRAMMAZIONE",
     "CODICE AZIENDA", "CODICE STS11", "CODICE HSP11", "SUBCODICE HSP11", "TIPO PRESIDIO",
     "PRONTO SOCCORSO", "PUNTO NASCITA", "RAPPORTO CON IL SSN",
     "CODICE AZIENDA SANITARIA", "AZIENDA SANITARIA", "ANNO", "MESE", "PUNTO DI NASCITA",
@@ -29,22 +26,14 @@ SAFE_COLUMNS = {
     "DATA INIZIO VALIDITA'", "DATA FINE VALIDITA'", "DATA AGGIORNAMENTO",
 }
 MAX_LISTED = 20
-MEDIA_TYPES = {".csv": "text/csv", ".pdf": "application/pdf",
-               ".xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}
+MEDIA_TYPES = {".csv": "text/csv", ".pdf": "application/pdf"}
 TITLES = {
-    "strutture-private-accreditate": "Strutture sanitarie e socio-sanitarie private accreditate",
     "dati-anagrafici-delle-strutture-sanitarie": "Anagrafica delle strutture sanitarie (STS11)",
     "dati-anagrafici-delle-strutture-di-ricovero": "Anagrafica delle strutture di ricovero (HSP11)",
     "volume-di-parti-per-punto-nascita": "Volume di parti per punto nascita (CEDAP)",
     "volume-di-parti-per-modalita-e-per-punto-nascita": "Volume di parti per modalità e punto nascita (CEDAP)",
 }
 NOTES = {
-    "strutture-private-accreditate": [
-        "Solo strutture private: le pubbliche non ci sono.",
-        "Più righe per lo stesso `NR. REGISTRO REGIONALE`: una riga non è una struttura.",
-        "`ASL` va da 1 a 8: non sono i codici azienda usati negli open data.",
-        "Comune solo per nome: va ricondotto al codice ISTAT.",
-    ],
     "dati-anagrafici-delle-strutture-sanitarie": [
         "Senza comune, indirizzo e tipo di struttura.",
         "`CODICE STS11` si ripete tra aziende: la chiave è `CODICE AZIENDA` + `CODICE STS11` (D-35).",
@@ -89,17 +78,6 @@ def _read_csv(path: Path) -> tuple[str, list[list[str]]]:
     return encoding, list(csv.reader(io.StringIO(text), delimiter=";"))
 
 
-def _read_xlsx(path: Path) -> list[list]:
-    """Intestazione e righe di dati: salta il titolo e la riga 'totale'."""
-    sheet = openpyxl.load_workbook(path, read_only=True).active
-    rows = [list(r) for r in sheet.iter_rows(values_only=True)]
-    start = next(i for i, r in enumerate(rows) if "TITOLARE" in r)
-    header = [c for c in rows[start] if c]
-    body = [r[: len(header)] for r in rows[start + 1:]
-            if any(v not in (None, "") for v in r) and r[0] != "totale"]
-    return [header] + body
-
-
 def _table(rows: list[list], descriptions: dict[str, str]) -> list[str]:
     header, body = rows[0], rows[1:]
     out = ["| Colonna | Descrizione della fonte | Non vuoti | Distinti | Esempio |", "|---|---|---|---|---|"]
@@ -129,11 +107,8 @@ def profile(root: Path) -> str:
         for p, other in files:
             if other["ruolo"] == "descrizione":
                 descriptions = {r[0]: r[1] for r in _read_csv(p)[1][1:]}
-        if path.suffix == ".xlsx":
-            fmt, rows = "XLSX", _read_xlsx(path)
-        else:
-            encoding, rows = _read_csv(path)
-            fmt = f"CSV, separatore `;`. Codifica: {encoding}"
+        encoding, rows = _read_csv(path)
+        fmt = f"CSV, separatore `;`. Codifica: {encoding}"
         out += ["", f"## {TITLES[name]}", "",
                 f"`{name}/{path.name}`: {len(rows) - 1} righe. Formato: {fmt}. Licenza: {prov['license']}.", ""]
         out += [f"- {n}" for n in NOTES[name]] + [""]
@@ -143,12 +118,6 @@ def profile(root: Path) -> str:
 
 def _lit(text: str) -> str:
     return json.dumps(text, ensure_ascii=False)
-
-
-def _rights(licence: str) -> str:
-    if licence == "non trovata":
-        return "Licenza non trovata: nessun riferimento diretto al file."
-    return f"Licenza: {licence}"
 
 
 def dcat(root: Path) -> str:
@@ -176,7 +145,7 @@ def dcat(root: Path) -> str:
                 f"  dct:description {_lit(' '.join(NOTES[name]).replace('`', ''))}@it ;",
                 "  dct:publisher <https://www.sardegnasalute.it/> ;",
                 f"  dcat:landingPage <{prov['source_page']}> ;",
-                f"  dct:rights {_lit(_rights(prov['license']))}@it ;",
+                f"  dct:rights {_lit('Licenza: ' + prov['license'])}@it ;",
                 "  dct:spatial \"Sardegna\"@it ;",
                 "  dcat:keyword \"sanità\"@it, \"Sardegna\"@it ;",
                 "  dcat:distribution", ",\n".join(dists) + " ."]

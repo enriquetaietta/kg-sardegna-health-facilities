@@ -6,7 +6,6 @@ solleva UnknownKey: non si scarta in silenzio.
 
 import csv
 import json
-import re
 from functools import cache
 
 from src.scripts.common.raw_writer import REPO_ROOT
@@ -21,10 +20,6 @@ class UnknownKey(KeyError):
 
 def _norm_name(name: str) -> str:
     return " ".join(str(name).replace("\u2019", "'").split()).casefold()
-
-
-def _norm_address(address: str) -> str:
-    return " ".join(re.sub(r"[^\w]+", " ", str(address).casefold()).split())
 
 
 def _table(name: str) -> list[dict]:
@@ -58,7 +53,7 @@ def _asl() -> dict[tuple[str, str], str]:
 
 
 def asl_code(source: str, value) -> str:
-    """source: 'private' (colonna ASL dell'XLSX) oppure 'opendata' (codice azienda)."""
+    """source: tipo di codifica nella fonte; per ora solo 'opendata' (codice azienda)."""
     try:
         return _asl()[source, str(value).strip()]
     except KeyError:
@@ -75,8 +70,3 @@ def birth_point(cedap_name: str) -> dict:
         return _birth_points()[_norm_name(cedap_name)]
     except KeyError:
         raise UnknownKey(f"punto nascita non riconosciuto: {cedap_name!r}") from None
-
-
-def site_key(registro: str, comune: str, address: str) -> tuple[str, str, str]:
-    """Sede privata: numero di registro, codice comune, indirizzo normalizzato."""
-    return str(registro).strip(), comune_code(comune), _norm_address(address)

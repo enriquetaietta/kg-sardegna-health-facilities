@@ -253,6 +253,17 @@ Una voce per decisione, in ordine cronologico. Campi: decisione, perché, altern
 - **Aperto:** stabilità di `NR. REGISTRO` tra determinazioni; schema degli IRI (fase Knowledge).
 - **Stato:** presa.
 
+### D-39 · 2026-12-29 · Anagrafica delle strutture private accreditate scartata e rollback; si usano AGENAS e Ministero #riportare-nel-report
+- **Decisione (autore):** il dataset non aiuta e si scarta. Le anagrafiche si prendono da AGENAS e dal Ministero della Salute.
+- **Perché:** emerso nel dizionario colonne: `DENOMINAZIONE` vuota in 487 righe su 880, il titolare può essere una persona, 89 righe con scadenza passata, licenza non trovata, solo strutture private.
+- **Cosa cambia:** supera D-35 per il primo giro sulle strutture private; di D-38 decadono la chiave di sede privata e la conversione dei valori `ASL` 1–8. Esce da download, profilo, DCAT, dizionario e `source_columns` (CQ 1.1, 1.3, 3.1).
+- **Percorso fatto prima dello scarto:** 2026-12-28 scaricato come anagrafica e versionato per intero (D-33, commit `058a44d`), profilato (`1c2b0c5`), scelto per il primo giro completo (D-35), usato per definire le chiavi (D-38, `df18808`). 2026-12-29 scartato mentre si compilava il dizionario colonne.
+- **Rollback (cosa è stato disfatto):** voce nello script di download; sezione del profilo e dataset DCAT; conversione dei valori `ASL` 1–8 (8 righe di `mapping/asl.csv`); chiave di sede (`site_key`) e suoi test; righe del dizionario; `source_columns` delle CQ 1.1, 1.3 e 3.1; dipendenza `openpyxl`; file XLSX e sidecar (`git rm`).
+- **Cosa resta:** i commit precedenti e il file nella storia git; i due alias di comune in `mapping/comune_aliases.csv`, nati da questo dataset; D-33 vale ora solo per il CSV di STS11.
+- **Cosa si è imparato:** il profilo del 2026-12-28 riportava già `DENOMINAZIONE` compilata in 393 righe su 880, prima delle chiavi. Prima di scegliere un'anagrafica vanno controllate completezza delle colonne che servono alle CQ (nome, comune, tipo), licenza e copertura.
+- **Aperto:** copertura delle CQ 1.1, 1.3 e 3.1 con le nuove fonti da verificare; HSP11 e STS11 restano in osservazione.
+- **Stato:** presa.
+
 ---
 
 ## 2. Registro d'uso dell'LLM
@@ -287,3 +298,4 @@ Base: L0 p.19 (uso ammesso se riconosciuto e documentato) e L0 p.26 (dichiarazio
 | 2026-12-28 | Sardegna Salute: generatore di profilo e DCAT, note sui limiti dei dataset, `source_columns` per le CQ 1.1, 1.3, 2.1, 2.2, 2.4, 2.5, 2.6, 3.1 | `src/scripts/sardegnasalute/describe.py`, `tests/`, `data/profile/`, `Metadata/`, `Documentation/`, `data/raw/MANIFEST.md` | Test senza rete (prima falliti); Turtle letto con `rdflib`; coerenza tra i due file sui parti verificata; scelta delle colonne e note da rivedere dall'autore |
 | 2026-12-29 | Chiavi di collegamento: misure sui join, proposta e testo di D-38 | `Documentation/decision-log.md` | Script di controllo ad hoc; alias, comuni degli ospedali e chiavi approvati dall'autore |
 | 2026-12-29 | Tabelle di corrispondenza, funzione di aggancio con test, testo della issue #1 | `mapping/`, `src/scripts/keys/`, `tests/test_keys.py`, GitHub | Test sui grezzi versionati (prima falliti); corrispondenze approvate dall'autore; codice da rivedere dall'autore |
+| 2026-12-29 | Rimozione dell'anagrafica privata da script, test, profilo, DCAT, chiavi, dizionario e traceability; testo di D-39 | `src/`, `tests/`, `mapping/`, `Documentation/`, `Metadata/`, `data/` | Test senza rete (prima falliti); decisione dell'autore; modifiche da rivedere dall'autore |

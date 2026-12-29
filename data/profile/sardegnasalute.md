@@ -4,41 +4,6 @@
 
 Fonte: Regione Autonoma della Sardegna, portale Sardegna Salute. Perimetro: Sardegna. Metodo: download con `src/scripts/sardegnasalute/download.py`.
 
-## Strutture sanitarie e socio-sanitarie private accreditate
-
-`strutture-private-accreditate/9_463_20260923171504.xlsx`: 880 righe. Formato: XLSX. Licenza: non trovata.
-
-- Solo strutture private: le pubbliche non ci sono.
-- Più righe per lo stesso `NR. REGISTRO REGIONALE`: una riga non è una struttura.
-- `ASL` va da 1 a 8: non sono i codici azienda usati negli open data.
-- Comune solo per nome: va ricondotto al codice ISTAT.
-
-| Colonna | Descrizione della fonte | Non vuoti | Distinti | Esempio |
-|---|---|---|---|---|
-| `ASL` |  | 880/880 | 8 | 1 |
-| `NR. REGISTRO REGIONALE` |  | 880/880 | 406 |  |
-| `TITOLARE` |  | 880/880 | 278 |  |
-| `P.IVA / C.F.` |  | 880/880 | 271 |  |
-| `COMUNE` |  | 880/880 | 94 | Sassari |
-| `INDIRIZZO` |  | 880/880 | 382 |  |
-| `DENOMINAZIONE` |  | 393/880 | 139 |  |
-| `ATTIVITA'` |  | 880/880 | 18 | Casa di Cura Degenze |
-| `TIPOLOGIA ATTIVITA'` |  | 870/880 | 135 |  |
-| `PARAMETRO PROGRAMMAZIONE` |  | 875/880 | 10 | P.L. |
-| `VOLUME [PREST./ANNO - P.L. - PAZ/DIE]` |  | 567/880 | 71 |  |
-| `ACCESSI/POSTI RENE` |  | 323/880 | 130 |  |
-| `C.U. SUAPE` |  | 810/880 | 375 |  |
-| `ENTE COMPETENTE` |  | 800/880 | 96 |  |
-| `PROVVEDIMENTO` |  | 813/880 | 369 |  |
-| `SCADENZA` |  | 877/880 | 298 |  |
-| `NOTE PUBBLICAZIONE` |  | 547/880 | 280 |  |
-
-Valori:
-
-- `ASL`: 1, 2, 3, 4, 5, 6, 7, 8
-- `ATTIVITA'`: Ambulatoriale - Ambulatorio, Ambulatoriale - Ambulatorio Chirurgico Avanzato, Ambulatoriale - Centro Dialisi, Ambulatoriale - Diagnostica di Laboratorio, Ambulatoriale - Diagnostica per Immagini, Ambulatoriale - Fisiochinesiterapia, Ambulatoriale - PMA, Ambulatoriale - Studio Professionale Medico, CURE AIDS/HIV L.135/1990, Casa di Cura Degenze, Centro Hospice, Centro Termale, Cure Domiciliari, Residenza Sanitaria Assistita (RSA), Residenza Sanitaria Assistita (RSA) e Centro Diurno, Riabilitazione Territoriale, Salute Mentale, Trattamento delle Dipendenze Patologiche
-- `PARAMETRO PROGRAMMAZIONE`: P.L., accessi, cicli, cicli / prestazioni, p.l., paz./die, paz/die, posti, prest., tratt./anno
-
 ## Anagrafica delle strutture sanitarie (STS11)
 
 `dati-anagrafici-delle-strutture-sanitarie/STS11_Anagrafica_Strutture_Sanitarie.csv`: 2305 righe. Formato: CSV, separatore `;`. Codifica: cp1252. Licenza: Creative commons 4.0 (come dichiarato sulla pagina; variante non specificata).

@@ -44,11 +44,10 @@ Verifica: il codice catastale dei 377 comuni è identico in tutti gli anni; ness
 
 Fonte: Sardegna Salute, https://www.sardegnasalute.it/sistema-sanitario-regionale. Sostituisce la vecchia pagina `opendata.html` (D-32).
 Profilo: `data/profile/sardegnasalute.md`; DCAT: `Metadata/datasets/sardegnasalute.ttl` (rigenerabili con `python -m src.scripts.sardegnasalute.describe`).
-Percorso: `sardegnasalute/<sezione>/<dataset>/`. Comando: `python -m src.scripts.sardegnasalute.download` (tutti) oppure `--dataset <nome> --force`.
+Percorso: `sardegnasalute/<sezione>/<dataset>/`. Comando: `python -m src.scripts.sardegnasalute.download` (tutti) oppure `--dataset <nome> --force`. `strutture-private-accreditate` (XLSX) è scartato (D-39): lo script non lo scarica più e i file sono stati rimossi.
 
 | Dataset | File | Record | Licenza | Versionato |
 |---|---|---|---|---|
-| `strutture-private-accreditate` (det. n. 1176 del 23/09/2026) | `9_463_20260923171504.xlsx` | 883 righe non vuote, intestazioni comprese | non trovata | sì, deroga a D-06 (D-33): contiene titolari e codici fiscali |
 | `dati-anagrafici-delle-strutture-sanitarie` (STS11) | CSV, descrizione, nota metodologica (PDF) | 2305 | Creative commons 4.0 (dichiarata; variante non specificata) | sì; il CSV per deroga a D-06 (D-33) |
 | `dati-anagrafici-delle-strutture-di-ricovero` (HSP11) | CSV, descrizione, nota metodologica (PDF) | 92 | come sopra | sì |
 | `volume-di-parti-per-punto-nascita` | CSV, descrizione, nota metodologica (PDF) | 651 | Creative commons 4.0 (dichiarata; variante non specificata) | sì |

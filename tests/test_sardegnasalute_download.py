@@ -11,13 +11,12 @@ from src.scripts.common import raw_writer
 from src.scripts.sardegnasalute import download
 
 CSV = b'"CODICE";"PARTI"\n"1";"10"\n"2";"20"\n'
-XLSX = b"PK\x03\x04finto-xlsx"
 PDF = b"%PDF-1.4 finto"
 HTML = b"<!DOCTYPE html><html><body><div id='app'></div></body></html>"
 
 
 def fake_get(url, **kwargs):
-    body = {"csv": CSV, "xlsx": XLSX, "pdf": PDF}[url.rsplit(".", 1)[1]]
+    body = {"csv": CSV, "pdf": PDF}[url.rsplit(".", 1)[1]]
     return mock.Mock(content=body, headers={"Content-Type": "x"}, raise_for_status=mock.Mock())
 
 
@@ -46,7 +45,7 @@ class DownloadTest(unittest.TestCase):
     def sidecar(self, relative):
         return json.loads((self.root / "sardegnasalute" / (relative + ".provenance.json")).read_text())
 
-    def test_without_arguments_downloads_registry_births_and_anagraphic_datasets(self):
+    def test_without_arguments_downloads_births_and_anagraphic_datasets(self):
         self.run_script()
         parti = "opendata/volume-di-parti-per-punto-nascita/"
         modalita = "opendata/volume-di-parti-per-modalita-e-per-punto-nascita/"
@@ -59,7 +58,6 @@ class DownloadTest(unittest.TestCase):
             hsp + "HSP11_Anagrafica_Strutture_Ricovero.csv",
             hsp + "HSP11_Anagrafica_Strutture_Ricovero_descrizione.csv",
             hsp + "01_2_HSP11_Anagrafica_Strutture_Ricovero_nota_metodologica.pdf",
-            "strutture/strutture-private-accreditate/9_463_20260923171504.xlsx",
             parti + "CEDAP_Volume_Parti_Per_Punto_Nascita.csv",
             parti + "CEDAP_Volume_Parti_Per_Punto_Nascita_descrizione.csv",
             parti + "34_CEDAP_Volume_Parti_Per_Punto_Nascita_nota_metodologica.pdf",
@@ -76,8 +74,6 @@ class DownloadTest(unittest.TestCase):
                          "https://www.sardegnasalute.it/sistema-sanitario-regionale/open-data")
         self.assertIn("Creative commons 4.0", births["license"])
         self.assertEqual(births["n_records"], 2)
-        registry = self.sidecar("strutture/strutture-private-accreditate/9_463_20260923171504.xlsx")
-        self.assertEqual(registry["license"], "non trovata")
 
     def test_html_answer_with_status_200_is_rejected_and_not_saved(self):
         self.get.side_effect = None
@@ -92,7 +88,7 @@ class DownloadTest(unittest.TestCase):
         self.run_script()
         self.get.assert_not_called()
         self.run_script("--force")
-        self.assertEqual(self.get.call_count, 13)
+        self.assertEqual(self.get.call_count, 12)
 
 
 if __name__ == "__main__":
