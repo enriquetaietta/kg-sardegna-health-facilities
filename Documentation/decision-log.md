@@ -221,6 +221,7 @@ Una voce per decisione, in ordine cronologico. Campi: decisione, perché, altern
 ### D-36 · 2026-12-28 · Parti: totale annuo, solo 2026, parzialità dichiarata come limite #riportare-nel-report
 - **Decisione (autore):** i dati dei parti si sommano in un totale per anno e si considera solo il 2026 (coerente con D-28). Il dato parziale è un limite da dichiarare nelle note e nel report.
 - **Limite rilevato (CSV «volume di parti per punto nascita»):** il 2026 arriva al più a 8 mesi e la copertura non è uniforme: 8 punti nascita (2.327 parti), Sassari Cliniche con 2 mesi soli (216), San Gavino con 7. Policlinico di Monserrato (1.054 parti nel 2025) e Ospedale Civile di Alghero non hanno righe 2026. Nel 2025 i punti erano 10 (6.282 parti).
+- **Limite di aggiornamento (nota metodologica del dataset, letta il 2026-12-29):** il 15 di ogni mese si aggiornano i dati degli ultimi 15 mesi, fino al terzo mese precedente; la fonte li definisce dinamici. I valori del 2026 possono quindi cambiare dopo lo scarico.
 - **Effetto sulla CQ 2.6 (oltre 500 parti):** 1 punto nascita con i dati 2026 contro 5 con il 2025. La risposta va data con mesi coperti e punti mancanti.
 - **CQ riformulate (approvate dall'autore):** 2.2, 2.4 e 2.6 chiedono quanto registrato «so far in 2026».
 - **Stato:** presa.
@@ -264,6 +265,15 @@ Una voce per decisione, in ordine cronologico. Campi: decisione, perché, altern
 - **Aperto:** copertura delle CQ 1.1, 1.3 e 3.1 con le nuove fonti da verificare; HSP11 e STS11 restano in osservazione.
 - **Stato:** presa.
 
+### D-40 · 2026-12-29 · Nome della proprietà per `TIPOLOGIA PARTO`: `deliveryMethod` #riportare-nel-report
+- **Decisione (autore):** `deliveryMethod` (etichette «delivery method» e «modalità del parto»), al posto di `deliveryMode` della prima bozza.
+- **Riferimento:** NHS Data Dictionary, attributo «Delivery Method», definito come «The method by which a baby is delivered, which is a REGISTRABLE BIRTH»: https://archive.datadictionary.nhs.uk/DD%20Release%20July%202026/attributes/delivery_method.html (archivio al 15/07/2026, © NHS England, letto il 2026-12-29).
+- **Perché:** la traduzione «delivery mode» non convinceva l'autore; UKC (risorsa linguistica prevista) non era raggiungibile.
+- **Cosa si riusa:** il nome e il riferimento alla definizione. Non i codici NHS (0–9, nazionali inglesi; condizioni d'uso non lette). I valori restano quelli della fonte sarda.
+- **Altre fonti guardate:** SNOMED CT (terminology server HL7) ha le singole procedure ma nessun concetto «modalità del parto» tra quelli trovati, e l'Italia non compare nell'elenco dei paesi membri; MeSH D036861 indica il parto assistito, non la modalità; il nome LOINC 57071-3 «Obstetric delivery method» è visto solo su siti di terzi (loinc.org risponde 403).
+- **Aperto:** `concept_ref` UKC da compilare quando il servizio torna.
+- **Stato:** presa.
+
 ---
 
 ## 2. Registro d'uso dell'LLM
@@ -298,4 +308,6 @@ Base: L0 p.19 (uso ammesso se riconosciuto e documentato) e L0 p.26 (dichiarazio
 | 2026-12-28 | Sardegna Salute: generatore di profilo e DCAT, note sui limiti dei dataset, `source_columns` per le CQ 1.1, 1.3, 2.1, 2.2, 2.4, 2.5, 2.6, 3.1 | `src/scripts/sardegnasalute/describe.py`, `tests/`, `data/profile/`, `Metadata/`, `Documentation/`, `data/raw/MANIFEST.md` | Test senza rete (prima falliti); Turtle letto con `rdflib`; coerenza tra i due file sui parti verificata; scelta delle colonne e note da rivedere dall'autore |
 | 2026-12-29 | Chiavi di collegamento: misure sui join, proposta e testo di D-38 | `Documentation/decision-log.md` | Script di controllo ad hoc; alias, comuni degli ospedali e chiavi approvati dall'autore |
 | 2026-12-29 | Tabelle di corrispondenza, funzione di aggancio con test, testo della issue #1 | `mapping/`, `src/scripts/keys/`, `tests/test_keys.py`, GitHub | Test sui grezzi versionati (prima falliti); corrispondenze approvate dall'autore; codice da rivedere dall'autore |
+| 2026-12-29 | Dizionario colonne: bozza di termini, datatype, etichette, stato e motivo di esclusione; test di completezza | `mapping/column_dictionary.csv`, `tests/test_column_dictionary.py` | Test sui grezzi (prima falliti); `concept_ref` lasciato vuoto; l'autore ha distinto i mesi dal dato nel grafo: stati `usata`, `elaborazione`, `esclusa` e proprietà calcolata `monthsCovered` approvati; restanti termini da approvare |
 | 2026-12-29 | Rimozione dell'anagrafica privata da script, test, profilo, DCAT, chiavi, dizionario e traceability; testo di D-39 | `src/`, `tests/`, `mapping/`, `Documentation/`, `Metadata/`, `data/` | Test senza rete (prima falliti); decisione dell'autore; modifiche da rivedere dall'autore |
+| 2026-12-29 | Ricerca di riferimenti terminologici per la modalità del parto (ricerche web e lettura di pagine tramite agenti), testo di D-40 e del limite in D-36 | `Documentation/decision-log.md`, `mapping/column_dictionary.csv` | Pagina NHS aperta anche dall'autore, che ha deciso il nome; altri termini del dizionario committati come bozza, ancora da approvare |
