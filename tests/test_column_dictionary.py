@@ -40,28 +40,31 @@ def cq_columns():
 
 class ColumnDictionaryTest(unittest.TestCase):
     def test_exactly_one_row_per_source_column(self):
-        keys = [(r["dataset"], r["source_column"]) for r in dictionary() if r["status"] != "calcolata"]
+        keys = [(r["dataset"], r["source_column"]) for r in dictionary() if r["status"] != "derived"]
         self.assertEqual(len(keys), len(set(keys)))
         self.assertEqual(set(keys), source_columns())
 
     def test_columns_traced_to_a_cq_are_not_excluded(self):
         status = {(r["dataset"], r["source_column"]): r["status"] for r in dictionary()}
-        self.assertEqual([k for k in cq_columns() if status.get(k) not in ("usata", "elaborazione")], [])
+        self.assertEqual([k for k in cq_columns() if status.get(k) not in ("used", "processing")], [])
 
     def test_each_status_has_the_fields_it_needs(self):
-        required = {"usata": ("term", "datatype", "label_en", "label_it"),
-                    "calcolata": ("term", "datatype", "label_en", "label_it", "note"),
-                    "elaborazione": ("datatype", "note"),
-                    "esclusa": ("reason",)}
+        required = {"used": ("term", "datatype", "label_en", "label_it"),
+                    "derived": ("term", "datatype", "label_en", "label_it", "note"),
+                    "processing": ("datatype", "note"),
+                    "excluded": ("reason",)}
         for r in dictionary():
             self.assertIn(r["status"], required, r)
             self.assertTrue(all(r[k] for k in required[r["status"]]), r)
-            if r["status"] in ("elaborazione", "esclusa"):
+            if r["status"] in ("processing", "excluded"):
                 self.assertEqual(r["term"], "", r)
 
     def test_month_is_only_processed_and_coverage_is_computed(self):
         birth = [r for r in dictionary() if "volume-di-parti" in r["dataset"]]
-        self.assertEqual({r["status"] for r in birth if r["source_column"] == "MESE"}, {"elaborazione"})
+        # months covered are counted on the volume file only
+        self.assertEqual({r["dataset"].split("/")[1]: r["status"] for r in birth if r["source_column"] == "MESE"},
+                         {"volume-di-parti-per-punto-nascita": "processing",
+                          "volume-di-parti-per-modalita-e-per-punto-nascita": "excluded"})
         self.assertEqual(sum(r["term"] == "monthsCovered" for r in birth), 2)
 
     def test_a_term_has_one_datatype_and_one_label(self):
@@ -71,10 +74,23 @@ class ColumnDictionaryTest(unittest.TestCase):
                 value = (r["datatype"], r["label_en"], r["label_it"])
                 self.assertEqual(seen.setdefault(r["term"], value), value, r["term"])
 
+    def test_terms_in_the_graph_have_a_concept_from_a_declared_source(self):
+        anchors = {}
+        for r in dictionary():
+            if r["term"]:
+                self.assertRegex(r["concept_ref"], r"^(ontopia:\w+|oewn:\d{8}-[nasvr]|nhs:\w+|gap)$", r["term"])
+                self.assertEqual(anchors.setdefault(r["term"], r["concept_ref"]), r["concept_ref"], r["term"])
+            else:
+                self.assertEqual(r["concept_ref"], "", r)
+
+    def test_source_counts_deliveries_not_newborns(self):
+        terms = {r["term"] for r in dictionary() if r["source_column"] in ("VOLUME DEI PARTI", "NUMERO PARTI")}
+        self.assertEqual(terms, {"deliveryCount"})
+
     def test_personal_columns_are_excluded(self):
         status = {r["source_column"]: r["status"] for r in dictionary()}
         for column in ("DENOMINAZIONE STRUTTURA",):
-            self.assertEqual(status[column], "esclusa")
+            self.assertEqual(status[column], "excluded")
 
 
 if __name__ == "__main__":
