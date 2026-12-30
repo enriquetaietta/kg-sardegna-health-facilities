@@ -1,0 +1,129 @@
+# Ontology of the Sardinia health KG, first round (deliveries and territories). Decisions D-40 to D-44.
+@prefix kg:     <https://w3id.org/kg-sardegna-health/ontology#> .
+@prefix clv:    <https://w3id.org/italia/onto/CLV/> .
+@prefix schema: <https://schema.org/> .
+@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/kg-sardegna-health/ontology> a owl:Ontology ;
+    dct:title "Ontologia delle strutture sanitarie in Sardegna"@it, "Ontology of health facilities in Sardinia"@en ;
+    dct:description "First round: maternity units, deliveries and territories."@en ;
+    owl:versionInfo "0.1" .
+
+# ── Facilities ───────────────────────────────────────────────────────────────
+
+kg:HealthFacility a owl:Class ;
+    rdfs:label "struttura sanitaria"@it, "health facility"@en ;
+    rdfs:comment "A place or unit that provides health care."@en ;
+    rdfs:subClassOf schema:MedicalOrganization .
+
+kg:Hospital a owl:Class ;
+    rdfs:label "ospedale"@it, "hospital"@en ;
+    rdfs:subClassOf kg:HealthFacility, schema:Hospital .
+
+kg:MaternityUnit a owl:Class ;
+    rdfs:label "punto nascita"@it, "maternity unit"@en ;
+    rdfs:comment "A unit where births take place, inside a hospital (dct:isPartOf) or standalone."@en ;
+    rdfs:subClassOf kg:HealthFacility .
+
+# ── Deliveries ───────────────────────────────────────────────────────────────────
+
+kg:DeliveryObservation a owl:Class ;
+    rdfs:label "osservazione sui parti"@it, "delivery observation"@en ;
+    rdfs:comment "Number of deliveries of a maternity unit in a year; without a method it is the total."@en ;
+    rdfs:subClassOf schema:Observation .
+
+kg:DeliveryMethod a owl:Class ;
+    rdfs:label "modalità del parto"@it, "delivery method"@en ;
+    rdfs:subClassOf skos:Concept .
+
+kg:DeliveryMethodScheme a skos:ConceptScheme ;
+    skos:prefLabel "Modalità del parto nella fonte CEDAP"@it, "Delivery methods in the CEDAP source"@en .
+
+kg:spontaneousDelivery a kg:DeliveryMethod ; skos:inScheme kg:DeliveryMethodScheme ;
+    skos:prefLabel "parto spontaneo"@it, "spontaneous delivery"@en ; skos:notation "SPONTANEO" .
+kg:caesareanDelivery a kg:DeliveryMethod ; skos:inScheme kg:DeliveryMethodScheme ;
+    skos:prefLabel "parto cesareo"@it, "caesarean delivery"@en ; skos:notation "CESAREO" .
+kg:vacuumDelivery a kg:DeliveryMethod ; skos:inScheme kg:DeliveryMethodScheme ;
+    skos:prefLabel "parto con ventosa"@it, "vacuum-assisted delivery"@en ; skos:notation "CON USO DI VENTOSA" .
+kg:forcepsDelivery a kg:DeliveryMethod ; skos:inScheme kg:DeliveryMethodScheme ;
+    skos:prefLabel "parto con forcipe"@it, "forceps delivery"@en ; skos:notation "CON USO DI FORCIPE" .
+kg:otherDelivery a kg:DeliveryMethod ; skos:inScheme kg:DeliveryMethodScheme ;
+    skos:prefLabel "altra modalità"@it, "other method"@en ; skos:notation "ALTRO MODO" .
+# empty value in the source: without its own concept those rows would look like totals
+kg:deliveryMethodNotSpecified a kg:DeliveryMethod ; skos:inScheme kg:DeliveryMethodScheme ;
+    skos:prefLabel "modalità non specificata"@it, "method not specified"@en .
+
+kg:observedUnit a owl:ObjectProperty ;
+    rdfs:label "punto nascita osservato"@it, "observed unit"@en ;
+    rdfs:subPropertyOf schema:observationAbout ;
+    rdfs:domain kg:DeliveryObservation ; rdfs:range kg:MaternityUnit .
+
+kg:deliveryMethod a owl:ObjectProperty ;
+    rdfs:label "modalità del parto"@it, "delivery method"@en ;
+    rdfs:domain kg:DeliveryObservation ; rdfs:range kg:DeliveryMethod .
+
+kg:deliveryCount a owl:DatatypeProperty ;
+    rdfs:label "numero di parti"@it, "number of deliveries"@en ;
+    rdfs:comment "Deliveries, not newborns: a twin delivery counts as one."@en ;
+    rdfs:domain kg:DeliveryObservation ; rdfs:range xsd:integer .
+
+kg:referenceYear a owl:DatatypeProperty ;
+    rdfs:label "anno di riferimento"@it, "reference year"@en ;
+    rdfs:domain kg:DeliveryObservation ; rdfs:range xsd:gYear .
+
+kg:monthsCovered a owl:DatatypeProperty ;
+    rdfs:label "mesi coperti"@it, "months covered"@en ;
+    rdfs:comment "Months of the year with data: the current year is partial."@en ;
+    rdfs:domain kg:DeliveryObservation ; rdfs:range xsd:integer .
+
+# ── Names and location ─────────────────────────────────────────────────────
+
+kg:facilityName a owl:DatatypeProperty ;
+    rdfs:label "denominazione della struttura"@it, "facility name"@en ;
+    rdfs:subPropertyOf schema:name ;
+    rdfs:domain kg:HealthFacility ; rdfs:range rdf:langString .
+
+kg:locatedIn a owl:ObjectProperty ;
+    rdfs:label "si trova in"@it, "located in"@en ;
+    rdfs:subPropertyOf schema:location ;
+    rdfs:domain kg:HealthFacility ; rdfs:range clv:City .
+
+# ── Territories (OntoPiA classes; hierarchy through dct:isPartOf) ──────────────────
+
+clv:City a owl:Class ; rdfs:label "comune"@it, "city"@en .
+clv:Province a owl:Class ; rdfs:label "provincia"@it, "province"@en .
+clv:MetropolitanCity a owl:Class ; rdfs:label "città metropolitana"@it, "metropolitan city"@en ;
+    rdfs:subClassOf clv:Province .
+clv:Region a owl:Class ; rdfs:label "regione"@it, "region"@en .
+
+kg:municipalityCode a owl:DatatypeProperty ;
+    rdfs:label "codice del comune"@it, "municipality code"@en ;
+    rdfs:subPropertyOf dct:identifier ; rdfs:domain clv:City ; rdfs:range xsd:string .
+kg:municipalityName a owl:DatatypeProperty ;
+    rdfs:label "nome del comune"@it, "municipality name"@en ;
+    rdfs:subPropertyOf schema:name ; rdfs:domain clv:City ; rdfs:range rdf:langString .
+kg:isCoastal a owl:DatatypeProperty ;
+    rdfs:label "comune litoraneo"@it, "coastal municipality"@en ;
+    rdfs:domain clv:City ; rdfs:range xsd:boolean .
+
+kg:provinceCode a owl:DatatypeProperty ;
+    rdfs:label "codice della provincia"@it, "province code"@en ;
+    rdfs:subPropertyOf dct:identifier ; rdfs:domain clv:Province ; rdfs:range xsd:string .
+kg:provinceName a owl:DatatypeProperty ;
+    rdfs:label "nome della provincia"@it, "province name"@en ;
+    rdfs:subPropertyOf schema:name ; rdfs:domain clv:Province ; rdfs:range rdf:langString .
+kg:provinceType a owl:DatatypeProperty ;
+    rdfs:label "tipo di provincia"@it, "province type"@en ;
+    rdfs:domain clv:Province ; rdfs:range xsd:string .
+
+kg:regionCode a owl:DatatypeProperty ;
+    rdfs:label "codice della regione"@it, "region code"@en ;
+    rdfs:subPropertyOf dct:identifier ; rdfs:domain clv:Region ; rdfs:range xsd:string .
+kg:regionName a owl:DatatypeProperty ;
+    rdfs:label "nome della regione"@it, "region name"@en ;
+    rdfs:subPropertyOf schema:name ; rdfs:domain clv:Region ; rdfs:range rdf:langString .

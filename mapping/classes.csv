@@ -1,0 +1,10 @@
+class,label_en,label_it,definition,subclass_of,reuse_iri,reference
+HealthFacility,health facility,struttura sanitaria,place or unit that provides health care,schema:MedicalOrganization,,https://schema.org/MedicalOrganization
+Hospital,hospital,ospedale,hospital,HealthFacility; schema:Hospital,,https://schema.org/Hospital
+MaternityUnit,maternity unit,punto nascita,"unit where births take place, inside a hospital or standalone (for CQ 2.5: with deliveries recorded in 2026, D-37)",HealthFacility,,https://archive.datadictionary.nhs.uk/DD%20Release%20July%202026/data_elements/maternity_care_setting_actual_place_of_birth.html
+City,city,comune,municipality,,https://w3id.org/italia/onto/CLV/City,https://w3id.org/italia/onto/CLV/
+Province,province,provincia,province or supra-municipal territorial unit (UTS),,https://w3id.org/italia/onto/CLV/Province,https://w3id.org/italia/onto/CLV/
+MetropolitanCity,metropolitan city,città metropolitana,metropolitan city (TIPO_UTS = 3),Province,https://w3id.org/italia/onto/CLV/MetropolitanCity,https://w3id.org/italia/onto/CLV/
+Region,region,regione,region,,https://w3id.org/italia/onto/CLV/Region,https://w3id.org/italia/onto/CLV/
+DeliveryObservation,delivery observation,osservazione sui parti,deliveries of a maternity unit in a year,schema:Observation,,https://schema.org/Observation
+DeliveryMethod,delivery method,modalità del parto,"values of the CEDAP source plus ""not specified""",skos:Concept,,https://archive.datadictionary.nhs.uk/DD%20Release%20July%202026/attributes/delivery_method.html
