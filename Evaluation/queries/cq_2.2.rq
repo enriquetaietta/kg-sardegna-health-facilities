@@ -1,0 +1,21 @@
+# CQ 2.2 (S02, P02): Which facilities with a maternity unit have recorded the highest and the lowest number of deliveries so far in 2026?
+# The year is partial: monthsCovered says how many months each maternity unit has.
+PREFIX kg:   <https://w3id.org/kg-sardegna-health/ontology#>
+PREFIX clv:  <https://w3id.org/italia/onto/CLV/>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?rank ?unit ?facility ?deliveries ?monthsCovered
+WHERE {
+  { SELECT (MAX(?n) AS ?max) (MIN(?n) AS ?min) WHERE {
+      ?t kg:observedUnit ?u ; kg:referenceYear ?y ; kg:deliveryCount ?n .
+      FILTER (STR(?y) = "2026") FILTER NOT EXISTS { ?t kg:deliveryMethod ?m } } }
+  ?unit rdfs:label ?facility .
+  ?total kg:observedUnit ?unit ; kg:referenceYear ?year ;
+         kg:deliveryCount ?deliveries ; kg:monthsCovered ?monthsCovered .
+  FILTER (STR(?year) = "2026")
+  FILTER NOT EXISTS { ?total kg:deliveryMethod ?anyMethod }
+  FILTER (?deliveries = ?max || ?deliveries = ?min)
+  BIND (IF(?deliveries = ?max, "highest", "lowest") AS ?rank)
+}
+ORDER BY ?rank ?facility

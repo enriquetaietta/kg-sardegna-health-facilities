@@ -1,0 +1,24 @@
+# CQ 2.1 (S02, P02): Which facilities with a maternity unit are there in or near my municipality?
+# "Near" = same municipality, otherwise same province (D-44). For another municipality change the IRI in VALUES.
+PREFIX kg:   <https://w3id.org/kg-sardegna-health/ontology#>
+PREFIX clv:  <https://w3id.org/italia/onto/CLV/>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?unit ?facility ?municipalityName ?proximity
+WHERE {
+  VALUES ?mine { <https://w3id.org/kg-sardegna-health/data/municipality/cagliari> }
+  ?mine dct:isPartOf ?province .
+  ?unit a kg:MaternityUnit ; rdfs:label ?facility ; kg:locatedIn ?municipality .
+  ?municipality kg:municipalityName ?municipalityName ; dct:isPartOf ?province .
+  ?total kg:observedUnit ?unit ; kg:referenceYear ?year ;
+         kg:deliveryCount ?deliveries ; kg:monthsCovered ?monthsCovered .
+  FILTER (STR(?year) = "2026")
+  FILTER NOT EXISTS { ?total kg:deliveryMethod ?anyMethod }
+  # if my municipality has a maternity unit, show only the ones in the municipality
+  BIND (EXISTS { ?local a kg:MaternityUnit ; kg:locatedIn ?mine .
+                 ?t kg:observedUnit ?local ; kg:referenceYear ?y . FILTER (STR(?y) = "2026") } AS ?hasLocal)
+  FILTER (!?hasLocal || ?municipality = ?mine)
+  BIND (IF(?municipality = ?mine, "same municipality", "same province") AS ?proximity)
+}
+ORDER BY ?facility
