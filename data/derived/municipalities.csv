@@ -1,0 +1,378 @@
+id,municipalityCode,municipalityName,isCoastal,province
+abbasanta,115001,Abbasanta,false,oristano
+aggius,113001,Aggius,false,gallura-nord-est-sardegna
+aglientu,113002,Aglientu,true,gallura-nord-est-sardegna
+aidomaggiore,115002,Aidomaggiore,false,oristano
+ala-dei-sardi,113003,Alà dei Sardi,false,gallura-nord-est-sardegna
+albagiara,115003,Albagiara,false,oristano
+ales,115004,Ales,false,oristano
+alghero,112001,Alghero,true,sassari
+allai,115005,Allai,false,oristano
+anela,112002,Anela,false,sassari
+arborea,115006,Arborea,true,oristano
+arbus,117001,Arbus,true,medio-campidano
+ardara,112003,Ardara,false,sassari
+ardauli,115007,Ardauli,false,oristano
+aritzo,114001,Aritzo,false,nuoro
+armungia,118001,Armungia,false,cagliari
+arzachena,113004,Arzachena,true,gallura-nord-est-sardegna
+arzana,116001,Arzana,true,ogliastra
+assemini,118002,Assemini,false,cagliari
+assolo,115008,Assolo,false,oristano
+asuni,115009,Asuni,false,oristano
+atzara,114002,Atzara,false,nuoro
+austis,114003,Austis,false,nuoro
+badesi,113005,Badesi,true,gallura-nord-est-sardegna
+ballao,118003,Ballao,false,cagliari
+banari,112004,Banari,false,sassari
+baradili,115010,Baradili,false,oristano
+baratili-san-pietro,115011,Baratili San Pietro,false,oristano
+baressa,115012,Baressa,false,oristano
+bari-sardo,116002,Bari Sardo,true,ogliastra
+barrali,118004,Barrali,false,cagliari
+barumini,117002,Barumini,false,medio-campidano
+bauladu,115013,Bauladu,false,oristano
+baunei,116003,Baunei,true,ogliastra
+belvi,114004,Belvì,false,nuoro
+benetutti,112005,Benetutti,false,sassari
+berchidda,113006,Berchidda,false,gallura-nord-est-sardegna
+bessude,112006,Bessude,false,sassari
+bidoni,115014,Bidonì,false,oristano
+birori,114005,Birori,false,nuoro
+bitti,114006,Bitti,false,nuoro
+bolotana,114007,Bolotana,false,nuoro
+bonarcado,115015,Bonarcado,false,oristano
+bonnanaro,112007,Bonnanaro,false,sassari
+bono,112008,Bono,false,sassari
+bonorva,112009,Bonorva,false,sassari
+boroneddu,115016,Boroneddu,false,oristano
+borore,114008,Borore,false,nuoro
+bortigali,114009,Bortigali,false,nuoro
+bortigiadas,113007,Bortigiadas,false,gallura-nord-est-sardegna
+borutta,112010,Borutta,false,sassari
+bosa,115017,Bosa,true,oristano
+bottidda,112011,Bottidda,false,sassari
+budduso,113008,Buddusò,false,gallura-nord-est-sardegna
+budoni,113009,Budoni,true,gallura-nord-est-sardegna
+buggerru,119001,Buggerru,true,sulcis-iglesiente
+bultei,112012,Bultei,false,sassari
+bulzi,112013,Bulzi,false,sassari
+burcei,118005,Burcei,false,cagliari
+burgos,112014,Burgos,false,sassari
+busachi,115018,Busachi,false,oristano
+cabras,115019,Cabras,true,oristano
+cagliari,118006,Cagliari,true,cagliari
+calangianus,113010,Calangianus,false,gallura-nord-est-sardegna
+calasetta,119002,Calasetta,true,sulcis-iglesiente
+capoterra,118007,Capoterra,true,cagliari
+carbonia,119003,Carbonia,false,sulcis-iglesiente
+cardedu,116004,Cardedu,true,ogliastra
+cargeghe,112015,Cargeghe,false,sassari
+carloforte,119004,Carloforte,true,sulcis-iglesiente
+castelsardo,112016,Castelsardo,true,sassari
+castiadas,118008,Castiadas,true,cagliari
+cheremule,112017,Cheremule,false,sassari
+chiaramonti,112018,Chiaramonti,false,sassari
+codrongianos,112019,Codrongianos,false,sassari
+collinas,117003,Collinas,false,medio-campidano
+cossoine,112020,Cossoine,false,sassari
+cuglieri,115020,Cuglieri,true,oristano
+curcuris,115021,Curcuris,false,oristano
+decimomannu,118009,Decimomannu,false,cagliari
+decimoputzu,118010,Decimoputzu,false,cagliari
+desulo,114010,Desulo,false,nuoro
+dolianova,118011,Dolianova,false,cagliari
+domus-de-maria,118012,Domus de Maria,true,cagliari
+domusnovas,119005,Domusnovas,false,sulcis-iglesiente
+donori,118013,Donori,false,cagliari
+dorgali,114011,Dorgali,true,nuoro
+dualchi,114012,Dualchi,false,nuoro
+elini,116005,Elini,false,ogliastra
+elmas,118014,Elmas,false,cagliari
+erula,112021,Erula,false,sassari
+escalaplano,118015,Escalaplano,false,cagliari
+escolca,118016,Escolca,false,cagliari
+esporlatu,112022,Esporlatu,false,sassari
+esterzili,118017,Esterzili,false,cagliari
+florinas,112023,Florinas,false,sassari
+fluminimaggiore,119006,Fluminimaggiore,true,sulcis-iglesiente
+flussio,115022,Flussio,false,oristano
+fonni,114013,Fonni,false,nuoro
+fordongianus,115023,Fordongianus,false,oristano
+furtei,117004,Furtei,false,medio-campidano
+gadoni,114014,Gadoni,false,nuoro
+gairo,116006,Gairo,true,ogliastra
+galtelli,114015,Galtellì,false,nuoro
+gavoi,114016,Gavoi,false,nuoro
+genoni,118018,Genoni,false,cagliari
+genuri,117005,Genuri,false,medio-campidano
+gergei,118019,Gergei,false,cagliari
+gesico,118020,Gesico,false,cagliari
+gesturi,117006,Gesturi,false,medio-campidano
+ghilarza,115024,Ghilarza,false,oristano
+giave,112024,Giave,false,sassari
+giba,119007,Giba,true,sulcis-iglesiente
+girasole,116007,Girasole,false,ogliastra
+golfo-aranci,113011,Golfo Aranci,true,gallura-nord-est-sardegna
+goni,118021,Goni,false,cagliari
+gonnesa,119008,Gonnesa,true,sulcis-iglesiente
+gonnoscodina,115025,Gonnoscodina,false,oristano
+gonnosfanadiga,117007,Gonnosfanadiga,false,medio-campidano
+gonnosno,115026,Gonnosnò,false,oristano
+gonnostramatza,115027,Gonnostramatza,false,oristano
+guamaggiore,118022,Guamaggiore,false,cagliari
+guasila,118023,Guasila,false,cagliari
+guspini,117008,Guspini,false,medio-campidano
+iglesias,119009,Iglesias,true,sulcis-iglesiente
+ilbono,116008,Ilbono,false,ogliastra
+illorai,112025,Illorai,false,sassari
+irgoli,114017,Irgoli,false,nuoro
+isili,118024,Isili,false,cagliari
+ittireddu,112026,Ittireddu,false,sassari
+ittiri,112027,Ittiri,false,sassari
+jerzu,116009,Jerzu,false,ogliastra
+la-maddalena,113012,La Maddalena,true,gallura-nord-est-sardegna
+laconi,115028,Laconi,false,oristano
+laerru,112028,Laerru,false,sassari
+lanusei,116010,Lanusei,true,ogliastra
+las-plassas,117009,Las Plassas,false,medio-campidano
+lei,114018,Lei,false,nuoro
+loceri,116011,Loceri,true,ogliastra
+loculi,114019,Loculi,false,nuoro
+lode,114020,Lodè,false,nuoro
+lodine,114021,Lodine,false,nuoro
+loiri-porto-san-paolo,113013,Loiri Porto San Paolo,true,gallura-nord-est-sardegna
+lotzorai,116012,Lotzorai,true,ogliastra
+lula,114022,Lula,false,nuoro
+lunamatrona,117010,Lunamatrona,false,medio-campidano
+luogosanto,113014,Luogosanto,false,gallura-nord-est-sardegna
+luras,113015,Luras,false,gallura-nord-est-sardegna
+macomer,114023,Macomer,false,nuoro
+magomadas,115029,Magomadas,true,oristano
+mamoiada,114024,Mamoiada,false,nuoro
+mandas,118025,Mandas,false,cagliari
+mara,112029,Mara,false,sassari
+maracalagonis,118026,Maracalagonis,true,cagliari
+marrubiu,115030,Marrubiu,false,oristano
+martis,112030,Martis,false,sassari
+masainas,119010,Masainas,true,sulcis-iglesiente
+masullas,115031,Masullas,false,oristano
+meana-sardo,114025,Meana Sardo,false,nuoro
+milis,115032,Milis,false,oristano
+modolo,115033,Modolo,false,oristano
+mogorella,115034,Mogorella,false,oristano
+mogoro,115035,Mogoro,false,oristano
+monastir,118027,Monastir,false,cagliari
+monserrato,118028,Monserrato,false,cagliari
+monteleone-rocca-doria,112031,Monteleone Rocca Doria,false,sassari
+monti,113016,Monti,false,gallura-nord-est-sardegna
+montresta,115036,Montresta,false,oristano
+mores,112032,Mores,false,sassari
+morgongiori,115037,Morgongiori,false,oristano
+muravera,118029,Muravera,true,cagliari
+muros,112033,Muros,false,sassari
+musei,119011,Musei,false,sulcis-iglesiente
+narbolia,115038,Narbolia,true,oristano
+narcao,119012,Narcao,false,sulcis-iglesiente
+neoneli,115039,Neoneli,false,oristano
+noragugume,114026,Noragugume,false,nuoro
+norbello,115040,Norbello,false,oristano
+nughedu-san-nicolo,112034,Nughedu San Nicolò,false,sassari
+nughedu-santa-vittoria,115041,Nughedu Santa Vittoria,false,oristano
+nule,112035,Nule,false,sassari
+nulvi,112036,Nulvi,false,sassari
+nuoro,114027,Nuoro,false,nuoro
+nurachi,115042,Nurachi,false,oristano
+nuragus,118030,Nuragus,false,cagliari
+nurallao,118031,Nurallao,false,cagliari
+nuraminis,118032,Nuraminis,false,cagliari
+nureci,115043,Nureci,false,oristano
+nurri,118033,Nurri,false,cagliari
+nuxis,119013,Nuxis,false,sulcis-iglesiente
+olbia,113017,Olbia,true,gallura-nord-est-sardegna
+oliena,114028,Oliena,false,nuoro
+ollastra,115044,Ollastra,false,oristano
+ollolai,114029,Ollolai,false,nuoro
+olmedo,112037,Olmedo,false,sassari
+olzai,114030,Olzai,false,nuoro
+onani,114031,Onanì,false,nuoro
+onifai,114032,Onifai,false,nuoro
+oniferi,114033,Oniferi,false,nuoro
+orani,114034,Orani,false,nuoro
+orgosolo,114035,Orgosolo,false,nuoro
+oristano,115045,Oristano,true,oristano
+orosei,114036,Orosei,true,nuoro
+orotelli,114037,Orotelli,false,nuoro
+orroli,118034,Orroli,false,cagliari
+ortacesus,118035,Ortacesus,false,cagliari
+ortueri,114038,Ortueri,false,nuoro
+orune,114039,Orune,false,nuoro
+oschiri,113018,Oschiri,false,gallura-nord-est-sardegna
+osidda,114040,Osidda,false,nuoro
+osilo,112038,Osilo,false,sassari
+osini,116013,Osini,false,ogliastra
+ossi,112039,Ossi,false,sassari
+ottana,114041,Ottana,false,nuoro
+ovodda,114042,Ovodda,false,nuoro
+ozieri,112040,Ozieri,false,sassari
+pabillonis,117011,Pabillonis,false,medio-campidano
+padria,112041,Padria,false,sassari
+padru,113019,Padru,false,gallura-nord-est-sardegna
+palau,113020,Palau,true,gallura-nord-est-sardegna
+palmas-arborea,115046,Palmas Arborea,false,oristano
+pattada,112042,Pattada,false,sassari
+pau,115047,Pau,false,oristano
+pauli-arbarei,117012,Pauli Arbarei,false,medio-campidano
+paulilatino,115048,Paulilatino,false,oristano
+perdasdefogu,116014,Perdasdefogu,false,ogliastra
+perdaxius,119014,Perdaxius,false,sulcis-iglesiente
+perfugas,112043,Perfugas,false,sassari
+pimentel,118036,Pimentel,false,cagliari
+piscinas,119015,Piscinas,false,sulcis-iglesiente
+ploaghe,112044,Ploaghe,false,sassari
+pompu,115049,Pompu,false,oristano
+porto-torres,112045,Porto Torres,true,sassari
+portoscuso,119016,Portoscuso,true,sulcis-iglesiente
+posada,114043,Posada,true,nuoro
+pozzomaggiore,112046,Pozzomaggiore,false,sassari
+pula,118037,Pula,true,cagliari
+putifigari,112047,Putifigari,false,sassari
+quartu-sant-elena,118038,Quartu Sant'Elena,true,cagliari
+quartucciu,118039,Quartucciu,false,cagliari
+riola-sardo,115050,Riola Sardo,true,oristano
+romana,112048,Romana,false,sassari
+ruinas,115051,Ruinas,false,oristano
+sadali,118040,Sadali,false,cagliari
+sagama,115052,Sagama,false,oristano
+samassi,117013,Samassi,false,medio-campidano
+samatzai,118041,Samatzai,false,cagliari
+samugheo,115053,Samugheo,false,oristano
+san-basilio,118042,San Basilio,false,cagliari
+san-gavino-monreale,117014,San Gavino Monreale,false,medio-campidano
+san-giovanni-suergiu,119017,San Giovanni Suergiu,true,sulcis-iglesiente
+san-nicolo-d-arcidano,115054,San Nicolò d'Arcidano,false,oristano
+san-nicolo-gerrei,118043,San Nicolò Gerrei,false,cagliari
+san-sperate,118044,San Sperate,false,cagliari
+san-teodoro,113021,San Teodoro,true,gallura-nord-est-sardegna
+san-vero-milis,115055,San Vero Milis,true,oristano
+san-vito,118045,San Vito,false,cagliari
+sanluri,117015,Sanluri,false,medio-campidano
+sant-andrea-frius,118046,Sant'Andrea Frius,false,cagliari
+sant-anna-arresi,119019,Sant'Anna Arresi,true,sulcis-iglesiente
+sant-antioco,119020,Sant'Antioco,true,sulcis-iglesiente
+sant-antonio-di-gallura,113023,Sant'Antonio di Gallura,false,gallura-nord-est-sardegna
+santa-giusta,115056,Santa Giusta,true,oristano
+santa-maria-coghinas,112049,Santa Maria Coghinas,false,sassari
+santa-teresa-gallura,113022,Santa Teresa Gallura,true,gallura-nord-est-sardegna
+santadi,119018,Santadi,false,sulcis-iglesiente
+santu-lussurgiu,115057,Santu Lussurgiu,false,oristano
+sardara,117016,Sardara,false,medio-campidano
+sarroch,118047,Sarroch,true,cagliari
+sarule,114044,Sarule,false,nuoro
+sassari,112050,Sassari,true,sassari
+scano-di-montiferro,115058,Scano di Montiferro,false,oristano
+sedilo,115059,Sedilo,false,oristano
+sedini,112051,Sedini,false,sassari
+segariu,117017,Segariu,false,medio-campidano
+selargius,118048,Selargius,false,cagliari
+selegas,118049,Selegas,false,cagliari
+semestene,112052,Semestene,false,sassari
+seneghe,115060,Seneghe,false,oristano
+senis,115061,Senis,false,oristano
+sennariolo,115062,Sennariolo,false,oristano
+sennori,112053,Sennori,false,sassari
+senorbi,118050,Senorbì,false,cagliari
+serdiana,118051,Serdiana,false,cagliari
+serramanna,117018,Serramanna,false,medio-campidano
+serrenti,117019,Serrenti,false,medio-campidano
+serri,118052,Serri,false,cagliari
+sestu,118053,Sestu,false,cagliari
+settimo-san-pietro,118054,Settimo San Pietro,false,cagliari
+setzu,117020,Setzu,false,medio-campidano
+seui,116023,Seui,false,ogliastra
+seulo,114045,Seulo,false,nuoro
+siamaggiore,115063,Siamaggiore,false,oristano
+siamanna,115064,Siamanna,false,oristano
+siapiccia,115065,Siapiccia,false,oristano
+siddi,117021,Siddi,false,medio-campidano
+silanus,114046,Silanus,false,nuoro
+siligo,112054,Siligo,false,sassari
+siliqua,118056,Siliqua,false,cagliari
+silius,118057,Silius,false,cagliari
+simala,115066,Simala,false,oristano
+simaxis,115067,Simaxis,false,oristano
+sindia,114047,Sindia,false,nuoro
+sini,115068,Sini,false,oristano
+siniscola,114048,Siniscola,true,nuoro
+sinnai,118058,Sinnai,true,cagliari
+siris,115069,Siris,false,oristano
+siurgus-donigala,118059,Siurgus Donigala,false,cagliari
+soddi,115070,Soddì,false,oristano
+solarussa,115071,Solarussa,false,oristano
+soleminis,118060,Soleminis,false,cagliari
+sorgono,114049,Sorgono,false,nuoro
+sorradile,115072,Sorradile,false,oristano
+sorso,112055,Sorso,true,sassari
+stintino,112056,Stintino,true,sassari
+suelli,118061,Suelli,false,cagliari
+suni,115073,Suni,false,oristano
+tadasuni,115074,Tadasuni,false,oristano
+talana,116015,Talana,false,ogliastra
+telti,113024,Telti,false,gallura-nord-est-sardegna
+tempio-pausania,113025,Tempio Pausania,false,gallura-nord-est-sardegna
+tergu,112057,Tergu,false,sassari
+terralba,115075,Terralba,false,oristano
+tertenia,116016,Tertenia,true,ogliastra
+teti,114050,Teti,false,nuoro
+teulada,119024,Teulada,true,sulcis-iglesiente
+thiesi,112058,Thiesi,false,sassari
+tiana,114051,Tiana,false,nuoro
+tinnura,115076,Tinnura,false,oristano
+tissi,112059,Tissi,false,sassari
+tonara,114052,Tonara,false,nuoro
+torpe,114053,Torpè,false,nuoro
+torralba,112060,Torralba,false,sassari
+tortoli,116017,Tortolì,true,ogliastra
+tramatza,115077,Tramatza,false,oristano
+tratalias,119021,Tratalias,false,sulcis-iglesiente
+tresnuraghes,115078,Tresnuraghes,true,oristano
+triei,116018,Triei,false,ogliastra
+trinita-d-agultu-e-vignola,113026,Trinità d'Agultu e Vignola,true,gallura-nord-est-sardegna
+tuili,117022,Tuili,false,medio-campidano
+tula,112061,Tula,false,sassari
+turri,117023,Turri,false,medio-campidano
+ula-tirso,115079,Ulà Tirso,false,oristano
+ulassai,116019,Ulassai,false,ogliastra
+uras,115080,Uras,false,oristano
+uri,112062,Uri,false,sassari
+urzulei,116020,Urzulei,false,ogliastra
+usellus,115081,Usellus,false,oristano
+usini,112063,Usini,false,sassari
+ussana,118063,Ussana,false,cagliari
+ussaramanna,117024,Ussaramanna,false,medio-campidano
+ussassai,116021,Ussassai,false,ogliastra
+uta,118064,Uta,false,cagliari
+valledoria,112064,Valledoria,true,sassari
+vallermosa,118065,Vallermosa,false,cagliari
+viddalba,112065,Viddalba,false,sassari
+villa-san-pietro,118066,Villa San Pietro,false,cagliari
+villa-sant-antonio,115082,Villa Sant'Antonio,false,oristano
+villa-verde,115083,Villa Verde,false,oristano
+villacidro,117025,Villacidro,false,medio-campidano
+villagrande-strisaili,116022,Villagrande Strisaili,false,ogliastra
+villamar,117026,Villamar,false,medio-campidano
+villamassargia,119022,Villamassargia,false,sulcis-iglesiente
+villanova-monteleone,112066,Villanova Monteleone,true,sassari
+villanova-truschedu,115084,Villanova Truschedu,false,oristano
+villanova-tulo,118067,Villanova Tulo,false,cagliari
+villanovaforru,117027,Villanovaforru,false,medio-campidano
+villanovafranca,117028,Villanovafranca,false,medio-campidano
+villaperuccio,119023,Villaperuccio,false,sulcis-iglesiente
+villaputzu,118068,Villaputzu,true,cagliari
+villasalto,118069,Villasalto,false,cagliari
+villasimius,118070,Villasimius,true,cagliari
+villasor,118071,Villasor,false,cagliari
+villaspeciosa,118072,Villaspeciosa,false,cagliari
+villaurbana,115085,Villaurbana,false,oristano
+zeddiani,115086,Zeddiani,false,oristano
+zerfaliu,115087,Zerfaliu,false,oristano

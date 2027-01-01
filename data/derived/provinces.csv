@@ -1,0 +1,9 @@
+id,provinceCode,provinceName,provinceType,region,provinceClass
+cagliari,318,Cagliari,3,sardegna,MetropolitanCity
+gallura-nord-est-sardegna,113,Gallura Nord-Est Sardegna,1,sardegna,Province
+medio-campidano,117,Medio Campidano,1,sardegna,Province
+nuoro,114,Nuoro,1,sardegna,Province
+ogliastra,116,Ogliastra,1,sardegna,Province
+oristano,115,Oristano,1,sardegna,Province
+sassari,312,Sassari,3,sardegna,MetropolitanCity
+sulcis-iglesiente,119,Sulcis Iglesiente,1,sardegna,Province

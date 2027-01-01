@@ -1,0 +1,12 @@
+id,label,hospital,municipality
+cedap-brotzu,"Punto nascita, AZIENDA OSPEDALIERA G.BROTZU - P. O. SAN MICHELE",brotzu,cagliari
+cedap-monserrato,"Punto nascita, AZIENDA OSPEDALIERO UNIVERSITARIA CAGLIARI - POLICLINICO MONSERRATO",monserrato,monserrato
+cedap-sassari-cliniche,"Punto nascita, AZIENDA OSPEDALIERO UNIVERSITARIA SASSARI - CLINICHE",sassari-cliniche,sassari
+cedap-alghero-civile,"Punto nascita, OSPEDALE CIVILE - ALGHERO",alghero-civile,alghero
+cedap-iglesias-cto,"Punto nascita, P.O. CTO - IGLESIAS",iglesias-cto,iglesias
+cedap-olbia-giovanni-paolo-ii,"Punto nascita, P.O. GIOVANNI PAOLO II - OLBIA",olbia-giovanni-paolo-ii,olbia
+cedap-san-gavino,"Punto nascita, P.O. N.S. DI BONARIA - SAN GAVINO",san-gavino,san-gavino-monreale
+cedap-lanusei,"Punto nascita, P.O. NOSTRA SIGNORA DELLA MERCEDE - LANUSEI",lanusei,lanusei
+cedap-nuoro-san-francesco,"Punto nascita, P.O. SAN FRANCESCO - NUORO",nuoro-san-francesco,nuoro
+cedap-oristano-san-martino,"Punto nascita, P.O. SAN MARTINO - ORISTANO",oristano-san-martino,oristano
+cedap-cagliari-ss-trinita,"Punto nascita, P.O. SS. TRINITA'",cagliari-ss-trinita,cagliari
