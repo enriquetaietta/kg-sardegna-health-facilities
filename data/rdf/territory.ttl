@@ -1,0 +1,2319 @@
+@prefix clv: <https://w3id.org/italia/onto/CLV/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix kg: <https://w3id.org/kg-sardegna-health/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/abbasanta> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115001" ;
+    kg:municipalityName "Abbasanta"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/aggius> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "113001" ;
+    kg:municipalityName "Aggius"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/aglientu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "113002" ;
+    kg:municipalityName "Aglientu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/aidomaggiore> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115002" ;
+    kg:municipalityName "Aidomaggiore"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ala-dei-sardi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "113003" ;
+    kg:municipalityName "Alà dei Sardi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/albagiara> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115003" ;
+    kg:municipalityName "Albagiara"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ales> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115004" ;
+    kg:municipalityName "Ales"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/alghero> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "112001" ;
+    kg:municipalityName "Alghero"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/allai> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115005" ;
+    kg:municipalityName "Allai"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/anela> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112002" ;
+    kg:municipalityName "Anela"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/arborea> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "115006" ;
+    kg:municipalityName "Arborea"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/arbus> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "117001" ;
+    kg:municipalityName "Arbus"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ardara> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112003" ;
+    kg:municipalityName "Ardara"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ardauli> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115007" ;
+    kg:municipalityName "Ardauli"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/aritzo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114001" ;
+    kg:municipalityName "Aritzo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/armungia> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118001" ;
+    kg:municipalityName "Armungia"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/arzachena> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "113004" ;
+    kg:municipalityName "Arzachena"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/arzana> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "116001" ;
+    kg:municipalityName "Arzana"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/assemini> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118002" ;
+    kg:municipalityName "Assemini"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/assolo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115008" ;
+    kg:municipalityName "Assolo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/asuni> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115009" ;
+    kg:municipalityName "Asuni"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/atzara> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114002" ;
+    kg:municipalityName "Atzara"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/austis> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114003" ;
+    kg:municipalityName "Austis"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/badesi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "113005" ;
+    kg:municipalityName "Badesi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ballao> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118003" ;
+    kg:municipalityName "Ballao"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/banari> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112004" ;
+    kg:municipalityName "Banari"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/baradili> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115010" ;
+    kg:municipalityName "Baradili"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/baratili-san-pietro> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115011" ;
+    kg:municipalityName "Baratili San Pietro"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/baressa> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115012" ;
+    kg:municipalityName "Baressa"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/bari-sardo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "116002" ;
+    kg:municipalityName "Bari Sardo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/barrali> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118004" ;
+    kg:municipalityName "Barrali"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/barumini> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117002" ;
+    kg:municipalityName "Barumini"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/bauladu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115013" ;
+    kg:municipalityName "Bauladu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/baunei> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "116003" ;
+    kg:municipalityName "Baunei"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/belvi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114004" ;
+    kg:municipalityName "Belvì"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/benetutti> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112005" ;
+    kg:municipalityName "Benetutti"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/berchidda> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "113006" ;
+    kg:municipalityName "Berchidda"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/bessude> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112006" ;
+    kg:municipalityName "Bessude"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/bidoni> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115014" ;
+    kg:municipalityName "Bidonì"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/birori> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114005" ;
+    kg:municipalityName "Birori"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/bitti> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114006" ;
+    kg:municipalityName "Bitti"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/bolotana> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114007" ;
+    kg:municipalityName "Bolotana"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/bonarcado> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115015" ;
+    kg:municipalityName "Bonarcado"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/bonnanaro> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112007" ;
+    kg:municipalityName "Bonnanaro"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/bono> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112008" ;
+    kg:municipalityName "Bono"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/bonorva> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112009" ;
+    kg:municipalityName "Bonorva"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/boroneddu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115016" ;
+    kg:municipalityName "Boroneddu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/borore> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114008" ;
+    kg:municipalityName "Borore"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/bortigali> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114009" ;
+    kg:municipalityName "Bortigali"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/bortigiadas> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "113007" ;
+    kg:municipalityName "Bortigiadas"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/borutta> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112010" ;
+    kg:municipalityName "Borutta"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/bosa> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "115017" ;
+    kg:municipalityName "Bosa"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/bottidda> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112011" ;
+    kg:municipalityName "Bottidda"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/budduso> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "113008" ;
+    kg:municipalityName "Buddusò"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/budoni> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "113009" ;
+    kg:municipalityName "Budoni"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/buggerru> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "119001" ;
+    kg:municipalityName "Buggerru"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/bultei> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112012" ;
+    kg:municipalityName "Bultei"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/bulzi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112013" ;
+    kg:municipalityName "Bulzi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/burcei> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118005" ;
+    kg:municipalityName "Burcei"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/burgos> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112014" ;
+    kg:municipalityName "Burgos"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/busachi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115018" ;
+    kg:municipalityName "Busachi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/cabras> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "115019" ;
+    kg:municipalityName "Cabras"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/cagliari> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "118006" ;
+    kg:municipalityName "Cagliari"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/calangianus> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "113010" ;
+    kg:municipalityName "Calangianus"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/calasetta> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "119002" ;
+    kg:municipalityName "Calasetta"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/capoterra> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "118007" ;
+    kg:municipalityName "Capoterra"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/carbonia> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "119003" ;
+    kg:municipalityName "Carbonia"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/cardedu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "116004" ;
+    kg:municipalityName "Cardedu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/cargeghe> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112015" ;
+    kg:municipalityName "Cargeghe"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/carloforte> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "119004" ;
+    kg:municipalityName "Carloforte"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/castelsardo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "112016" ;
+    kg:municipalityName "Castelsardo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/castiadas> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "118008" ;
+    kg:municipalityName "Castiadas"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/cheremule> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112017" ;
+    kg:municipalityName "Cheremule"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/chiaramonti> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112018" ;
+    kg:municipalityName "Chiaramonti"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/codrongianos> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112019" ;
+    kg:municipalityName "Codrongianos"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/collinas> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117003" ;
+    kg:municipalityName "Collinas"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/cossoine> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112020" ;
+    kg:municipalityName "Cossoine"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/cuglieri> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "115020" ;
+    kg:municipalityName "Cuglieri"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/curcuris> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115021" ;
+    kg:municipalityName "Curcuris"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/decimomannu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118009" ;
+    kg:municipalityName "Decimomannu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/decimoputzu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118010" ;
+    kg:municipalityName "Decimoputzu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/desulo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114010" ;
+    kg:municipalityName "Desulo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/dolianova> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118011" ;
+    kg:municipalityName "Dolianova"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/domus-de-maria> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "118012" ;
+    kg:municipalityName "Domus de Maria"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/domusnovas> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "119005" ;
+    kg:municipalityName "Domusnovas"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/donori> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118013" ;
+    kg:municipalityName "Donori"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/dorgali> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "114011" ;
+    kg:municipalityName "Dorgali"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/dualchi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114012" ;
+    kg:municipalityName "Dualchi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/elini> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "116005" ;
+    kg:municipalityName "Elini"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/elmas> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118014" ;
+    kg:municipalityName "Elmas"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/erula> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112021" ;
+    kg:municipalityName "Erula"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/escalaplano> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118015" ;
+    kg:municipalityName "Escalaplano"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/escolca> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118016" ;
+    kg:municipalityName "Escolca"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/esporlatu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112022" ;
+    kg:municipalityName "Esporlatu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/esterzili> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118017" ;
+    kg:municipalityName "Esterzili"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/florinas> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112023" ;
+    kg:municipalityName "Florinas"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/fluminimaggiore> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "119006" ;
+    kg:municipalityName "Fluminimaggiore"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/flussio> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115022" ;
+    kg:municipalityName "Flussio"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/fonni> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114013" ;
+    kg:municipalityName "Fonni"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/fordongianus> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115023" ;
+    kg:municipalityName "Fordongianus"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/furtei> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117004" ;
+    kg:municipalityName "Furtei"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/gadoni> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114014" ;
+    kg:municipalityName "Gadoni"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/gairo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "116006" ;
+    kg:municipalityName "Gairo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/galtelli> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114015" ;
+    kg:municipalityName "Galtellì"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/gavoi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114016" ;
+    kg:municipalityName "Gavoi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/genoni> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118018" ;
+    kg:municipalityName "Genoni"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/genuri> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117005" ;
+    kg:municipalityName "Genuri"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/gergei> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118019" ;
+    kg:municipalityName "Gergei"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/gesico> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118020" ;
+    kg:municipalityName "Gesico"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/gesturi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117006" ;
+    kg:municipalityName "Gesturi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ghilarza> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115024" ;
+    kg:municipalityName "Ghilarza"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/giave> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112024" ;
+    kg:municipalityName "Giave"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/giba> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "119007" ;
+    kg:municipalityName "Giba"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/girasole> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "116007" ;
+    kg:municipalityName "Girasole"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/golfo-aranci> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "113011" ;
+    kg:municipalityName "Golfo Aranci"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/goni> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118021" ;
+    kg:municipalityName "Goni"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/gonnesa> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "119008" ;
+    kg:municipalityName "Gonnesa"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/gonnoscodina> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115025" ;
+    kg:municipalityName "Gonnoscodina"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/gonnosfanadiga> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117007" ;
+    kg:municipalityName "Gonnosfanadiga"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/gonnosno> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115026" ;
+    kg:municipalityName "Gonnosnò"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/gonnostramatza> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115027" ;
+    kg:municipalityName "Gonnostramatza"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/guamaggiore> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118022" ;
+    kg:municipalityName "Guamaggiore"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/guasila> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118023" ;
+    kg:municipalityName "Guasila"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/guspini> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117008" ;
+    kg:municipalityName "Guspini"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/iglesias> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "119009" ;
+    kg:municipalityName "Iglesias"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ilbono> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "116008" ;
+    kg:municipalityName "Ilbono"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/illorai> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112025" ;
+    kg:municipalityName "Illorai"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/irgoli> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114017" ;
+    kg:municipalityName "Irgoli"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/isili> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118024" ;
+    kg:municipalityName "Isili"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ittireddu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112026" ;
+    kg:municipalityName "Ittireddu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ittiri> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112027" ;
+    kg:municipalityName "Ittiri"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/jerzu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "116009" ;
+    kg:municipalityName "Jerzu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/la-maddalena> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "113012" ;
+    kg:municipalityName "La Maddalena"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/laconi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115028" ;
+    kg:municipalityName "Laconi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/laerru> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112028" ;
+    kg:municipalityName "Laerru"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/lanusei> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "116010" ;
+    kg:municipalityName "Lanusei"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/las-plassas> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117009" ;
+    kg:municipalityName "Las Plassas"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/lei> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114018" ;
+    kg:municipalityName "Lei"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/loceri> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "116011" ;
+    kg:municipalityName "Loceri"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/loculi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114019" ;
+    kg:municipalityName "Loculi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/lode> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114020" ;
+    kg:municipalityName "Lodè"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/lodine> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114021" ;
+    kg:municipalityName "Lodine"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/loiri-porto-san-paolo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "113013" ;
+    kg:municipalityName "Loiri Porto San Paolo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/lotzorai> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "116012" ;
+    kg:municipalityName "Lotzorai"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/lula> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114022" ;
+    kg:municipalityName "Lula"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/lunamatrona> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117010" ;
+    kg:municipalityName "Lunamatrona"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/luogosanto> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "113014" ;
+    kg:municipalityName "Luogosanto"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/luras> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "113015" ;
+    kg:municipalityName "Luras"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/macomer> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114023" ;
+    kg:municipalityName "Macomer"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/magomadas> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "115029" ;
+    kg:municipalityName "Magomadas"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/mamoiada> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114024" ;
+    kg:municipalityName "Mamoiada"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/mandas> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118025" ;
+    kg:municipalityName "Mandas"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/mara> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112029" ;
+    kg:municipalityName "Mara"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/maracalagonis> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "118026" ;
+    kg:municipalityName "Maracalagonis"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/marrubiu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115030" ;
+    kg:municipalityName "Marrubiu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/martis> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112030" ;
+    kg:municipalityName "Martis"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/masainas> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "119010" ;
+    kg:municipalityName "Masainas"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/masullas> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115031" ;
+    kg:municipalityName "Masullas"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/meana-sardo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114025" ;
+    kg:municipalityName "Meana Sardo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/milis> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115032" ;
+    kg:municipalityName "Milis"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/modolo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115033" ;
+    kg:municipalityName "Modolo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/mogorella> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115034" ;
+    kg:municipalityName "Mogorella"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/mogoro> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115035" ;
+    kg:municipalityName "Mogoro"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/monastir> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118027" ;
+    kg:municipalityName "Monastir"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/monserrato> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118028" ;
+    kg:municipalityName "Monserrato"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/monteleone-rocca-doria> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112031" ;
+    kg:municipalityName "Monteleone Rocca Doria"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/monti> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "113016" ;
+    kg:municipalityName "Monti"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/montresta> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115036" ;
+    kg:municipalityName "Montresta"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/mores> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112032" ;
+    kg:municipalityName "Mores"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/morgongiori> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115037" ;
+    kg:municipalityName "Morgongiori"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/muravera> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "118029" ;
+    kg:municipalityName "Muravera"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/muros> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112033" ;
+    kg:municipalityName "Muros"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/musei> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "119011" ;
+    kg:municipalityName "Musei"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/narbolia> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "115038" ;
+    kg:municipalityName "Narbolia"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/narcao> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "119012" ;
+    kg:municipalityName "Narcao"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/neoneli> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115039" ;
+    kg:municipalityName "Neoneli"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/noragugume> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114026" ;
+    kg:municipalityName "Noragugume"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/norbello> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115040" ;
+    kg:municipalityName "Norbello"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/nughedu-san-nicolo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112034" ;
+    kg:municipalityName "Nughedu San Nicolò"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/nughedu-santa-vittoria> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115041" ;
+    kg:municipalityName "Nughedu Santa Vittoria"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/nule> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112035" ;
+    kg:municipalityName "Nule"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/nulvi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112036" ;
+    kg:municipalityName "Nulvi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/nuoro> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114027" ;
+    kg:municipalityName "Nuoro"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/nurachi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115042" ;
+    kg:municipalityName "Nurachi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/nuragus> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118030" ;
+    kg:municipalityName "Nuragus"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/nurallao> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118031" ;
+    kg:municipalityName "Nurallao"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/nuraminis> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118032" ;
+    kg:municipalityName "Nuraminis"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/nureci> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115043" ;
+    kg:municipalityName "Nureci"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/nurri> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118033" ;
+    kg:municipalityName "Nurri"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/nuxis> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "119013" ;
+    kg:municipalityName "Nuxis"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/olbia> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "113017" ;
+    kg:municipalityName "Olbia"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/oliena> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114028" ;
+    kg:municipalityName "Oliena"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ollastra> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115044" ;
+    kg:municipalityName "Ollastra"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ollolai> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114029" ;
+    kg:municipalityName "Ollolai"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/olmedo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112037" ;
+    kg:municipalityName "Olmedo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/olzai> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114030" ;
+    kg:municipalityName "Olzai"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/onani> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114031" ;
+    kg:municipalityName "Onanì"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/onifai> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114032" ;
+    kg:municipalityName "Onifai"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/oniferi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114033" ;
+    kg:municipalityName "Oniferi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/orani> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114034" ;
+    kg:municipalityName "Orani"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/orgosolo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114035" ;
+    kg:municipalityName "Orgosolo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/oristano> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "115045" ;
+    kg:municipalityName "Oristano"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/orosei> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "114036" ;
+    kg:municipalityName "Orosei"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/orotelli> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114037" ;
+    kg:municipalityName "Orotelli"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/orroli> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118034" ;
+    kg:municipalityName "Orroli"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ortacesus> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118035" ;
+    kg:municipalityName "Ortacesus"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ortueri> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114038" ;
+    kg:municipalityName "Ortueri"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/orune> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114039" ;
+    kg:municipalityName "Orune"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/oschiri> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "113018" ;
+    kg:municipalityName "Oschiri"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/osidda> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114040" ;
+    kg:municipalityName "Osidda"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/osilo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112038" ;
+    kg:municipalityName "Osilo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/osini> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "116013" ;
+    kg:municipalityName "Osini"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ossi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112039" ;
+    kg:municipalityName "Ossi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ottana> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114041" ;
+    kg:municipalityName "Ottana"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ovodda> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114042" ;
+    kg:municipalityName "Ovodda"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ozieri> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112040" ;
+    kg:municipalityName "Ozieri"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/pabillonis> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117011" ;
+    kg:municipalityName "Pabillonis"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/padria> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112041" ;
+    kg:municipalityName "Padria"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/padru> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "113019" ;
+    kg:municipalityName "Padru"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/palau> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "113020" ;
+    kg:municipalityName "Palau"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/palmas-arborea> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115046" ;
+    kg:municipalityName "Palmas Arborea"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/pattada> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112042" ;
+    kg:municipalityName "Pattada"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/pau> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115047" ;
+    kg:municipalityName "Pau"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/pauli-arbarei> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117012" ;
+    kg:municipalityName "Pauli Arbarei"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/paulilatino> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115048" ;
+    kg:municipalityName "Paulilatino"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/perdasdefogu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "116014" ;
+    kg:municipalityName "Perdasdefogu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/perdaxius> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "119014" ;
+    kg:municipalityName "Perdaxius"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/perfugas> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112043" ;
+    kg:municipalityName "Perfugas"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/pimentel> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118036" ;
+    kg:municipalityName "Pimentel"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/piscinas> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "119015" ;
+    kg:municipalityName "Piscinas"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ploaghe> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112044" ;
+    kg:municipalityName "Ploaghe"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/pompu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115049" ;
+    kg:municipalityName "Pompu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/porto-torres> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "112045" ;
+    kg:municipalityName "Porto Torres"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/portoscuso> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "119016" ;
+    kg:municipalityName "Portoscuso"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/posada> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "114043" ;
+    kg:municipalityName "Posada"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/pozzomaggiore> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112046" ;
+    kg:municipalityName "Pozzomaggiore"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/pula> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "118037" ;
+    kg:municipalityName "Pula"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/putifigari> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112047" ;
+    kg:municipalityName "Putifigari"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/quartu-sant-elena> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "118038" ;
+    kg:municipalityName "Quartu Sant'Elena"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/quartucciu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118039" ;
+    kg:municipalityName "Quartucciu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/riola-sardo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "115050" ;
+    kg:municipalityName "Riola Sardo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/romana> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112048" ;
+    kg:municipalityName "Romana"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ruinas> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115051" ;
+    kg:municipalityName "Ruinas"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sadali> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118040" ;
+    kg:municipalityName "Sadali"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sagama> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115052" ;
+    kg:municipalityName "Sagama"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/samassi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117013" ;
+    kg:municipalityName "Samassi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/samatzai> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118041" ;
+    kg:municipalityName "Samatzai"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/samugheo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115053" ;
+    kg:municipalityName "Samugheo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/san-basilio> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118042" ;
+    kg:municipalityName "San Basilio"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/san-gavino-monreale> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117014" ;
+    kg:municipalityName "San Gavino Monreale"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/san-giovanni-suergiu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "119017" ;
+    kg:municipalityName "San Giovanni Suergiu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/san-nicolo-d-arcidano> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115054" ;
+    kg:municipalityName "San Nicolò d'Arcidano"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/san-nicolo-gerrei> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118043" ;
+    kg:municipalityName "San Nicolò Gerrei"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/san-sperate> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118044" ;
+    kg:municipalityName "San Sperate"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/san-teodoro> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "113021" ;
+    kg:municipalityName "San Teodoro"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/san-vero-milis> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "115055" ;
+    kg:municipalityName "San Vero Milis"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/san-vito> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118045" ;
+    kg:municipalityName "San Vito"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sanluri> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117015" ;
+    kg:municipalityName "Sanluri"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sant-andrea-frius> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118046" ;
+    kg:municipalityName "Sant'Andrea Frius"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sant-anna-arresi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "119019" ;
+    kg:municipalityName "Sant'Anna Arresi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sant-antioco> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "119020" ;
+    kg:municipalityName "Sant'Antioco"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sant-antonio-di-gallura> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "113023" ;
+    kg:municipalityName "Sant'Antonio di Gallura"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/santa-giusta> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "115056" ;
+    kg:municipalityName "Santa Giusta"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/santa-maria-coghinas> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112049" ;
+    kg:municipalityName "Santa Maria Coghinas"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/santa-teresa-gallura> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "113022" ;
+    kg:municipalityName "Santa Teresa Gallura"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/santadi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "119018" ;
+    kg:municipalityName "Santadi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/santu-lussurgiu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115057" ;
+    kg:municipalityName "Santu Lussurgiu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sardara> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117016" ;
+    kg:municipalityName "Sardara"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sarroch> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "118047" ;
+    kg:municipalityName "Sarroch"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sarule> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114044" ;
+    kg:municipalityName "Sarule"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sassari> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "112050" ;
+    kg:municipalityName "Sassari"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/scano-di-montiferro> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115058" ;
+    kg:municipalityName "Scano di Montiferro"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sedilo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115059" ;
+    kg:municipalityName "Sedilo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sedini> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112051" ;
+    kg:municipalityName "Sedini"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/segariu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117017" ;
+    kg:municipalityName "Segariu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/selargius> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118048" ;
+    kg:municipalityName "Selargius"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/selegas> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118049" ;
+    kg:municipalityName "Selegas"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/semestene> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112052" ;
+    kg:municipalityName "Semestene"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/seneghe> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115060" ;
+    kg:municipalityName "Seneghe"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/senis> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115061" ;
+    kg:municipalityName "Senis"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sennariolo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115062" ;
+    kg:municipalityName "Sennariolo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sennori> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112053" ;
+    kg:municipalityName "Sennori"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/senorbi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118050" ;
+    kg:municipalityName "Senorbì"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/serdiana> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118051" ;
+    kg:municipalityName "Serdiana"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/serramanna> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117018" ;
+    kg:municipalityName "Serramanna"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/serrenti> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117019" ;
+    kg:municipalityName "Serrenti"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/serri> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118052" ;
+    kg:municipalityName "Serri"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sestu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118053" ;
+    kg:municipalityName "Sestu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/settimo-san-pietro> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118054" ;
+    kg:municipalityName "Settimo San Pietro"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/setzu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117020" ;
+    kg:municipalityName "Setzu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/seui> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "116023" ;
+    kg:municipalityName "Seui"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/seulo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114045" ;
+    kg:municipalityName "Seulo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/siamaggiore> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115063" ;
+    kg:municipalityName "Siamaggiore"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/siamanna> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115064" ;
+    kg:municipalityName "Siamanna"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/siapiccia> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115065" ;
+    kg:municipalityName "Siapiccia"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/siddi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117021" ;
+    kg:municipalityName "Siddi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/silanus> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114046" ;
+    kg:municipalityName "Silanus"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/siligo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112054" ;
+    kg:municipalityName "Siligo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/siliqua> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118056" ;
+    kg:municipalityName "Siliqua"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/silius> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118057" ;
+    kg:municipalityName "Silius"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/simala> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115066" ;
+    kg:municipalityName "Simala"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/simaxis> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115067" ;
+    kg:municipalityName "Simaxis"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sindia> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114047" ;
+    kg:municipalityName "Sindia"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sini> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115068" ;
+    kg:municipalityName "Sini"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/siniscola> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "114048" ;
+    kg:municipalityName "Siniscola"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sinnai> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "118058" ;
+    kg:municipalityName "Sinnai"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/siris> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115069" ;
+    kg:municipalityName "Siris"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/siurgus-donigala> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118059" ;
+    kg:municipalityName "Siurgus Donigala"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/soddi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115070" ;
+    kg:municipalityName "Soddì"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/solarussa> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115071" ;
+    kg:municipalityName "Solarussa"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/soleminis> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118060" ;
+    kg:municipalityName "Soleminis"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sorgono> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114049" ;
+    kg:municipalityName "Sorgono"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sorradile> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115072" ;
+    kg:municipalityName "Sorradile"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/sorso> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "112055" ;
+    kg:municipalityName "Sorso"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/stintino> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "112056" ;
+    kg:municipalityName "Stintino"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/suelli> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118061" ;
+    kg:municipalityName "Suelli"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/suni> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115073" ;
+    kg:municipalityName "Suni"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/tadasuni> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115074" ;
+    kg:municipalityName "Tadasuni"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/talana> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "116015" ;
+    kg:municipalityName "Talana"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/telti> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "113024" ;
+    kg:municipalityName "Telti"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/tempio-pausania> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "113025" ;
+    kg:municipalityName "Tempio Pausania"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/tergu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112057" ;
+    kg:municipalityName "Tergu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/terralba> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115075" ;
+    kg:municipalityName "Terralba"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/tertenia> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "116016" ;
+    kg:municipalityName "Tertenia"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/teti> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114050" ;
+    kg:municipalityName "Teti"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/teulada> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "119024" ;
+    kg:municipalityName "Teulada"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/thiesi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112058" ;
+    kg:municipalityName "Thiesi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/tiana> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114051" ;
+    kg:municipalityName "Tiana"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/tinnura> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115076" ;
+    kg:municipalityName "Tinnura"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/tissi> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112059" ;
+    kg:municipalityName "Tissi"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/tonara> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114052" ;
+    kg:municipalityName "Tonara"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/torpe> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/nuoro> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "114053" ;
+    kg:municipalityName "Torpè"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/torralba> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112060" ;
+    kg:municipalityName "Torralba"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/tortoli> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "116017" ;
+    kg:municipalityName "Tortolì"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/tramatza> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115077" ;
+    kg:municipalityName "Tramatza"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/tratalias> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "119021" ;
+    kg:municipalityName "Tratalias"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/tresnuraghes> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "115078" ;
+    kg:municipalityName "Tresnuraghes"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/triei> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "116018" ;
+    kg:municipalityName "Triei"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/trinita-d-agultu-e-vignola> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "113026" ;
+    kg:municipalityName "Trinità d'Agultu e Vignola"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/tuili> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117022" ;
+    kg:municipalityName "Tuili"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/tula> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112061" ;
+    kg:municipalityName "Tula"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/turri> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117023" ;
+    kg:municipalityName "Turri"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ula-tirso> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115079" ;
+    kg:municipalityName "Ulà Tirso"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ulassai> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "116019" ;
+    kg:municipalityName "Ulassai"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/uras> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115080" ;
+    kg:municipalityName "Uras"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/uri> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112062" ;
+    kg:municipalityName "Uri"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/urzulei> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "116020" ;
+    kg:municipalityName "Urzulei"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/usellus> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115081" ;
+    kg:municipalityName "Usellus"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/usini> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112063" ;
+    kg:municipalityName "Usini"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ussana> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118063" ;
+    kg:municipalityName "Ussana"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ussaramanna> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117024" ;
+    kg:municipalityName "Ussaramanna"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/ussassai> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "116021" ;
+    kg:municipalityName "Ussassai"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/uta> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118064" ;
+    kg:municipalityName "Uta"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/valledoria> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "112064" ;
+    kg:municipalityName "Valledoria"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/vallermosa> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118065" ;
+    kg:municipalityName "Vallermosa"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/viddalba> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "112065" ;
+    kg:municipalityName "Viddalba"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villa-san-pietro> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118066" ;
+    kg:municipalityName "Villa San Pietro"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villa-sant-antonio> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115082" ;
+    kg:municipalityName "Villa Sant'Antonio"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villa-verde> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115083" ;
+    kg:municipalityName "Villa Verde"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villacidro> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117025" ;
+    kg:municipalityName "Villacidro"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villagrande-strisaili> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/ogliastra> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "116022" ;
+    kg:municipalityName "Villagrande Strisaili"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villamar> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117026" ;
+    kg:municipalityName "Villamar"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villamassargia> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "119022" ;
+    kg:municipalityName "Villamassargia"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villanova-monteleone> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sassari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "112066" ;
+    kg:municipalityName "Villanova Monteleone"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villanova-truschedu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115084" ;
+    kg:municipalityName "Villanova Truschedu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villanova-tulo> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118067" ;
+    kg:municipalityName "Villanova Tulo"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villanovaforru> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117027" ;
+    kg:municipalityName "Villanovaforru"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villanovafranca> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/medio-campidano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "117028" ;
+    kg:municipalityName "Villanovafranca"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villaperuccio> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "119023" ;
+    kg:municipalityName "Villaperuccio"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villaputzu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "118068" ;
+    kg:municipalityName "Villaputzu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villasalto> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118069" ;
+    kg:municipalityName "Villasalto"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villasimius> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal true ;
+    kg:municipalityCode "118070" ;
+    kg:municipalityName "Villasimius"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villasor> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118071" ;
+    kg:municipalityName "Villasor"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villaspeciosa> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/cagliari> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "118072" ;
+    kg:municipalityName "Villaspeciosa"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/villaurbana> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115085" ;
+    kg:municipalityName "Villaurbana"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/zeddiani> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115086" ;
+    kg:municipalityName "Zeddiani"@it .
+
+<https://w3id.org/kg-sardegna-health/data/municipality/zerfaliu> a clv:City ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/province/oristano> ;
+    kg:isCoastal false ;
+    kg:municipalityCode "115087" ;
+    kg:municipalityName "Zerfaliu"@it .
+
+<https://w3id.org/kg-sardegna-health/data/region/sardegna> a clv:Region ;
+    kg:regionCode "20" ;
+    kg:regionName "Sardegna"@it .
+
+<https://w3id.org/kg-sardegna-health/data/province/ogliastra> a clv:Province ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/region/sardegna> ;
+    kg:provinceCode "116" ;
+    kg:provinceName "Ogliastra"@it ;
+    kg:provinceType "1" .
+
+<https://w3id.org/kg-sardegna-health/data/province/sulcis-iglesiente> a clv:Province ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/region/sardegna> ;
+    kg:provinceCode "119" ;
+    kg:provinceName "Sulcis Iglesiente"@it ;
+    kg:provinceType "1" .
+
+<https://w3id.org/kg-sardegna-health/data/province/gallura-nord-est-sardegna> a clv:Province ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/region/sardegna> ;
+    kg:provinceCode "113" ;
+    kg:provinceName "Gallura Nord-Est Sardegna"@it ;
+    kg:provinceType "1" .
+
+<https://w3id.org/kg-sardegna-health/data/province/medio-campidano> a clv:Province ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/region/sardegna> ;
+    kg:provinceCode "117" ;
+    kg:provinceName "Medio Campidano"@it ;
+    kg:provinceType "1" .
+
+<https://w3id.org/kg-sardegna-health/data/province/nuoro> a clv:Province ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/region/sardegna> ;
+    kg:provinceCode "114" ;
+    kg:provinceName "Nuoro"@it ;
+    kg:provinceType "1" .
+
+<https://w3id.org/kg-sardegna-health/data/province/sassari> a clv:MetropolitanCity ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/region/sardegna> ;
+    kg:provinceCode "312" ;
+    kg:provinceName "Sassari"@it ;
+    kg:provinceType "3" .
+
+<https://w3id.org/kg-sardegna-health/data/province/cagliari> a clv:MetropolitanCity ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/region/sardegna> ;
+    kg:provinceCode "318" ;
+    kg:provinceName "Cagliari"@it ;
+    kg:provinceType "3" .
+
+<https://w3id.org/kg-sardegna-health/data/province/oristano> a clv:Province ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/region/sardegna> ;
+    kg:provinceCode "115" ;
+    kg:provinceName "Oristano"@it ;
+    kg:provinceType "1" .
+

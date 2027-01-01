@@ -1,2 +1,3 @@
 requests>=2.31
 rdflib
+morph-kgc==2.11.0

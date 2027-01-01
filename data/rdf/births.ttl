@@ -1,0 +1,387 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix kg: <https://w3id.org/kg-sardegna-health/ontology#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-brotzu-2026> a kg:DeliveryObservation ;
+    kg:deliveryCount 334 ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-brotzu> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-brotzu-2026-caesareandelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 116 ;
+    kg:deliveryMethod kg:caesareanDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-brotzu> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-brotzu-2026-deliverymethodnotspecified> a kg:DeliveryObservation ;
+    kg:deliveryCount 12 ;
+    kg:deliveryMethod kg:deliveryMethodNotSpecified ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-brotzu> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-brotzu-2026-spontaneousdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 190 ;
+    kg:deliveryMethod kg:spontaneousDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-brotzu> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-brotzu-2026-vacuumdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 16 ;
+    kg:deliveryMethod kg:vacuumDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-brotzu> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-cagliari-ss-trinita-2026> a kg:DeliveryObservation ;
+    kg:deliveryCount 689 ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-cagliari-ss-trinita> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-cagliari-ss-trinita-2026-caesareandelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 188 ;
+    kg:deliveryMethod kg:caesareanDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-cagliari-ss-trinita> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-cagliari-ss-trinita-2026-deliverymethodnotspecified> a kg:DeliveryObservation ;
+    kg:deliveryCount 2 ;
+    kg:deliveryMethod kg:deliveryMethodNotSpecified ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-cagliari-ss-trinita> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-cagliari-ss-trinita-2026-spontaneousdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 410 ;
+    kg:deliveryMethod kg:spontaneousDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-cagliari-ss-trinita> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-cagliari-ss-trinita-2026-vacuumdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 89 ;
+    kg:deliveryMethod kg:vacuumDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-cagliari-ss-trinita> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-iglesias-cto-2026> a kg:DeliveryObservation ;
+    kg:deliveryCount 91 ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-iglesias-cto> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-iglesias-cto-2026-caesareandelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 29 ;
+    kg:deliveryMethod kg:caesareanDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-iglesias-cto> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-iglesias-cto-2026-spontaneousdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 57 ;
+    kg:deliveryMethod kg:spontaneousDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-iglesias-cto> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-iglesias-cto-2026-vacuumdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 5 ;
+    kg:deliveryMethod kg:vacuumDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-iglesias-cto> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-nuoro-san-francesco-2026> a kg:DeliveryObservation ;
+    kg:deliveryCount 466 ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-nuoro-san-francesco> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-nuoro-san-francesco-2026-caesareandelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 167 ;
+    kg:deliveryMethod kg:caesareanDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-nuoro-san-francesco> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-nuoro-san-francesco-2026-deliverymethodnotspecified> a kg:DeliveryObservation ;
+    kg:deliveryCount 1 ;
+    kg:deliveryMethod kg:deliveryMethodNotSpecified ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-nuoro-san-francesco> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-nuoro-san-francesco-2026-otherdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 3 ;
+    kg:deliveryMethod kg:otherDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-nuoro-san-francesco> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-nuoro-san-francesco-2026-spontaneousdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 264 ;
+    kg:deliveryMethod kg:spontaneousDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-nuoro-san-francesco> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-nuoro-san-francesco-2026-vacuumdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 31 ;
+    kg:deliveryMethod kg:vacuumDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-nuoro-san-francesco> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-olbia-giovanni-paolo-ii-2026> a kg:DeliveryObservation ;
+    kg:deliveryCount 187 ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-olbia-giovanni-paolo-ii> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-olbia-giovanni-paolo-ii-2026-caesareandelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 61 ;
+    kg:deliveryMethod kg:caesareanDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-olbia-giovanni-paolo-ii> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-olbia-giovanni-paolo-ii-2026-deliverymethodnotspecified> a kg:DeliveryObservation ;
+    kg:deliveryCount 1 ;
+    kg:deliveryMethod kg:deliveryMethodNotSpecified ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-olbia-giovanni-paolo-ii> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-olbia-giovanni-paolo-ii-2026-spontaneousdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 115 ;
+    kg:deliveryMethod kg:spontaneousDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-olbia-giovanni-paolo-ii> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-olbia-giovanni-paolo-ii-2026-vacuumdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 10 ;
+    kg:deliveryMethod kg:vacuumDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-olbia-giovanni-paolo-ii> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-oristano-san-martino-2026> a kg:DeliveryObservation ;
+    kg:deliveryCount 195 ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-oristano-san-martino> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-oristano-san-martino-2026-caesareandelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 47 ;
+    kg:deliveryMethod kg:caesareanDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-oristano-san-martino> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-oristano-san-martino-2026-otherdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 5 ;
+    kg:deliveryMethod kg:otherDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-oristano-san-martino> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-oristano-san-martino-2026-spontaneousdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 136 ;
+    kg:deliveryMethod kg:spontaneousDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-oristano-san-martino> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-oristano-san-martino-2026-vacuumdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 7 ;
+    kg:deliveryMethod kg:vacuumDelivery ;
+    kg:monthsCovered 8 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-oristano-san-martino> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-san-gavino-2026> a kg:DeliveryObservation ;
+    kg:deliveryCount 149 ;
+    kg:monthsCovered 7 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-san-gavino> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-san-gavino-2026-caesareandelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 52 ;
+    kg:deliveryMethod kg:caesareanDelivery ;
+    kg:monthsCovered 7 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-san-gavino> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-san-gavino-2026-otherdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 1 ;
+    kg:deliveryMethod kg:otherDelivery ;
+    kg:monthsCovered 7 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-san-gavino> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-san-gavino-2026-spontaneousdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 89 ;
+    kg:deliveryMethod kg:spontaneousDelivery ;
+    kg:monthsCovered 7 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-san-gavino> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-san-gavino-2026-vacuumdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 7 ;
+    kg:deliveryMethod kg:vacuumDelivery ;
+    kg:monthsCovered 7 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-san-gavino> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-sassari-cliniche-2026> a kg:DeliveryObservation ;
+    kg:deliveryCount 216 ;
+    kg:monthsCovered 2 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-sassari-cliniche> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-sassari-cliniche-2026-caesareandelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 95 ;
+    kg:deliveryMethod kg:caesareanDelivery ;
+    kg:monthsCovered 2 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-sassari-cliniche> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-sassari-cliniche-2026-otherdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 11 ;
+    kg:deliveryMethod kg:otherDelivery ;
+    kg:monthsCovered 2 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-sassari-cliniche> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-sassari-cliniche-2026-spontaneousdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 108 ;
+    kg:deliveryMethod kg:spontaneousDelivery ;
+    kg:monthsCovered 2 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-sassari-cliniche> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/delivery-observation/cedap-sassari-cliniche-2026-vacuumdelivery> a kg:DeliveryObservation ;
+    kg:deliveryCount 2 ;
+    kg:deliveryMethod kg:vacuumDelivery ;
+    kg:monthsCovered 2 ;
+    kg:observedUnit <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-sassari-cliniche> ;
+    kg:referenceYear "2026"^^xsd:gYear .
+
+<https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-alghero-civile> a kg:MaternityUnit ;
+    rdfs:label "Punto nascita, OSPEDALE CIVILE - ALGHERO"@it ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/hospital/alghero-civile> ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/alghero> .
+
+<https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-lanusei> a kg:MaternityUnit ;
+    rdfs:label "Punto nascita, P.O. NOSTRA SIGNORA DELLA MERCEDE - LANUSEI"@it ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/hospital/lanusei> ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/lanusei> .
+
+<https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-monserrato> a kg:MaternityUnit ;
+    rdfs:label "Punto nascita, AZIENDA OSPEDALIERO UNIVERSITARIA CAGLIARI - POLICLINICO MONSERRATO"@it ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/hospital/monserrato> ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/monserrato> .
+
+<https://w3id.org/kg-sardegna-health/data/hospital/alghero-civile> a kg:Hospital ;
+    dct:identifier "200002-00" ;
+    kg:facilityName "OSPEDALE CIVILE - ALGHERO"@it ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/alghero> .
+
+<https://w3id.org/kg-sardegna-health/data/hospital/brotzu> a kg:Hospital ;
+    dct:identifier "200904-01" ;
+    kg:facilityName "AZIENDA OSPEDALIERA G.BROTZU - P. O. SAN MICHELE"@it ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/cagliari> .
+
+<https://w3id.org/kg-sardegna-health/data/hospital/cagliari-ss-trinita> a kg:Hospital ;
+    dct:identifier "200031-00" ;
+    kg:facilityName "P.O. SS. TRINITA'"@it ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/cagliari> .
+
+<https://w3id.org/kg-sardegna-health/data/hospital/iglesias-cto> a kg:Hospital ;
+    dct:identifier "200030-00" ;
+    kg:facilityName "P.O. CTO - IGLESIAS"@it ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/iglesias> .
+
+<https://w3id.org/kg-sardegna-health/data/hospital/lanusei> a kg:Hospital ;
+    dct:identifier "200019-00" ;
+    kg:facilityName "P.O. NOSTRA SIGNORA DELLA MERCEDE - LANUSEI"@it ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/lanusei> .
+
+<https://w3id.org/kg-sardegna-health/data/hospital/monserrato> a kg:Hospital ;
+    dct:identifier "200906-02" ;
+    kg:facilityName "AZIENDA OSPEDALIERO UNIVERSITARIA CAGLIARI - POLICLINICO MONSERRATO"@it ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/monserrato> .
+
+<https://w3id.org/kg-sardegna-health/data/hospital/nuoro-san-francesco> a kg:Hospital ;
+    dct:identifier "200017-00" ;
+    kg:facilityName "P.O. SAN FRANCESCO - NUORO"@it ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/nuoro> .
+
+<https://w3id.org/kg-sardegna-health/data/hospital/olbia-giovanni-paolo-ii> a kg:Hospital ;
+    dct:identifier "200012-00" ;
+    kg:facilityName "P.O. GIOVANNI PAOLO II - OLBIA"@it ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/olbia> .
+
+<https://w3id.org/kg-sardegna-health/data/hospital/oristano-san-martino> a kg:Hospital ;
+    dct:identifier "200052-00" ;
+    kg:facilityName "P.O. SAN MARTINO - ORISTANO"@it ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/oristano> .
+
+<https://w3id.org/kg-sardegna-health/data/hospital/san-gavino> a kg:Hospital ;
+    dct:identifier "200034-00" ;
+    kg:facilityName "P.O. N.S. DI BONARIA - SAN GAVINO"@it ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/san-gavino-monreale> .
+
+<https://w3id.org/kg-sardegna-health/data/hospital/sassari-cliniche> a kg:Hospital ;
+    dct:identifier "200905-01" ;
+    kg:facilityName "AZIENDA OSPEDALIERO UNIVERSITARIA SASSARI - CLINICHE"@it ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/sassari> .
+
+<https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-iglesias-cto> a kg:MaternityUnit ;
+    rdfs:label "Punto nascita, P.O. CTO - IGLESIAS"@it ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/hospital/iglesias-cto> ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/iglesias> .
+
+<https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-brotzu> a kg:MaternityUnit ;
+    rdfs:label "Punto nascita, AZIENDA OSPEDALIERA G.BROTZU - P. O. SAN MICHELE"@it ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/hospital/brotzu> ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/cagliari> .
+
+<https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-cagliari-ss-trinita> a kg:MaternityUnit ;
+    rdfs:label "Punto nascita, P.O. SS. TRINITA'"@it ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/hospital/cagliari-ss-trinita> ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/cagliari> .
+
+<https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-olbia-giovanni-paolo-ii> a kg:MaternityUnit ;
+    rdfs:label "Punto nascita, P.O. GIOVANNI PAOLO II - OLBIA"@it ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/hospital/olbia-giovanni-paolo-ii> ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/olbia> .
+
+<https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-oristano-san-martino> a kg:MaternityUnit ;
+    rdfs:label "Punto nascita, P.O. SAN MARTINO - ORISTANO"@it ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/hospital/oristano-san-martino> ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/oristano> .
+
+<https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-san-gavino> a kg:MaternityUnit ;
+    rdfs:label "Punto nascita, P.O. N.S. DI BONARIA - SAN GAVINO"@it ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/hospital/san-gavino> ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/san-gavino-monreale> .
+
+<https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-sassari-cliniche> a kg:MaternityUnit ;
+    rdfs:label "Punto nascita, AZIENDA OSPEDALIERO UNIVERSITARIA SASSARI - CLINICHE"@it ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/hospital/sassari-cliniche> ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/sassari> .
+
+<https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-nuoro-san-francesco> a kg:MaternityUnit ;
+    rdfs:label "Punto nascita, P.O. SAN FRANCESCO - NUORO"@it ;
+    dct:isPartOf <https://w3id.org/kg-sardegna-health/data/hospital/nuoro-san-francesco> ;
+    kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/nuoro> .
+
