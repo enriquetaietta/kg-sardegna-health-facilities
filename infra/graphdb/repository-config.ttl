@@ -1,0 +1,15 @@
+# KG repository: RDFS inference (facilities carry only their specific type).
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix config:  <tag:rdf4j.org,2023:config/> .
+@prefix graphdb: <http://www.ontotext.com/config/graphdb#> .
+
+[] a config:Repository ;
+    config:rep.id "sardegna-kg" ;
+    rdfs:label "KG Sardinia health facilities" ;
+    config:rep.impl [
+        config:rep.type "graphdb:SailRepository" ;
+        config:sail.impl [
+            config:sail.type "graphdb:Sail" ;
+            graphdb:ruleset "rdfs-optimized"
+        ]
+    ] .

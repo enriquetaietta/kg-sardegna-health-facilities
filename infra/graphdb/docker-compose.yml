@@ -1,0 +1,8 @@
+# Local GraphDB, reachable from this machine only. Data live in ../graphdb-home (not in git).
+services:
+  graphdb:
+    image: ontotext/graphdb:12.0.0
+    ports:
+      - "127.0.0.1:7200:7200"
+    volumes:
+      - ../graphdb-home:/opt/graphdb/home

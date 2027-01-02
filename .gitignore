@@ -40,3 +40,6 @@ __pycache__/
 # appunti di processo (design e piani), solo locali
 docs/superpowers/
 .superpowers/
+
+# GraphDB licence: personal, never versioned
+*.license
