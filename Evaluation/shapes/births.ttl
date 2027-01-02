@@ -1,0 +1,64 @@
+# SHACL shapes: delivery observations and rules across several nodes. Run by src.scripts.validation.validate, which loads every file of this folder.
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix kg:   <https://w3id.org/kg-sardegna-health/ontology#> .
+@prefix clv:  <https://w3id.org/italia/onto/CLV/> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex:   <https://w3id.org/kg-sardegna-health/shapes#> .
+
+# prefixes used by the queries inside sh:sparql
+ex: sh:declare
+    [ sh:prefix "kg" ; sh:namespace "https://w3id.org/kg-sardegna-health/ontology#"^^xsd:anyURI ] ,
+    [ sh:prefix "clv" ; sh:namespace "https://w3id.org/italia/onto/CLV/"^^xsd:anyURI ] .
+
+ex:DeliveryObservationShape a sh:NodeShape ;
+    sh:targetClass kg:DeliveryObservation ;
+    sh:property [ sh:path kg:observedUnit ; sh:minCount 1 ; sh:maxCount 1 ; sh:class kg:MaternityUnit ;
+        sh:message "An observation is about exactly one maternity unit."@en ] ;
+    sh:property [ sh:path kg:referenceYear ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:gYear ;
+        sh:message "Reference year: exactly one, of type xsd:gYear."@en ] ;
+    sh:property [ sh:path kg:deliveryCount ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ;
+        sh:message "Number of deliveries: a non-negative integer."@en ] ;
+    sh:property [ sh:path kg:monthsCovered ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ; sh:maxInclusive 12 ;
+        sh:message "Months covered: an integer between 1 and 12."@en ] ;
+    sh:property [ sh:path kg:deliveryMethod ; sh:maxCount 1 ; sh:class kg:DeliveryMethod ;
+        sh:message "At most one delivery method, from the vocabulary."@en ] .
+
+# rules across several nodes
+ex:ObservationConsistencyShape a sh:NodeShape ;
+    sh:targetClass kg:DeliveryObservation ;
+    sh:sparql [ sh:prefixes ex: ;
+        sh:message "More than one observation for the same unit, year and method."@en ;
+        sh:select """
+            SELECT DISTINCT $this WHERE {
+              $this kg:observedUnit ?u ; kg:referenceYear ?y .
+              ?other kg:observedUnit ?u ; kg:referenceYear ?y .
+              FILTER (?other != $this)
+              OPTIONAL { $this kg:deliveryMethod ?m }
+              OPTIONAL { ?other kg:deliveryMethod ?om }
+              FILTER ((!BOUND(?m) && !BOUND(?om)) || ?m = ?om)
+            }""" ] ;
+    sh:sparql [ sh:prefixes ex: ;
+        sh:message "The sum by method differs from the total."@en ;
+        sh:select """
+            SELECT $this WHERE {
+              { SELECT $this (SUM(?n) AS ?parts) WHERE {
+                  $this kg:observedUnit ?u ; kg:referenceYear ?y .
+                  ?m kg:observedUnit ?u ; kg:referenceYear ?y ; kg:deliveryMethod ?method ; kg:deliveryCount ?n .
+                } GROUP BY $this }
+              $this kg:deliveryCount ?total .
+              FILTER NOT EXISTS { $this kg:deliveryMethod ?any }
+              FILTER (?parts != ?total)
+            }""" ] ;
+    sh:sparql [ sh:prefixes ex: ;
+        sh:message "Count by method without the total for the same unit and year."@en ;
+        sh:select """
+            SELECT $this WHERE {
+              $this kg:observedUnit ?u ; kg:referenceYear ?y ; kg:deliveryMethod ?m .
+              FILTER NOT EXISTS {
+                ?total kg:observedUnit ?u ; kg:referenceYear ?y .
+                FILTER NOT EXISTS { ?total kg:deliveryMethod ?any }
+              }
+            }""" ] .

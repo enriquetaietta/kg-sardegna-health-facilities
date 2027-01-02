@@ -43,6 +43,13 @@ class ShapesTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp, self.assertRaisesRegex(SystemExit, "build_rdf"):
             validate.data_graph(Path(tmp))
 
+    def test_every_shapes_file_in_the_folder_is_used(self):
+        self.assertEqual([p.name for p in validate.shape_files()], ["births.ttl", "facilities.ttl", "territory.ttl"])
+
+    def test_a_folder_without_shapes_is_an_error_not_a_success(self):
+        with tempfile.TemporaryDirectory() as tmp, self.assertRaisesRegex(SystemExit, "no shapes"):
+            validate.shape_files(Path(tmp))
+
     def test_generated_graph_conforms(self):
         self.assertEqual(validate.violations(self.graph), [])
 

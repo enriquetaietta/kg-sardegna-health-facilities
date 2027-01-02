@@ -1,6 +1,6 @@
 # Knowledge Definition: first round (deliveries and territories)
 
-Ontology: `kg-sardegna-health.ttl`. SHACL shapes: `Evaluation/shapes.ttl`. Checks: `python -m unittest tests.test_ontology`.
+Ontology: `kg-sardegna-health.ttl`. SHACL shapes: `Evaluation/shapes/`. Checks: `python -m unittest tests.test_ontology`.
 
 ## Etypes
 

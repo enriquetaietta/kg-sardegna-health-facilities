@@ -1,0 +1,48 @@
+# SHACL shapes: municipalities, provinces, metropolitan cities, region. Run by src.scripts.validation.validate, which loads every file of this folder.
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix kg:   <https://w3id.org/kg-sardegna-health/ontology#> .
+@prefix clv:  <https://w3id.org/italia/onto/CLV/> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex:   <https://w3id.org/kg-sardegna-health/shapes#> .
+
+ex:MunicipalityShape a sh:NodeShape ;
+    sh:targetClass clv:City ;
+    sh:property [ sh:path kg:municipalityCode ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:pattern "^[0-9]{6}$" ;
+        sh:message "Municipality code: exactly one, six digits."@en ] ;
+    sh:property [ sh:path kg:municipalityName ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype rdf:langString ;
+        sh:message "Municipality name: exactly one, with a language tag."@en ] ;
+    sh:property [ sh:path kg:isCoastal ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:boolean ;
+        sh:message "Coastal municipality: true or false."@en ] ;
+    sh:property [ sh:path dct:isPartOf ; sh:minCount 1 ; sh:maxCount 1 ; sh:class clv:Province ;
+        sh:message "A municipality is part of exactly one province or metropolitan city."@en ] .
+
+ex:ProvinceShape a sh:NodeShape ;
+    sh:targetClass clv:Province ;
+    sh:property [ sh:path kg:provinceCode ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:pattern "^[0-9]{3}$" ;
+        sh:message "Province code: exactly one, three digits."@en ] ;
+    sh:property [ sh:path kg:provinceName ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype rdf:langString ;
+        sh:message "Province name: exactly one, with a language tag."@en ] ;
+    sh:property [ sh:path kg:provinceType ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "1" "3" ) ;
+        sh:message "Province type: 1 (province) or 3 (metropolitan city)."@en ] ;
+    sh:property [ sh:path dct:isPartOf ; sh:minCount 1 ; sh:maxCount 1 ; sh:class clv:Region ;
+        sh:message "A province is part of exactly one region."@en ] ;
+    sh:or (
+        [ sh:class clv:MetropolitanCity ]
+        [ sh:property [ sh:path kg:provinceType ; sh:hasValue "1" ] ]
+    ) ;
+    sh:message "Type 3 requires the metropolitan city class."@en .
+
+ex:MetropolitanCityShape a sh:NodeShape ;
+    sh:targetClass clv:MetropolitanCity ;
+    sh:property [ sh:path kg:provinceType ; sh:hasValue "3" ;
+        sh:message "A metropolitan city has type 3."@en ] .
+
+ex:RegionShape a sh:NodeShape ;
+    sh:targetClass clv:Region ;
+    sh:property [ sh:path kg:regionCode ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:pattern "^[0-9]{2}$" ;
+        sh:message "Region code: exactly one, two digits."@en ] ;
+    sh:property [ sh:path kg:regionName ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype rdf:langString ;
+        sh:message "Region name: exactly one, with a language tag."@en ] .

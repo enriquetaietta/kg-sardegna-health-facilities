@@ -12,7 +12,7 @@ from pyshacl import validate as shacl_validate
 from src.scripts.common.raw_writer import REPO_ROOT
 
 RDF_FOLDER = REPO_ROOT / "data/rdf"
-SHAPES = REPO_ROOT / "Evaluation/shapes.ttl"
+SHAPES_FOLDER = REPO_ROOT / "Evaluation/shapes"
 ONTOLOGY = REPO_ROOT / "Phase 3 - Knowledge Definition/kg-sardegna-health.ttl"
 
 
@@ -36,13 +36,25 @@ def data_graph(folder: Path = RDF_FOLDER) -> Graph:
     return graph
 
 
+def shape_files(folder: Path = SHAPES_FOLDER) -> list[Path]:
+    """One file per domain; every Turtle file of the folder is applied (D-59)."""
+    files = sorted(folder.glob("*.ttl"))
+    if not files:
+        # without rules every graph would conform
+        raise SystemExit(f"no shapes files in {folder}")
+    return files
+
+
 def violations(graph: Graph) -> list[tuple]:
     """(node, message) pairs. The ontology is needed for subclasses and delivery methods.
 
     No RDFS inference: it would infer types from domain and range, hiding wrong links.
     """
     # explicit union: with ont_graph pyshacl does not bring the delivery method concepts into the graph
-    _, report, _ = shacl_validate(graph + Graph().parse(ONTOLOGY), shacl_graph=Graph().parse(SHAPES),
+    shapes = Graph()
+    for path in shape_files():
+        shapes.parse(path)
+    _, report, _ = shacl_validate(graph + Graph().parse(ONTOLOGY), shacl_graph=shapes,
                                   inference="none", advanced=True)
     return sorted((report.value(r, SH.focusNode), str(report.value(r, SH.resultMessage)))
                   for r in report.subjects(SH.focusNode, None))
