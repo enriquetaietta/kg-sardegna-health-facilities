@@ -1,3 +1,4 @@
 requests>=2.31
 rdflib
 morph-kgc==2.11.0
+pyshacl==0.40.2
