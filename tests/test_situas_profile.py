@@ -17,6 +17,7 @@ class DescribeTest(unittest.TestCase):
         self.write("2026", "pfun-61", [{"PRO_COM_T": "112001", "COMUNE": "Uno"}])
         self.write("2026", "pfun-129", [{"PRO_COM_T": "090001", "PRO_COM_T_REL": "112001"}])
         self.write("2026", "pfun-73", [{"PRO_COM_T": "112001"}])
+        self.write("2026", "pfun-74", [{"PRO_COM_T": "112001"}])
         describe.run(self.root)
 
     def write(self, anno, pfun, rows):
@@ -39,14 +40,16 @@ class DescribeTest(unittest.TestCase):
         self.assertIn("| `COMUNE` | Etichetta COMUNE | 1/1 | 1 |", self.profile())
 
     def test_only_project_selection_is_described(self):
-        self.assertNotIn("pfun-73", self.profile() + self.dcat())
+        self.assertIn("pfun-73", self.profile())
+        self.assertIn("pfun-73", self.dcat())
+        self.assertNotIn("pfun-74", self.profile() + self.dcat())
 
     def test_dcat_declares_licence_not_found_and_one_distribution_per_file(self):
         self.assertNotIn("dct:license", self.dcat())
         self.assertNotIn("CC BY", self.dcat() + self.profile())
         self.assertIn('dct:rights "Licenza non trovata', self.dcat())
         self.assertIn("Licenza: non trovata", self.profile())
-        self.assertEqual(self.dcat().count("a dcat:Distribution"), 3)
+        self.assertEqual(self.dcat().count("a dcat:Distribution"), 4)
         self.assertIn('"abc2025"', self.dcat())
 
     def test_output_is_reproducible(self):

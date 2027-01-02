@@ -13,14 +13,18 @@ from pathlib import Path
 from src.scripts.common.raw_writer import REPO_ROOT
 from src.scripts.istat.situas.download import LICENSE, PFUN_ANAGRAFICA, PFUN_VARIAZIONI
 
+PFUN_DESCRIBED = PFUN_ANAGRAFICA + [73] + PFUN_VARIAZIONI  # 73 feeds the graph (coastal municipalities)
 SOURCE_PAGE = "https://situas.istat.it/"
 LICENSE_NOTE = f"Licenza {LICENSE}: nessun riferimento diretto a SITUAS o alla sua API."
 TITLES = {61: "Comuni: codici e denominazioni (SITUAS pfun-61)",
+          73: "Comuni: caratteristiche del territorio (SITUAS pfun-73)",
           129: "Variazioni amministrative dei comuni dal 1991 (SITUAS pfun-129)"}
 NOTES = {
     61: ["Una riga per comune; chiave `PRO_COM_T`, controllo `COD_CATASTO`.",
          "Il KG usa i comuni 2026; le annate precedenti servono alla riconduzione dei codici (D-28).",
          "Nessuna coordinata né confine: non basta per le distanze tra comuni."],
+    73: ["Una riga per comune; chiave `PRO_COM_T`.",
+         "Il KG usa solo il comune litoraneo (`COM_LIT`)."],
     129: ["Una riga per evento; la riconduzione segue `PRO_COM_T` → `PRO_COM_T_REL` in ordine di data.",
           "Estratto Sardegna filtrato per sigla delle province (il dataset non ha `COD_REG`).",
           "Non entra nel grafo (D-28)."],
@@ -44,7 +48,7 @@ def _cell(value) -> str:
 def profile(root: Path) -> str:
     out = ["# Profilo SITUAS", "", "<!-- generato da src.scripts.istat.situas.describe: non modificare a mano -->",
            "", CONTEXT, "", f"Licenza: {LICENSE} (nessun riferimento diretto a SITUAS o alla sua API)."]
-    for pfun in PFUN_ANAGRAFICA + PFUN_VARIAZIONI:
+    for pfun in PFUN_DESCRIBED:
         files = _files(root, pfun)
         if not files:
             continue
@@ -76,7 +80,7 @@ def dcat(root: Path) -> str:
            "@prefix prov: <http://www.w3.org/ns/prov#> .",
            "@prefix spdx: <http://spdx.org/rdf/terms#> .",
            "@prefix xsd: <http://www.w3.org/2001/XMLSchema#> ."]
-    for pfun in PFUN_ANAGRAFICA + PFUN_VARIAZIONI:
+    for pfun in PFUN_DESCRIBED:
         files = _files(root, pfun)
         if not files:
             continue

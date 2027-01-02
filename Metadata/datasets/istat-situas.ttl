@@ -117,6 +117,22 @@
       prov:generatedAtTime "2026-11-29T16:15:56+00:00"^^xsd:dateTime ;
       spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "fd5e6c49f3b4ebbcf1e4fde08b2fe4121c459f4b4286a2227c800365d7d777ce" ] ] .
 
+<urn:kg-sardegna:dataset:istat-situas-pfun-73> a dcat:Dataset ;
+  dct:title "Comuni: caratteristiche del territorio (SITUAS pfun-73)"@it ;
+  dct:description "Una riga per comune; chiave PRO_COM_T. Il KG usa solo il comune litoraneo (COM_LIT)."@it ;
+  dct:publisher <https://www.istat.it/> ;
+  dcat:landingPage <https://situas.istat.it/> ;
+  dct:rights "Licenza non trovata: nessun riferimento diretto a SITUAS o alla sua API."@it ;
+  dct:spatial "Sardegna"@it ;
+  dcat:keyword "comuni"@it, "Sardegna"@it, "codici ISTAT"@it ;
+  dcat:distribution
+    [ a dcat:Distribution ;
+      dct:title "2026/pfun-73.reg20.json" ;
+      dcat:accessURL <https://situas-servizi.istat.it/publish/reportspooljson?pfun=73&pdata=01/01/2026> ;
+      dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> ;
+      prov:generatedAtTime "2026-11-29T16:16:00+00:00"^^xsd:dateTime ;
+      spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "0dd581ad2f0a1c66404a5758e0f5c4ec06dff8858ddd3dd48daddb1c7b0bd0de" ] ] .
+
 <urn:kg-sardegna:dataset:istat-situas-pfun-129> a dcat:Dataset ;
   dct:title "Variazioni amministrative dei comuni dal 1991 (SITUAS pfun-129)"@it ;
   dct:description "Una riga per evento; la riconduzione segue PRO_COM_T → PRO_COM_T_REL in ordine di data. Estratto Sardegna filtrato per sigla delle province (il dataset non ha COD_REG). Non entra nel grafo (D-28)."@it ;
