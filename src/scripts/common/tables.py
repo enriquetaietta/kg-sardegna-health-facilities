@@ -1,6 +1,7 @@
 """Helpers shared by the transformation steps: dictionary check, identifiers, output tables and logs."""
 
 import csv
+import json
 import re
 import unicodedata
 from functools import cache
@@ -9,6 +10,9 @@ from pathlib import Path
 from src.scripts.common.raw_writer import REPO_ROOT
 
 DERIVED = REPO_ROOT / "data/derived"
+RAW = REPO_ROOT / "data/raw"
+# in the output folder: for each table, the raw files (paths relative to data/raw/) it comes from (D-60)
+SOURCES_FILE = "sources.json"
 
 
 @cache
@@ -34,13 +38,31 @@ def read(path: Path) -> list[dict]:
         return list(csv.DictReader(f))
 
 
-def write(out: Path, tables: dict[str, list[dict]]) -> None:
+def _all_sources(folder: Path) -> dict[str, list[str]]:
+    path = folder / SOURCES_FILE
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
+def sources_of(folder: Path, table: str) -> list[str]:
+    """Raw files behind a table of `folder`."""
+    recorded = _all_sources(folder)
+    if table not in recorded:
+        raise SystemExit(f"no sources recorded for table {table!r}: run its transformation step")
+    return recorded[table]
+
+
+def write(out: Path, tables: dict[str, list[dict]], sources: set[str]) -> None:
+    """Writes the tables and records which raw files they come from: `sources` is required on purpose."""
     out.mkdir(parents=True, exist_ok=True)
+    recorded = _all_sources(out)
     for name, rows in tables.items():
         with open(out / f"{name}.csv", "w", encoding="utf-8", newline="") as f:
             writer = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
             writer.writeheader()
             writer.writerows(rows)
+        recorded[name] = sorted(sources)
+    text = json.dumps(recorded, indent=2, sort_keys=True) + "\n"
+    (out / SOURCES_FILE).write_text(text, encoding="utf-8")
 
 
 def write_log(path: Path, title: str, module: str, tables: dict[str, list[dict]], rules: list[tuple] = ()) -> None:

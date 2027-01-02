@@ -14,15 +14,18 @@ from src.scripts.common.raw_writer import REPO_ROOT
 RAW = REPO_ROOT / "data/raw/istat/situas/2026"
 
 
-def _read(pfun: str) -> list[dict]:
-    rows = json.loads((RAW / f"{pfun}.reg20.json").read_text(encoding="utf-8"))
+def _read(pfun: str, read_files: set[str]) -> list[dict]:
+    path = RAW / f"{pfun}.reg20.json"
+    read_files.add(path.relative_to(tables.RAW).as_posix())
+    rows = json.loads(path.read_text(encoding="utf-8"))
     tables.check_columns(f"situas/{pfun}", rows[0])
     return rows
 
 
-def territories() -> dict[str, list[dict]]:
-    base = _read("pfun-61")
-    coastal = {r["PRO_COM_T"]: r["COM_LIT"] for r in _read("pfun-73")}
+def territories(read_files: set[str]) -> dict[str, list[dict]]:
+    """The three tables; the raw files read are added to `read_files`."""
+    base = _read("pfun-61", read_files)
+    coastal = {r["PRO_COM_T"]: r["COM_LIT"] for r in _read("pfun-73", read_files)}
     regions, provinces, municipalities = {}, {}, []
     for r in base:
         region, province = tables.slug(r["DEN_REG"]), tables.slug(r["DEN_UTS"])
@@ -43,8 +46,9 @@ def territories() -> dict[str, list[dict]]:
 
 
 def run(out: Path = tables.DERIVED) -> None:
-    result = territories()
-    tables.write(out, result)
+    read_files: set[str] = set()
+    result = territories(read_files)
+    tables.write(out, result, read_files)
     tables.write_log(out / "territories_log.md", "Territories log", "src.scripts.istat.situas.transform", result)
 
 

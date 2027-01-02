@@ -5,10 +5,10 @@ import unittest
 from pathlib import Path
 
 from rdflib import BNode, Graph, Literal, Namespace
-from rdflib.namespace import DCTERMS, OWL, RDF, RDFS
+from rdflib.namespace import DCTERMS, OWL, PROV, RDF, RDFS, XSD
 
 from src.scripts.common.raw_writer import REPO_ROOT
-from src.scripts.mapping import build_rdf
+from src.scripts.mapping import build_rdf, provenance
 
 KG = Namespace("https://w3id.org/kg-sardegna-health/ontology#")
 CLV = Namespace("https://w3id.org/italia/onto/CLV/")
@@ -71,6 +71,46 @@ class MappingTest(unittest.TestCase):
 
     def test_no_blank_nodes(self):
         self.assertFalse([t for t in self.g if any(isinstance(x, BNode) for x in t)])
+
+    def sources_of(self, name, graph):
+        iri = provenance.GRAPH_BASE + name
+        return {str(s).split("/data/source/")[1]: s
+                for s in graph.objects(Namespace(iri)[""], PROV.wasDerivedFrom)}
+
+    def test_each_graph_says_where_it_comes_from(self):
+        situas = "istat/situas/2026/pfun-{}.reg20.json"
+        cedap = "sardegnasalute/opendata/volume-di-parti-per-{0}/CEDAP_Volume_Parti_Per_{1}.csv"
+        expected = {"territory": {situas.format(61), situas.format(73)},
+                    "births": {situas.format(61), situas.format(73), cedap.format("punto-nascita", "Punto_Nascita"),
+                               cedap.format("modalita-e-per-punto-nascita", "Punto_Nascita_E_Modalita")}}
+        for name, graph in (("territory", self.territory), ("births", self.births)):
+            sources = self.sources_of(name, graph)
+            self.assertEqual(set(sources), expected[name], name)
+            for source in sources.values():
+                self.assertTrue(str(graph.value(source, PROV.hadPrimarySource)).startswith("https://"))
+                self.assertEqual(graph.value(source, PROV.generatedAtTime).datatype, XSD.dateTime)
+
+    def test_rights_appear_only_where_the_source_declares_them(self):
+        declared = {name for name, s in self.sources_of("births", self.births).items()
+                    if self.births.value(s, DCTERMS.rights)}
+        self.assertEqual({n.split("/")[0] for n in declared}, {"sardegnasalute"})
+        self.assertEqual(len(declared), 2)
+
+    def header_of(self, table):
+        with tempfile.TemporaryDirectory() as tmp:
+            rules = Path(tmp, "new.rml.ttl")
+            rules.write_text("<urn:m> <http://semweb.mmlab.be/ns/rml#logicalSource> [ "
+                             f'<http://semweb.mmlab.be/ns/rml#source> "data/derived/{table}.csv" ] .', encoding="utf-8")
+            return provenance.header(rules)
+
+    def test_a_new_graph_gets_its_sources_without_any_list_to_update(self):
+        graph = self.header_of("municipalities")
+        sources = set(graph.objects(Namespace(provenance.GRAPH_BASE + "new")[""], PROV.wasDerivedFrom))
+        self.assertEqual(len(sources), 2)
+
+    def test_a_table_without_recorded_sources_is_an_error(self):
+        with self.assertRaisesRegex(SystemExit, "no sources recorded"):
+            self.header_of("unknown")
 
     def test_output_is_reproducible(self):
         before = {p.name: p.read_text(encoding="utf-8") for p in self.out.iterdir()}

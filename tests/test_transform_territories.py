@@ -23,7 +23,8 @@ class TerritoriesTest(unittest.TestCase):
 
     def test_it_writes_only_territory_outputs(self):
         self.assertEqual(sorted(p.name for p in self.out.iterdir()),
-                         ["municipalities.csv", "provinces.csv", "regions.csv", "territories_log.md"])
+                         ["municipalities.csv", "provinces.csv", "regions.csv", "sources.json",
+                          "territories_log.md"])
 
     def test_territories(self):
         municipalities = self.table("municipalities")
@@ -32,6 +33,11 @@ class TerritoriesTest(unittest.TestCase):
         self.assertEqual(sum(r["isCoastal"] == "true" for r in municipalities), 71)
         self.assertEqual(sorted(r["provinceType"] for r in self.table("provinces")), ["1"] * 6 + ["3"] * 2)
         self.assertEqual(len(self.table("regions")), 1)
+
+    def test_each_table_records_the_raw_files_it_was_read_from(self):
+        expected = ["istat/situas/2026/pfun-61.reg20.json", "istat/situas/2026/pfun-73.reg20.json"]
+        for name in ("municipalities", "provinces", "regions"):
+            self.assertEqual(tables.sources_of(self.out, name), expected, name)
 
     def test_column_missing_from_the_dictionary_stops_the_step(self):
         with self.assertRaises(ValueError):

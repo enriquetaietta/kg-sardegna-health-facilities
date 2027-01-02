@@ -52,9 +52,16 @@ The raw files needed by the current graph are versioned, so you can start from s
 | | `python -m src.scripts.sardegnasalute.describe` | same, for Sardegna Salute | `data/profile/sardegnasalute.md`, `Metadata/datasets/sardegnasalute.ttl` |
 | 2. Transform territories | `python -m src.scripts.istat.situas.transform` | municipalities, provinces, region | `data/derived/{municipalities,provinces,regions}.csv`, `territories_log.md` |
 | 3. Transform births | `python -m src.scripts.sardegnasalute.transform` | hospitals, maternity units, 2026 deliveries (needs step 2) | `data/derived/{hospitals,maternity_units,delivery_observations}.csv`, `births_log.md` |
-| 4. Build graphs | `python -m src.scripts.mapping.build_rdf` | applies the RML rules of `mapping/rml/` | `data/rdf/territory.ttl`, `data/rdf/births.ttl` |
+| 4. Build graphs | `python -m src.scripts.mapping.build_rdf` | applies the RML rules of `mapping/rml/` and adds the PROV-O source header of each graph | `data/rdf/territory.ttl`, `data/rdf/births.ttl` |
 | 5. Validate | `python -m src.scripts.validation.validate` | checks the graphs against the SHACL shapes | terminal, see below |
 | 6. Load | `python -m src.scripts.graphdb.load` | validates, then replaces one named graph per file | GraphDB, see below |
+
+**Adding a graph or a dataset.** Nothing to register: validation and the GraphDB load read every file of
+`data/rdf/`, and the PROV-O header is derived from the rules file (the tables it maps) and from
+`data/derived/sources.json` (the raw files each transformation read). A transformation step only has to collect the
+raw files it reads and pass them to `tables.write`, and inherit the sources of any derived table it reads. Sources
+are recorded per step, so a graph may list a file of which it uses no column. SHACL shapes for new classes
+(`Evaluation/shapes/`) and expected counts (`tests/test_mapping.py`) are still written by hand.
 
 Downloads skip files already present; use `--force` to download again and `--help` for the other options.
 Transformation and build steps overwrite their outputs, and the same input gives the same files.

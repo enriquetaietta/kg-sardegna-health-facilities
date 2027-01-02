@@ -1,6 +1,7 @@
 @prefix clv: <https://w3id.org/italia/onto/CLV/> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix kg: <https://w3id.org/kg-sardegna-health/ontology#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://w3id.org/kg-sardegna-health/data/municipality/abbasanta> a clv:City ;
@@ -2264,6 +2265,18 @@
     kg:isCoastal false ;
     kg:municipalityCode "115087" ;
     kg:municipalityName "Zerfaliu"@it .
+
+<https://w3id.org/kg-sardegna-health/graph/territory> a prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/kg-sardegna-health/data/source/istat/situas/2026/pfun-61.reg20.json>,
+        <https://w3id.org/kg-sardegna-health/data/source/istat/situas/2026/pfun-73.reg20.json> .
+
+<https://w3id.org/kg-sardegna-health/data/source/istat/situas/2026/pfun-61.reg20.json> a prov:Entity ;
+    prov:generatedAtTime "2026-11-29T16:15:56+00:00"^^xsd:dateTime ;
+    prov:hadPrimarySource <https://situas-servizi.istat.it/publish/reportspooljson?pfun=61&pdata=01/01/2026> .
+
+<https://w3id.org/kg-sardegna-health/data/source/istat/situas/2026/pfun-73.reg20.json> a prov:Entity ;
+    prov:generatedAtTime "2026-11-29T16:16:00+00:00"^^xsd:dateTime ;
+    prov:hadPrimarySource <https://situas-servizi.istat.it/publish/reportspooljson?pfun=73&pdata=01/01/2026> .
 
 <https://w3id.org/kg-sardegna-health/data/region/sardegna> a clv:Region ;
     kg:regionCode "20" ;

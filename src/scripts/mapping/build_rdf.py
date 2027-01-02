@@ -8,6 +8,8 @@ Morph-KGC is the engine that applies them. Each rules file produces one Turtle f
     mapping/rml/territory.rml.ttl  ->  data/rdf/territory.ttl
     mapping/rml/births.rml.ttl     ->  data/rdf/births.ttl
 
+Each file also says which raw files it comes from (PROV-O, src.scripts.mapping.provenance).
+
 The transformation steps must run first (src.scripts.istat.situas.transform, then
 src.scripts.sardegnasalute.transform).
 """
@@ -19,6 +21,7 @@ import morph_kgc
 from rdflib import Graph
 
 from src.scripts.common.raw_writer import REPO_ROOT
+from src.scripts.mapping import provenance
 
 RULES_FOLDER = REPO_ROOT / "mapping/rml"
 OUTPUT_FOLDER = REPO_ROOT / "data/rdf"
@@ -28,6 +31,7 @@ PREFIXES = {
     "kg": "https://w3id.org/kg-sardegna-health/ontology#",
     "clv": "https://w3id.org/italia/onto/CLV/",
     "dct": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
 }
 
 
@@ -66,6 +70,7 @@ def run(output_folder: Path = OUTPUT_FOLDER) -> None:
     for rules_file in sorted(RULES_FOLDER.glob("*.rml.ttl")):
         name = rules_file.name.removesuffix(".rml.ttl")  # "births.rml.ttl" -> "births"
         graph = apply_rules(rules_file)
+        graph += provenance.header(rules_file)
         save_as_turtle(graph, output_folder / f"{name}.ttl")
 
 

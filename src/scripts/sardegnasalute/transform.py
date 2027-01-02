@@ -30,8 +30,10 @@ ONTOLOGY = REPO_ROOT / "Phase 3 - Knowledge Definition/kg-sardegna-health.ttl"
 NOT_SPECIFIED = "deliveryMethodNotSpecified"
 
 
-def _read(dataset: str) -> list[dict]:
-    _, rows = _read_csv(OPENDATA / dataset / FILES[dataset])
+def _read(dataset: str, read_files: set[str]) -> list[dict]:
+    path = OPENDATA / dataset / FILES[dataset]
+    read_files.add(path.relative_to(tables.RAW).as_posix())
+    _, rows = _read_csv(path)
     tables.check_columns(f"sardegnasalute/{dataset}", rows[0])
     return [dict(zip(rows[0], (v.strip() for v in r))) for r in rows[1:]]
 
@@ -103,11 +105,13 @@ def run(out: Path = tables.DERIVED) -> None:
     municipalities = out / "municipalities.csv"
     if not municipalities.exists():
         raise SystemExit(f"{municipalities} missing: run python -m src.scripts.istat.situas.transform first")
-    volume, by_method = _read(VOLUME), _read(METHOD)
+    # this step also reads a derived table, so it inherits the sources of that table
+    read_files = set(tables.sources_of(out, "municipalities"))
+    volume, by_method = _read(VOLUME, read_files), _read(METHOD, read_files)
     rules: list[tuple] = []
     result = facilities({r["PUNTO DI NASCITA"] for r in volume}, tables.read(municipalities))
     result["delivery_observations"] = observations(volume, by_method, rules)
-    tables.write(out, result)
+    tables.write(out, result, read_files)
     rules.append(("birth_points.csv", "TEMPORARY: hospitals derived from birth point names, to be replaced by the "
                   "Ministry of Health registry (D-56)", len(result["hospitals"]), len(result["hospitals"])))
     tables.write_log(out / "births_log.md", "Births log", "src.scripts.sardegnasalute.transform", result, rules)

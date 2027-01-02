@@ -1,0 +1,32 @@
+{
+  "delivery_observations": [
+    "istat/situas/2026/pfun-61.reg20.json",
+    "istat/situas/2026/pfun-73.reg20.json",
+    "sardegnasalute/opendata/volume-di-parti-per-modalita-e-per-punto-nascita/CEDAP_Volume_Parti_Per_Punto_Nascita_E_Modalita.csv",
+    "sardegnasalute/opendata/volume-di-parti-per-punto-nascita/CEDAP_Volume_Parti_Per_Punto_Nascita.csv"
+  ],
+  "hospitals": [
+    "istat/situas/2026/pfun-61.reg20.json",
+    "istat/situas/2026/pfun-73.reg20.json",
+    "sardegnasalute/opendata/volume-di-parti-per-modalita-e-per-punto-nascita/CEDAP_Volume_Parti_Per_Punto_Nascita_E_Modalita.csv",
+    "sardegnasalute/opendata/volume-di-parti-per-punto-nascita/CEDAP_Volume_Parti_Per_Punto_Nascita.csv"
+  ],
+  "maternity_units": [
+    "istat/situas/2026/pfun-61.reg20.json",
+    "istat/situas/2026/pfun-73.reg20.json",
+    "sardegnasalute/opendata/volume-di-parti-per-modalita-e-per-punto-nascita/CEDAP_Volume_Parti_Per_Punto_Nascita_E_Modalita.csv",
+    "sardegnasalute/opendata/volume-di-parti-per-punto-nascita/CEDAP_Volume_Parti_Per_Punto_Nascita.csv"
+  ],
+  "municipalities": [
+    "istat/situas/2026/pfun-61.reg20.json",
+    "istat/situas/2026/pfun-73.reg20.json"
+  ],
+  "provinces": [
+    "istat/situas/2026/pfun-61.reg20.json",
+    "istat/situas/2026/pfun-73.reg20.json"
+  ],
+  "regions": [
+    "istat/situas/2026/pfun-61.reg20.json",
+    "istat/situas/2026/pfun-73.reg20.json"
+  ]
+}

@@ -6,12 +6,12 @@
 import requests
 
 from src.scripts.common.raw_writer import REPO_ROOT
+from src.scripts.mapping.provenance import GRAPH_BASE
 from src.scripts.validation import validate
 
 SERVER = "http://localhost:7200"
 REPOSITORY = f"{SERVER}/repositories/sardegna-kg"
 CONFIG = REPO_ROOT / "infra/graphdb/repository-config.ttl"
-GRAPH_BASE = "https://w3id.org/kg-sardegna-health/graph/"
 # one named graph per file, named after it: the ontology, then every file in data/rdf/ (D-58)
 GRAPHS = {"ontology": validate.ONTOLOGY} | {path.stem: path for path in validate.data_files()}
 

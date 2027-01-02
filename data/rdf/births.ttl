@@ -1,5 +1,6 @@
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix kg: <https://w3id.org/kg-sardegna-health/ontology#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -290,6 +291,12 @@
     dct:isPartOf <https://w3id.org/kg-sardegna-health/data/hospital/monserrato> ;
     kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/monserrato> .
 
+<https://w3id.org/kg-sardegna-health/graph/births> a prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/kg-sardegna-health/data/source/istat/situas/2026/pfun-61.reg20.json>,
+        <https://w3id.org/kg-sardegna-health/data/source/istat/situas/2026/pfun-73.reg20.json>,
+        <https://w3id.org/kg-sardegna-health/data/source/sardegnasalute/opendata/volume-di-parti-per-modalita-e-per-punto-nascita/CEDAP_Volume_Parti_Per_Punto_Nascita_E_Modalita.csv>,
+        <https://w3id.org/kg-sardegna-health/data/source/sardegnasalute/opendata/volume-di-parti-per-punto-nascita/CEDAP_Volume_Parti_Per_Punto_Nascita.csv> .
+
 <https://w3id.org/kg-sardegna-health/data/hospital/alghero-civile> a kg:Hospital ;
     dct:identifier "200002-00" ;
     kg:facilityName "OSPEDALE CIVILE - ALGHERO"@it ;
@@ -344,6 +351,24 @@
     dct:identifier "200905-01" ;
     kg:facilityName "AZIENDA OSPEDALIERO UNIVERSITARIA SASSARI - CLINICHE"@it ;
     kg:locatedIn <https://w3id.org/kg-sardegna-health/data/municipality/sassari> .
+
+<https://w3id.org/kg-sardegna-health/data/source/istat/situas/2026/pfun-61.reg20.json> a prov:Entity ;
+    prov:generatedAtTime "2026-11-29T16:15:56+00:00"^^xsd:dateTime ;
+    prov:hadPrimarySource <https://situas-servizi.istat.it/publish/reportspooljson?pfun=61&pdata=01/01/2026> .
+
+<https://w3id.org/kg-sardegna-health/data/source/istat/situas/2026/pfun-73.reg20.json> a prov:Entity ;
+    prov:generatedAtTime "2026-11-29T16:16:00+00:00"^^xsd:dateTime ;
+    prov:hadPrimarySource <https://situas-servizi.istat.it/publish/reportspooljson?pfun=73&pdata=01/01/2026> .
+
+<https://w3id.org/kg-sardegna-health/data/source/sardegnasalute/opendata/volume-di-parti-per-modalita-e-per-punto-nascita/CEDAP_Volume_Parti_Per_Punto_Nascita_E_Modalita.csv> a prov:Entity ;
+    dct:rights "Creative commons 4.0 (come dichiarato sulla pagina; variante non specificata)"@it ;
+    prov:generatedAtTime "2026-12-28T17:22:59+00:00"^^xsd:dateTime ;
+    prov:hadPrimarySource <https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-18/CEDAP_Volume_Parti_Per_Punto_Nascita_E_Modalita.csv> .
+
+<https://w3id.org/kg-sardegna-health/data/source/sardegnasalute/opendata/volume-di-parti-per-punto-nascita/CEDAP_Volume_Parti_Per_Punto_Nascita.csv> a prov:Entity ;
+    dct:rights "Creative commons 4.0 (come dichiarato sulla pagina; variante non specificata)"@it ;
+    prov:generatedAtTime "2026-12-28T17:22:58+00:00"^^xsd:dateTime ;
+    prov:hadPrimarySource <https://fru1qizenvga.compat.objectstorage.eu-milan-1.oraclecloud.com/SISAR-opendata-17/CEDAP_Volume_Parti_Per_Punto_Nascita.csv> .
 
 <https://w3id.org/kg-sardegna-health/data/maternity-unit/cedap-iglesias-cto> a kg:MaternityUnit ;
     rdfs:label "Punto nascita, P.O. CTO - IGLESIAS"@it ;

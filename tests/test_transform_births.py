@@ -6,6 +6,7 @@ import unittest
 from collections import defaultdict
 from pathlib import Path
 
+from src.scripts.common import tables
 from src.scripts.istat.situas import transform as territories
 from src.scripts.sardegnasalute import transform
 
@@ -29,6 +30,11 @@ class BirthsTest(unittest.TestCase):
     def test_it_needs_the_municipalities_first(self):
         with tempfile.TemporaryDirectory() as empty, self.assertRaisesRegex(SystemExit, "situas.transform"):
             transform.run(Path(empty))
+
+    def test_sources_include_those_of_the_table_it_reads(self):
+        sources = tables.sources_of(self.out, "delivery_observations")
+        self.assertEqual([s.split("/")[0] for s in sources], ["istat", "istat", "sardegnasalute", "sardegnasalute"])
+        self.assertEqual(tables.sources_of(self.out, "municipalities"), sources[:2])
 
     def test_eleven_units_each_in_a_hospital_and_a_municipality(self):
         units = self.table("maternity_units")
