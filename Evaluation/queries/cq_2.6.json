@@ -1,0 +1,16 @@
+{
+  "question": {
+    "it": "Quante strutture con punto nascita hanno registrato finora nel 2026 più di 500 parti?",
+    "en": "How many facilities with a maternity unit have recorded more than 500 deliveries so far in 2026?"
+  },
+  "columns": [
+    {
+      "var": "units",
+      "label": {
+        "it": "Numero di strutture",
+        "en": "Number of facilities"
+      }
+    }
+  ],
+  "values": {}
+}

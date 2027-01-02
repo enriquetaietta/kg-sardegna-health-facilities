@@ -1,0 +1,46 @@
+{
+  "question": {
+    "it": "Quali strutture con punto nascita hanno registrato finora nel 2026 il numero più alto e più basso di parti?",
+    "en": "Which facilities with a maternity unit have recorded the highest and the lowest number of deliveries so far in 2026?"
+  },
+  "columns": [
+    {
+      "var": "rank",
+      "label": {
+        "it": "Posizione",
+        "en": "Rank"
+      }
+    },
+    {
+      "var": "facility",
+      "label": {
+        "it": "Struttura",
+        "en": "Facility"
+      }
+    },
+    {
+      "var": "deliveries",
+      "label": {
+        "it": "Parti",
+        "en": "Deliveries"
+      }
+    },
+    {
+      "var": "monthsCovered",
+      "label": {
+        "it": "Mesi coperti",
+        "en": "Months covered"
+      }
+    }
+  ],
+  "values": {
+    "highest": {
+      "it": "più alto",
+      "en": "highest"
+    },
+    "lowest": {
+      "it": "più basso",
+      "en": "lowest"
+    }
+  }
+}

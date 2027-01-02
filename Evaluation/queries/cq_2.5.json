@@ -1,0 +1,16 @@
+{
+  "question": {
+    "it": "Quante strutture con punto nascita ci sono in Sardegna?",
+    "en": "How many facilities with a maternity unit are there in Sardinia?"
+  },
+  "columns": [
+    {
+      "var": "units",
+      "label": {
+        "it": "Numero di strutture",
+        "en": "Number of facilities"
+      }
+    }
+  ],
+  "values": {}
+}

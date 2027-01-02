@@ -1,0 +1,37 @@
+{
+  "question": {
+    "it": "Quanti parti cesarei risultano finora nel 2026 in ciascuna struttura con punto nascita?",
+    "en": "How many caesarean sections have been recorded so far in 2026 in each facility with a maternity unit?"
+  },
+  "columns": [
+    {
+      "var": "facility",
+      "label": {
+        "it": "Struttura",
+        "en": "Facility"
+      }
+    },
+    {
+      "var": "caesareans",
+      "label": {
+        "it": "Cesarei",
+        "en": "Caesarean sections"
+      }
+    },
+    {
+      "var": "deliveries",
+      "label": {
+        "it": "Parti",
+        "en": "Deliveries"
+      }
+    },
+    {
+      "var": "monthsCovered",
+      "label": {
+        "it": "Mesi coperti",
+        "en": "Months covered"
+      }
+    }
+  ],
+  "values": {}
+}

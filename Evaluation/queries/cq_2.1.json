@@ -1,0 +1,39 @@
+{
+  "question": {
+    "it": "Quali strutture con punto nascita ci sono a Cagliari o vicino?",
+    "en": "Which facilities with a maternity unit are there in or near Cagliari?"
+  },
+  "columns": [
+    {
+      "var": "facility",
+      "label": {
+        "it": "Struttura",
+        "en": "Facility"
+      }
+    },
+    {
+      "var": "municipalityName",
+      "label": {
+        "it": "Comune",
+        "en": "Municipality"
+      }
+    },
+    {
+      "var": "proximity",
+      "label": {
+        "it": "Vicinanza",
+        "en": "Proximity"
+      }
+    }
+  ],
+  "values": {
+    "same municipality": {
+      "it": "stesso comune",
+      "en": "same municipality"
+    },
+    "same province": {
+      "it": "stessa provincia",
+      "en": "same province"
+    }
+  }
+}
